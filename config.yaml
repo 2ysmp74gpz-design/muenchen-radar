@@ -1,0 +1,114 @@
+# ============================================================
+# München Event-Radar – Einstellungen
+# Hier änderst du Quellen und Interessen. Der Code bleibt gleich.
+# ============================================================
+
+# Wie weit in die Zukunft sollen Events in den Kalender? (Tage)
+horizon_days: 400
+
+# Quellen. "trust_all: true" heißt: ALLE Events dieser Seite übernehmen
+# (sinnvoll bei Großveranstaltern wie dem Olympiapark).
+sources:
+  - name: Olympiapark
+    url: https://www.olympiapark.de/de/veranstaltungen
+    trust_all: true
+  - name: muenchen.de Termine der Woche
+    url: https://www.muenchen.de/veranstaltungen/event/termine-der-woche
+  - name: muenchen.de Feste und Festivals
+    url: https://www.muenchen.de/veranstaltungen/event/feste-festivals
+  - name: muenchen.de Konzerte
+    url: https://www.muenchen.de/veranstaltungen/event/konzerte
+  - name: SAP Garden
+    url: https://www.sapgarden.com/
+    trust_all: true
+  - name: Allianz Arena
+    url: https://allianz-arena.com/
+    trust_all: true
+  - name: Zenith
+    url: https://www.zenith-muenchen.de/
+    trust_all: true
+  - name: rausgegangen
+    url: https://rausgegangen.de/muenchen/
+  - name: Tollwood
+    url: https://www.tollwood.de/
+    trust_all: true
+  - name: MASH
+    url: https://www.munich-mash.com/
+    trust_all: true
+  - name: Corso Leopold
+    url: https://www.corso-leopold.de/
+    trust_all: true
+  - name: CSD München
+    url: https://www.csd-muenchen.de/
+    trust_all: true
+  - name: Oktoberfest
+    url: https://www.oktoberfest.de/
+    trust_all: true
+  - name: Auer Dult
+    url: https://www.auerdult.de/
+    trust_all: true
+  - name: Hofflohmärkte
+    url: https://www.hofflohmaerkte.de/
+    trust_all: true
+  - name: Midnight Bazar
+    url: https://midnightbazar.de/events
+    trust_all: true
+  - name: Markt der Sinne
+    url: https://www.markt-der-sinne.de/
+    trust_all: true
+  - name: Street Food Festival
+    url: https://street-food-festival.de/
+    trust_all: true
+  - name: Kreativmärkte
+    url: https://www.kreativmaerkte.de/
+    trust_all: true
+
+# Interessenprofil: Großveranstaltungen aller Art und alle Märkte,
+# nicht jede beliebige Club-Party.
+interests:
+  # Orte, bei denen fast alles relevant ist
+  big_venues:
+    - olympiahalle
+    - olympiastadion
+    - olympiapark
+    - sap garden
+    - allianz arena
+    - königsplatz
+    - zenith
+    - theresienwiese
+    - messe münchen
+    - tonhalle
+    - circus krone
+    - odeonsplatz
+    - marienplatz
+  # Stichwörter im Titel oder in der Beschreibung
+  include_keywords:
+    - festival
+    - open air
+    - konzert
+    - tour
+    - markt
+    - flohmarkt
+    - dult
+    - lauf
+    - marathon
+    - krampus
+    - christkindl
+    - volksfest
+    - stadtfest
+    - corso
+    - csd
+    - weltmeisterschaft
+    - derby
+  # Wird immer aussortiert
+  exclude_keywords:
+    - clubnacht
+    - club night
+    - afterwork
+    - dj set
+    - ladies night
+
+# Benachrichtigung aufs iPhone (ntfy). Das Thema steht NICHT hier,
+# sondern als geheimer Wert (Secret) bei GitHub.
+notify:
+  max_events_per_message: 8
