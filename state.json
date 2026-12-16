@@ -1,0 +1,245 @@
+{
+ "events": {
+  "12e5e32c0d96efd3": {
+   "all_day": false,
+   "description": "Where Art Finds People: Urban Art trifft klassische bildende Kunst. Über zwei Wochen Ausstellung, Artist Sessions, Live-Performances und Musik in der Paketposthalle.",
+   "end": "2027-01-03T16:00:00+01:00",
+   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
+   "name": "FLARE Festival",
+   "source": "Midnight Bazar",
+   "start": "2026-12-18T16:00:00+01:00",
+   "url": "https://midnightbazar.de/events/143"
+  },
+  "1e9abda449a49c9a": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-01-18T23:00:00+01:00",
+   "location": "Olympiahalle",
+   "name": "Die Fantastischen Vier",
+   "source": "Olympiapark",
+   "start": "2027-01-17T20:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "27181db39f155bec": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-02-02T23:00:00+01:00",
+   "location": "Olympiahalle",
+   "name": "Five Finger Death Punch",
+   "source": "Olympiapark",
+   "start": "2027-02-02T19:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "3126b060e8a0e088": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-01-16T22:00:00+01:00",
+   "location": "Olympiahalle",
+   "name": "Feuerwerk der Turnkunst",
+   "source": "Olympiapark",
+   "start": "2027-01-16T14:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "3dc90cac31702d3b": {
+   "all_day": false,
+   "description": "Kindersachen kaufen und verkaufen – mit Kaffee, Kuchen und Mitmachzaubershow.",
+   "end": "2027-01-09T13:00:00+01:00",
+   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
+   "name": "Kinderflohmarkt mit Mitmachzaubershow",
+   "source": "Midnight Bazar",
+   "start": "2027-01-09T09:00:00+01:00",
+   "url": "https://midnightbazar.de/marktinfos/kinderflohmarkt"
+  },
+  "4359d780baa2dca1": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-01-21T22:00:00+01:00",
+   "location": "Olympiahalle",
+   "name": "Ricchi e Poveri",
+   "source": "Olympiapark",
+   "start": "2027-01-21T19:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "4e5e820cfe815d3b": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-01-10T22:00:00+01:00",
+   "location": "Kleine Olympiahalle",
+   "name": "Der Herr der Ringe & Der Hobbit",
+   "source": "Olympiapark",
+   "start": "2027-01-10T18:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "5058de18676c39ee": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-01-23T22:30:00+01:00",
+   "location": "Kleine Olympiahalle",
+   "name": "Sing for Joy mit Mano Michael",
+   "source": "Olympiapark",
+   "start": "2027-01-23T20:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "5479057c5af04784": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-01-23T22:00:00+01:00",
+   "location": "Olympiahalle",
+   "name": "Night of Freestyle",
+   "source": "Olympiapark",
+   "start": "2027-01-23T18:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "72114cc325ba058a": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-01-07T22:00:00+01:00",
+   "location": "Kleine Olympiahalle",
+   "name": "Das Phantom der Oper",
+   "source": "Olympiapark",
+   "start": "2027-01-07T20:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "7bc9e3b510246aa7": {
+   "all_day": false,
+   "description": "",
+   "end": "2026-12-20T18:00:00+01:00",
+   "location": "Olympiahalle",
+   "name": "Night of the Proms",
+   "source": "Olympiapark",
+   "start": "2026-12-18T20:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "9f86d7f5c87cd31f": {
+   "all_day": false,
+   "description": "",
+   "end": "2026-12-31T15:00:00+01:00",
+   "location": "Olympiapark München",
+   "name": "41. MRRC Silvesterlauf",
+   "source": "Olympiapark",
+   "start": "2026-12-31T11:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "a10e1a77cd822961": {
+   "all_day": false,
+   "description": "Secondhand-Schätze, Live-Musik, Streetfood und Drinks – bis spät in die Nacht.",
+   "end": "2027-01-16T23:00:00+01:00",
+   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
+   "name": "Midnightbazar · Nachtflohmarkt",
+   "source": "Midnight Bazar",
+   "start": "2027-01-16T17:00:00+01:00",
+   "url": "https://midnightbazar.de/events/146?day=samstag"
+  },
+  "a19315d379148c3a": {
+   "all_day": false,
+   "description": "",
+   "end": "2026-12-22T22:00:00+01:00",
+   "location": "Olympiahalle",
+   "name": "Bonez MC & RAF Camora",
+   "source": "Olympiapark",
+   "start": "2026-12-21T19:30:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "a5071e67ab7549d6": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-01-15T22:30:00+01:00",
+   "location": "Olympiahalle",
+   "name": "André Rieu",
+   "source": "Olympiapark",
+   "start": "2027-01-15T19:30:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "a6b5e0aec100f102": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-02-05T22:00:00+01:00",
+   "location": "Kleine Olympiahalle",
+   "name": "Die Eiskönigin 1&2",
+   "source": "Olympiapark",
+   "start": "2027-02-05T18:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "b49fd55b2ed275f2": {
+   "all_day": false,
+   "description": "Secondhand-Schätze, Live-Musik, Streetfood und Drinks – bis spät in die Nacht.",
+   "end": "2027-01-09T23:00:00+01:00",
+   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
+   "name": "Midnightbazar · Nachtflohmarkt",
+   "source": "Midnight Bazar",
+   "start": "2027-01-09T17:00:00+01:00",
+   "url": "https://midnightbazar.de/events/137?day=samstag"
+  },
+  "ba7a659974b68847": {
+   "all_day": false,
+   "description": "Secondhand-Schätze, Live-Musik, Streetfood und Drinks – bis spät in die Nacht.",
+   "end": "2027-01-15T23:00:00+01:00",
+   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
+   "name": "Midnightbazar · Nachtflohmarkt",
+   "source": "Midnight Bazar",
+   "start": "2027-01-15T17:00:00+01:00",
+   "url": "https://midnightbazar.de/events/146?day=day-1"
+  },
+  "c509e0e159383060": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-01-18T23:00:00+01:00",
+   "location": "SAP Garden",
+   "name": "30. IHF Männer-Handball-Weltmeisterschaft",
+   "source": "Olympiapark",
+   "start": "2027-01-13T17:30:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "d2c0b75757abf585": {
+   "all_day": false,
+   "description": "",
+   "end": "2026-12-16T23:00:00+01:00",
+   "location": "Olympiahalle",
+   "name": "PUR",
+   "source": "Olympiapark",
+   "start": "2026-12-16T20:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "d80c06428868852d": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-01-10T17:00:00+01:00",
+   "location": "Olympiahalle",
+   "name": "Holiday on Ice",
+   "source": "Olympiapark",
+   "start": "2027-01-06T16:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "df5072701a4ad04f": {
+   "all_day": false,
+   "description": "Drei Hallen voller Flohmarkt. Über 10.000 m², alles drinnen, alles beheizt.",
+   "end": "2027-01-03T00:00:00+01:00",
+   "location": "Printhouse P10, Dessauer Straße 10, München",
+   "name": "Riesen-Nachtflohmarkt im Printhouse",
+   "source": "Midnight Bazar",
+   "start": "2027-01-02T15:00:00+01:00",
+   "url": "https://midnightbazar.de/marktinfos/riesen-nachtflohmarkt"
+  },
+  "f193ef0f526a14a5": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-01-31T20:00:00+01:00",
+   "location": "Olympiahalle",
+   "name": "Cirque du Soleil",
+   "source": "Olympiapark",
+   "start": "2027-01-27T20:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "f994f38713d651f7": {
+   "all_day": false,
+   "description": "Secondhand-Schätze, Live-Musik, Streetfood und Drinks – bis spät in die Nacht.",
+   "end": "2027-01-08T23:00:00+01:00",
+   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
+   "name": "Midnightbazar · Nachtflohmarkt",
+   "source": "Midnight Bazar",
+   "start": "2027-01-08T17:00:00+01:00",
+   "url": "https://midnightbazar.de/marktinfos/nachtflohmarkt"
+  }
+ },
+ "initialized": true
+}
