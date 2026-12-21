@@ -230,6 +230,16 @@
    "start": "2026-12-16T20:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
+  "d6921744a2be160a": {
+   "all_day": false,
+   "description": "Where Art Finds People: Urban Art trifft klassische bildende Kunst. Über zwei Wochen Ausstellung, Artist Sessions, Live-Performances und Musik in der Paketposthalle.",
+   "end": "2027-01-03T16:00:00+01:00",
+   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
+   "name": "FLARE Festival",
+   "source": "Midnight Bazar",
+   "start": "2026-12-22T15:00:00+01:00",
+   "url": "https://midnightbazar.de/events/143"
+  },
   "d80c06428868852d": {
    "all_day": false,
    "description": "",
@@ -249,6 +259,16 @@
    "source": "Midnight Bazar",
    "start": "2027-01-02T15:00:00+01:00",
    "url": "https://midnightbazar.de/marktinfos/riesen-nachtflohmarkt"
+  },
+  "e08ad3b09515453b": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-02-07T22:00:00+01:00",
+   "location": "Kleine Olympiahalle",
+   "name": "The Music of Star Wars",
+   "source": "Olympiapark",
+   "start": "2027-02-07T18:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
   "f193ef0f526a14a5": {
    "all_day": false,
