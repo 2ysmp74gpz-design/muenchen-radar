@@ -100,6 +100,16 @@
    "start": "2027-01-23T18:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
+  "638f97a411177ce3": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-02-13T22:00:00+01:00",
+   "location": "Kleine Olympiahalle",
+   "name": "We love MMA 93",
+   "source": "Olympiapark",
+   "start": "2027-02-13T19:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
   "72114cc325ba058a": {
    "all_day": false,
    "description": "",
