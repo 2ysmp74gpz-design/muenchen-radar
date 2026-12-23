@@ -10,6 +10,16 @@
    "start": "2026-12-18T16:00:00+01:00",
    "url": "https://midnightbazar.de/events/143"
   },
+  "17a5e2616fe52191": {
+   "all_day": false,
+   "description": "Secondhand-Schätze, Live-Musik, Streetfood und Drinks – bis spät in die Nacht.",
+   "end": "2027-01-30T23:00:00+01:00",
+   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
+   "name": "Midnightbazar · Nachtflohmarkt",
+   "source": "Midnight Bazar",
+   "start": "2027-01-30T17:00:00+01:00",
+   "url": "https://midnightbazar.de/events/148?day=samstag"
+  },
   "1e9abda449a49c9a": {
    "all_day": false,
    "description": "",
@@ -130,6 +140,26 @@
    "start": "2026-12-18T20:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
+  "85f273a4ad8738aa": {
+   "all_day": false,
+   "description": "Secondhand-Schätze, Live-Musik, Streetfood und Drinks – bis spät in die Nacht.",
+   "end": "2027-01-29T23:00:00+01:00",
+   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
+   "name": "Midnightbazar · Nachtflohmarkt",
+   "source": "Midnight Bazar",
+   "start": "2027-01-29T17:00:00+01:00",
+   "url": "https://midnightbazar.de/events/148?day=day-1"
+  },
+  "9b626ddc07da33ad": {
+   "all_day": false,
+   "description": "Secondhand-Schätze, Live-Musik, Streetfood und Drinks – bis spät in die Nacht.",
+   "end": "2027-01-23T23:00:00+01:00",
+   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
+   "name": "Midnightbazar · Nachtflohmarkt",
+   "source": "Midnight Bazar",
+   "start": "2027-01-23T17:00:00+01:00",
+   "url": "https://midnightbazar.de/events/147"
+  },
   "9f86d7f5c87cd31f": {
    "all_day": false,
    "description": "",
@@ -179,6 +209,16 @@
    "source": "Olympiapark",
    "start": "2027-02-05T18:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
+  },
+  "aca7993a9b14b937": {
+   "all_day": false,
+   "description": "Where Art Finds People: Urban Art trifft klassische bildende Kunst. Über zwei Wochen Ausstellung, Artist Sessions, Live-Performances und Musik in der Paketposthalle.",
+   "end": "2027-01-03T16:00:00+01:00",
+   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
+   "name": "FLARE Festival",
+   "source": "Midnight Bazar",
+   "start": "2026-12-23T15:00:00+01:00",
+   "url": "https://midnightbazar.de/events/143"
   },
   "b49fd55b2ed275f2": {
    "all_day": false,
