@@ -60,6 +60,16 @@
    "start": "2027-01-16T14:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
+  "36ba384784bdd0cb": {
+   "all_day": false,
+   "description": "Where Art Finds People: Urban Art trifft klassische bildende Kunst. Über zwei Wochen Ausstellung, Artist Sessions, Live-Performances und Musik in der Paketposthalle.",
+   "end": "2027-01-03T16:00:00+01:00",
+   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
+   "name": "FLARE Festival",
+   "source": "Midnight Bazar",
+   "start": "2026-12-24T11:00:00+01:00",
+   "url": "https://midnightbazar.de/events/143"
+  },
   "3dc90cac31702d3b": {
    "all_day": false,
    "description": "Kindersachen kaufen und verkaufen – mit Kaffee, Kuchen und Mitmachzaubershow.",
@@ -149,6 +159,16 @@
    "source": "Midnight Bazar",
    "start": "2027-01-29T17:00:00+01:00",
    "url": "https://midnightbazar.de/events/148?day=day-1"
+  },
+  "907f55e151d89b18": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-02-13T23:00:00+01:00",
+   "location": "Olympiahalle",
+   "name": "80s Super Show",
+   "source": "Olympiapark",
+   "start": "2027-02-13T18:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
   "9b626ddc07da33ad": {
    "all_day": false,
@@ -269,16 +289,6 @@
    "source": "Midnight Bazar",
    "start": "2026-12-19T10:00:00+01:00",
    "url": "https://midnightbazar.de/events/143"
-  },
-  "d2c0b75757abf585": {
-   "all_day": false,
-   "description": "",
-   "end": "2026-12-16T23:00:00+01:00",
-   "location": "Olympiahalle",
-   "name": "PUR",
-   "source": "Olympiapark",
-   "start": "2026-12-16T20:00:00+01:00",
-   "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
   "d6921744a2be160a": {
    "all_day": false,
