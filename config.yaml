@@ -30,13 +30,6 @@ sources:
   - name: SAP Garden
     url: https://www.sapgarden.com/de/kalender/events
     trust_all: true
-  - name: Tollwood
-    url: https://www.tollwood.de/
-    trust_all: true
-    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
-    max_events: 3
-    event_name: Tollwood Festival
-    location: Theresienwiese / Olympiapark
   - name: MASH
     url: https://www.munich-mash.com/
     trust_all: true
@@ -248,3 +241,14 @@ manual_events:
   - {name: "Disney in Concert", start: "2027-12-03"}
   - {name: "Die Prinzen", start: "2027-12-15"}
   - {name: "Tollwood-Silvesterfest", start: "2027-12-31", location: "Theresienwiese"}
+  - {name: "Circus Krone Winterprogramm", start: "2026-12-25", end: "2027-04-04", location: "Circus Krone"}
+  - {name: "Münchner Faschingsprinzenpaar", start: "2027-01-05", location: "Marienplatz"}
+  - {name: "Tanz der Marktweiber", start: "2027-02-09", location: "Viktualienmarkt"}
+  - {name: "Geldbeutelwaschen", start: "2027-02-10", location: "Fischbrunnen"}
+  - {name: "f.re.e", start: "2027-02-10", end: "2027-02-14"}
+  - {name: "1. Mai (Maifeiern)", start: "2027-05-01"}
+  - {name: "Neuer Maibaum", start: "2027-05-09", location: "Viktualienmarkt"}
+  - {name: "Munich Creative Business Week", start: "2027-05-10", end: "2027-05-16"}
+  - {name: "Gärtnerjahrtag", start: "2027-08-03", location: "Altstadt"}
+  - {name: "Spider Murphy Gang", start: "2027-10-30"}
+  - {name: "Weihnachtsmärkte in München (Advent)", start: "2027-11-28", end: "2027-12-23", location: "verschiedene Standorte"}

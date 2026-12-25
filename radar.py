@@ -31,7 +31,7 @@ STATE_FILE = ROOT / "state.json"
 ICS_FILE = ROOT / "docs" / "muenchen-events.ics"
 BERLIN = ZoneInfo("Europe/Berlin")
 UTC = ZoneInfo("UTC")
-STATE_VERSION = 4
+STATE_VERSION = 5
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; MuenchenEventRadar/0.1)"}
 
 
