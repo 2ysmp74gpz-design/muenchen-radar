@@ -70,6 +70,26 @@
    "start": "2027-01-17T20:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
+  "22d3d7978acf4c97": {
+   "all_day": true,
+   "description": "Datum automatisch von der Webseite gelesen, bitte prüfen.",
+   "end": "2027-09-12",
+   "location": "Leopoldstraße",
+   "name": "Corso Leopold",
+   "source": "Corso Leopold",
+   "start": "2027-09-11",
+   "url": "https://www.corso-leopold.de/"
+  },
+  "239c2db0d105a53c": {
+   "all_day": true,
+   "description": "Datum automatisch von der Webseite gelesen, bitte prüfen.",
+   "end": null,
+   "location": "Theresienwiese / Olympiapark",
+   "name": "Tollwood Festival",
+   "source": "Tollwood",
+   "start": "2026-12-31",
+   "url": "https://www.tollwood.de/"
+  },
   "27181db39f155bec": {
    "all_day": false,
    "description": "",
@@ -550,6 +570,16 @@
    "start": "2026-12-31T19:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
+  "bb7724b8d9e69705": {
+   "all_day": true,
+   "description": "Datum automatisch von der Webseite gelesen, bitte prüfen.",
+   "end": "2027-05-09",
+   "location": "Leopoldstraße",
+   "name": "Corso Leopold",
+   "source": "Corso Leopold",
+   "start": "2027-05-08",
+   "url": "https://www.corso-leopold.de/"
+  },
   "bc0f2b2c19c7f7fa": {
    "all_day": false,
    "description": "",
@@ -589,6 +619,16 @@
    "source": "Midnight Bazar",
    "start": "2026-12-20T10:00:00+01:00",
    "url": "https://midnightbazar.de/events/143"
+  },
+  "cf43906d75b12df1": {
+   "all_day": true,
+   "description": "Datum automatisch von der Webseite gelesen, bitte prüfen.",
+   "end": "2027-10-03",
+   "location": "Theresienwiese",
+   "name": "Oktoberfest",
+   "source": "Oktoberfest",
+   "start": "2027-09-18",
+   "url": "https://www.oktoberfest.de/"
   },
   "d14b6e1c6518c6a8": {
    "all_day": false,
