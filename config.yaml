@@ -27,9 +27,6 @@ sources:
     parser: list
     pages: 5              # Seite 1 bis 5 (page=0 bis page=4), endet bei Fehlern
     location: Olympiahalle
-  - name: SAP Garden
-    url: https://www.sapgarden.com/de/kalender/events
-    trust_all: true
   - name: MASH
     url: https://www.munich-mash.com/
     trust_all: true
@@ -64,22 +61,6 @@ sources:
   - name: Midnight Bazar
     url: https://midnightbazar.de/events
     trust_all: true
-  - name: Markt der Sinne
-    url: https://www.markt-der-sinne.de/
-    trust_all: true
-    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
-    max_events: 3
-  - name: Street Food Festival
-    url: https://street-food-festival.de/
-    trust_all: true
-    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
-    max_events: 3
-  - name: Kreativmärkte
-    url: https://www.kreativmaerkte.de/
-    trust_all: true
-    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
-    max_events: 3
-    event_name: Kreativmarkt
 
 # Interessenprofil: Großveranstaltungen aller Art und alle Märkte,
 # nicht jede beliebige Club-Party.
