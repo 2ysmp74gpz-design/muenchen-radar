@@ -31,7 +31,7 @@ STATE_FILE = ROOT / "state.json"
 ICS_FILE = ROOT / "docs" / "muenchen-events.ics"
 BERLIN = ZoneInfo("Europe/Berlin")
 UTC = ZoneInfo("UTC")
-STATE_VERSION = 3
+STATE_VERSION = 4
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; MuenchenEventRadar/0.1)"}
 
 
@@ -127,10 +127,13 @@ def extract_list_events(html, base_url, source_name):
             nxt = lines[i + 1] if i + 1 < len(lines) else ""
             tm = RE_TIME.search(rest) or RE_TIME.match(nxt)
             place = ""
-            for cand in lines[i + 1:i + 3]:
+            for cand in lines[i + 1:i + 6]:
                 low = cand.lower()
-                if (cand.startswith(T_MARK) or RE_DATE.search(cand) or low in SKIP_LINES
-                        or re.fullmatch(r"\d{1,2}:\d{2}.*", cand) or len(cand) > 80):
+                if cand.startswith(T_MARK):
+                    break  # nächster Eintrag beginnt
+                if (RE_DATE.search(cand) or low in SKIP_LINES or low in ("uhr", "bis")
+                        or re.fullmatch(r"\d{1,2}:\d{2}.*", cand) or len(cand) > 80
+                        or not re.search(r"[A-Za-zÄÖÜäöüß]", cand)):
                     continue
                 place = cand
                 break
@@ -447,8 +450,8 @@ def build_ics(events):
             lines.append("LOCATION:" + esc(ev["location"]))
         if ev.get("url"):
             lines.append("URL:" + ev["url"])
-        hint = " (von KI gelesen, Angaben bitte prüfen)" if ev.get("ai") else ""
-        lines.append("DESCRIPTION:" + esc(f"Quelle: {ev['source']}{hint}\n{ev.get('url', '')}"))
+        note = ev.get("description") or ""
+        lines.append("DESCRIPTION:" + esc(f"Quelle: {ev['source']}\n{note}\n{ev.get('url', '')}".strip()))
         lines.append("END:VEVENT")
     lines.append("END:VCALENDAR")
     return "\r\n".join(fold(l) for l in lines) + "\r\n"
@@ -473,11 +476,44 @@ def notify(message, title):
         print("ntfy-Fehler:", e)
 
 
+def name_key(name):
+    return re.sub(r"[^a-z0-9äöüß]", "", name.lower())[:8]
+
+
+def is_duplicate(events, ev):
+    """Gleicher Anfang im Namen und überlappende Tage (±1) gelten als dasselbe Event."""
+    k = name_key(ev["name"])
+    a, b = start_date(ev), end_date(ev)
+    for other in events.values():
+        if name_key(other["name"]) != k:
+            continue
+        if start_date(other) <= b + dt.timedelta(days=1) and a <= end_date(other) + dt.timedelta(days=1):
+            return True
+    return False
+
+
+def manual_events(cfg):
+    """Fest hinterlegte Events aus config.yaml (manual_events), z.B. Highlights-Listen."""
+    label = cfg.get("manual_label", "Handliste")
+    out = []
+    for item in cfg.get("manual_events") or []:
+        node = {"name": item["name"], "startDate": str(item["start"]),
+                "endDate": str(item["end"]) if item.get("end") else None,
+                "location": item.get("location", ""), "url": item.get("url", ""),
+                "description": item.get("note", cfg.get("manual_note", ""))}
+        ev = node_to_event(node, label, item.get("url", ""))
+        if ev:
+            ev["manual"] = True
+            out.append(ev)
+    return out
+
+
 def source_urls(src, today):
     """Normalerweise eine Adresse; mit 'months' eine pro Monat (für Seiten mit Datumsfilter)."""
     pages = int(src.get("pages", 0))
     if pages:
-        return [src["url"]] + [f"{src['url']}?page={i}" for i in range(1, pages)]
+        sep = "&" if "?" in src["url"] else "?"
+        return [src["url"]] + [f"{src['url']}{sep}page={i}" for i in range(1, pages)]
     n = int(src.get("months", 0))
     if not n:
         return [src["url"]]
@@ -519,7 +555,10 @@ def collect(src, cfg, today):
             if ev:
                 structured.append(ev)
         if mode in ("auto", "list"):
-            listed.extend(extract_list_events(html, u, src["name"]))
+            for ev in extract_list_events(html, u, src["name"]):
+                if src.get("location") and not ev["location"].strip(" -–"):
+                    ev["location"] = src["location"]
+                listed.append(ev)
         if mode == "single":
             single.extend(extract_single_events(html, src, today, horizon))
     if not ok:
@@ -552,6 +591,16 @@ def main():
     new_events = []
 
     print(f"=== Lauf am {today} (erster Lauf: {first_run}) ===")
+    manual_new = 0
+    for ev in manual_events(cfg):
+        if end_date(ev) < today - dt.timedelta(days=1) or start_date(ev) > horizon:
+            continue
+        eid = event_id(ev)
+        if eid not in events:
+            events[eid] = ev
+            new_events.append(ev)
+            manual_new += 1
+    print(f"Handliste: {len(cfg.get('manual_events') or [])} Einträge, {manual_new} neu")
     for src in cfg["sources"]:
         found = kept = new = 0
         try:
@@ -567,7 +616,7 @@ def main():
                     continue
                 kept += 1
                 eid = event_id(ev)
-                if eid not in events:
+                if eid not in events and not is_duplicate(events, ev):
                     events[eid] = ev
                     new_events.append(ev)
                     new += 1

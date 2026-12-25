@@ -15,16 +15,18 @@ sources:
   - name: Olympiapark
     url: https://www.olympiapark.de/de/veranstaltungen
     trust_all: true
-    months: 12            # lädt jeden der nächsten 12 Monate einzeln
   - name: muenchen.de Termine der Woche
     url: https://www.muenchen.de/veranstaltungen/event/termine-der-woche
-    pages: 6              # lädt zusätzlich ?page=1 bis ?page=5, endet bei Fehlern
   - name: muenchen.de Feste und Festivals
     url: https://www.muenchen.de/veranstaltungen/event/feste-festivals
-    pages: 6              # lädt zusätzlich ?page=1 bis ?page=5, endet bei Fehlern
   - name: muenchen.de Konzerte
     url: https://www.muenchen.de/veranstaltungen/event/konzerte
-    pages: 6              # lädt zusätzlich ?page=1 bis ?page=5, endet bei Fehlern
+  - name: Olympiahalle (muenchen.de)
+    url: "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id="
+    trust_all: true
+    parser: list
+    pages: 5              # Seite 1 bis 5 (page=0 bis page=4), endet bei Fehlern
+    location: Olympiahalle
   - name: SAP Garden
     url: https://www.sapgarden.com/de/kalender/events
     trust_all: true
@@ -152,3 +154,97 @@ interests:
 # sondern als geheimer Wert (Secret) bei GitHub.
 notify:
   max_events_per_message: 8
+
+# ------------------------------------------------------------
+# Handliste: Highlights 2027 aus der muenchen.de-Seite "Top-Events 2027"
+# (https://www.muenchen.de/veranstaltungen/top-events-highlights-2027-muenchen).
+# Neue Zeilen einfach unten anhängen. Doppelte Events aus den Quellen werden erkannt.
+# Termine noch offen (z.B. Krampuslauf, Tollwood Winterfestival) trägst du ein, sobald sie feststehen.
+# ------------------------------------------------------------
+manual_label: "Handliste (muenchen.de Top-Events 2027)"
+manual_note: "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen."
+manual_events:
+  - {name: "Holiday on Ice: Mirage", start: "2027-01-05", end: "2027-01-10", location: "Olympiahalle"}
+  - {name: "Handball-WM (Spiele in München)", start: "2027-01-13", end: "2027-01-18", location: "SAP Garden"}
+  - {name: "André Rieu und sein Johann Strauss Orchester", start: "2027-01-15", location: "Olympiahalle"}
+  - {name: "Feuerwerk der Turnkunst", start: "2027-01-16", location: "Olympiahalle"}
+  - {name: "Die Fantastischen Vier", start: "2027-01-17", end: "2027-01-18", location: "Olympiahalle"}
+  - {name: "Nothing But Thieves", start: "2027-01-20", location: "Olympiahalle"}
+  - {name: "Cirque du Soleil: OVO", start: "2027-01-27", end: "2027-01-31", location: "Olympiahalle"}
+  - {name: "Faschingsumzug der Damischen Ritter", start: "2027-01-31", location: "Altstadt"}
+  - {name: "Five Finger Death Punch", start: "2027-02-02", location: "Olympiahalle"}
+  - {name: "Münchner Fasching", start: "2027-02-04", end: "2027-02-10", location: "Innenstadt"}
+  - {name: "München narrisch", start: "2027-02-07", end: "2027-02-09", location: "Stachus bis Marienplatz"}
+  - {name: "Cavalluna", start: "2027-02-20", end: "2027-02-21"}
+  - {name: "Rush", start: "2027-02-25", location: "Olympiahalle"}
+  - {name: "Monster Jam", start: "2027-03-06", end: "2027-03-07"}
+  - {name: "Internationale Handwerksmesse (IHM) und FOOD & LIFE", start: "2027-03-10", end: "2027-03-14", location: "Messe München"}
+  - {name: "Ehrlich Brothers", start: "2027-03-12", end: "2027-03-14", location: "Olympiahalle"}
+  - {name: "St. Patrick's Day", start: "2027-03-13", end: "2027-03-14", location: "Odeonsplatz"}
+  - {name: "Der Herr der Ringe: Die Gefährten (Konzert)", start: "2027-03-19"}
+  - {name: "Olivia Rodrigo", start: "2027-04-01", end: "2027-04-02", location: "Olympiahalle"}
+  - {name: "BMW Open", start: "2027-04-10", end: "2027-04-18", location: "MTTC Iphitos"}
+  - {name: "Thirty Seconds to Mars", start: "2027-04-12", location: "Olympiapark"}
+  - {name: "Literaturfest München", start: "2027-04-14", end: "2027-04-23", location: "Literaturhaus"}
+  - {name: "Frühlingsfest", start: "2027-04-16", end: "2027-05-02", location: "Theresienwiese"}
+  - {name: "Eros Ramazzotti", start: "2027-04-16", location: "Olympiahalle"}
+  - {name: "Auer Dult: Maidult", start: "2027-04-24", end: "2027-05-02", location: "Mariahilfplatz"}
+  - {name: "Lange Nacht der Musik", start: "2027-04-24", location: "mehrere Orte"}
+  - {name: "Night of the Jumps", start: "2027-04-24", location: "Olympiahalle"}
+  - {name: "Die Ärzte", start: "2027-04-26", end: "2027-04-27"}
+  - {name: "Giro di Monaco", start: "2027-05-02", location: "Altstadtring"}
+  - {name: "DOK.fest München", start: "2027-05-05", end: "2027-05-17"}
+  - {name: "Pferd International", start: "2027-05-06", end: "2027-05-09", location: "Olympia-Reitstadion Riem"}
+  - {name: "Zamanand Festival", start: "2027-05-08", end: "2027-05-09", location: "Ludwigstraße"}
+  - {name: "Corso Leopold", start: "2027-05-08", end: "2027-05-09", location: "Leopoldstraße"}
+  - {name: "Scorpions", start: "2027-05-22", location: "Olympiahalle"}
+  - {name: "BMW International Open", start: "2027-05-26", end: "2027-05-30", location: "Golfclub München Eichenried"}
+  - {name: "Herbert Grönemeyer", start: "2027-05-29", end: "2027-05-30"}
+  - {name: "Jennifer Lopez", start: "2027-06-06", location: "Olympiahalle"}
+  - {name: "CSD PrideWeeks", start: "2027-06-10", end: "2027-06-27"}
+  - {name: "MASH Festival (Munich Mash)", start: "2027-06-11", end: "2027-06-13", location: "Olympiapark"}
+  - {name: "Stadtgründungsfest", start: "2027-06-12", end: "2027-06-13", location: "Altstadt"}
+  - {name: "Bon Jovi", start: "2027-06-16", location: "Allianz Arena"}
+  - {name: "Bon Jovi", start: "2027-06-18", location: "Allianz Arena"}
+  - {name: "Tollwood Sommerfestival", start: "2027-06-18", end: "2027-07-18", location: "Olympiapark Süd"}
+  - {name: "Anyma presents ÆDEN", start: "2027-06-19", end: "2027-06-20"}
+  - {name: "Münchner Opernfestspiele", start: "2027-06-22", end: "2027-07-31", location: "Bayerische Staatsoper"}
+  - {name: "Filmfest München", start: "2027-06-25", end: "2027-07-04"}
+  - {name: "CSD-PolitParade", start: "2027-06-26", location: "Innenstadt"}
+  - {name: "Pet Shop Boys", start: "2027-06-30", location: "Olympiahalle"}
+  - {name: "Oasis", start: "2027-07-02", end: "2027-07-03", location: "Allianz Arena"}
+  - {name: "Magdalenenfest", start: "2027-07-03", end: "2027-07-18", location: "Hirschgarten"}
+  - {name: "Oasis", start: "2027-07-06", location: "Allianz Arena"}
+  - {name: "Klassik am Odeonsplatz", start: "2027-07-10", end: "2027-07-11", location: "Odeonsplatz"}
+  - {name: "Bruno Mars", start: "2027-07-11", location: "Allianz Arena"}
+  - {name: "Bruno Mars", start: "2027-07-13", end: "2027-07-14", location: "Allianz Arena"}
+  - {name: "Münchner Sommernachtstraum", start: "2027-07-17", location: "Olympiapark"}
+  - {name: "Oper für alle", start: "2027-07-17", location: "Max-Joseph-Platz"}
+  - {name: "Stray Kids", start: "2027-07-17", end: "2027-07-18", location: "Allianz Arena"}
+  - {name: "Kocherlball", start: "2027-07-18", location: "Chinesischer Turm"}
+  - {name: "Jakobidult", start: "2027-07-24", end: "2027-08-01", location: "Mariahilfplatz"}
+  - {name: "OBEN OHNE Open Air", start: "2027-07-24", location: "Königsplatz"}
+  - {name: "Zamanand Festival", start: "2027-07-24", end: "2027-07-25", location: "Ludwigstraße"}
+  - {name: "Munich Triathlon", start: "2027-07-25", location: "Olympiapark"}
+  - {name: "Backstreet Boys", start: "2027-07-30", end: "2027-08-01", location: "Allianz Arena"}
+  - {name: "Greenfields Open Air", start: "2027-07-31", location: "Galopprennbahn München-Riem"}
+  - {name: "Brunnenfest", start: "2027-08-06", location: "Viktualienmarkt"}
+  - {name: "Kraftklub", start: "2027-08-13", end: "2027-08-14", location: "Königsplatz"}
+  - {name: "IAA Mobility", start: "2027-09-07", end: "2027-09-12", location: "Messegelände und Innenstadt"}
+  - {name: "Corso Leopold", start: "2027-09-11", end: "2027-09-12", location: "Leopoldstraße"}
+  - {name: "Oktoberfest", start: "2027-09-18", end: "2027-10-03", location: "Theresienwiese"}
+  - {name: "Einzug der Wiesnwirte", start: "2027-09-18", location: "Theresienwiese"}
+  - {name: "Trachten- und Schützenzug", start: "2027-09-19", location: "Innenstadt"}
+  - {name: "Ander Art Festival", start: "2027-09-25", location: "Odeonsplatz"}
+  - {name: "Outdoorsportfestival", start: "2027-09-26", location: "Olympiapark"}
+  - {name: "München Marathon (voraussichtlich)", start: "2027-10-10"}
+  - {name: "Residenzwoche", start: "2027-10-15", end: "2027-10-24", location: "Residenz"}
+  - {name: "Lange Nacht der Münchner Museen", start: "2027-10-16", location: "Museen"}
+  - {name: "Kirchweihdult", start: "2027-10-16", end: "2027-10-24", location: "Mariahilfplatz"}
+  - {name: "Andrea Berg", start: "2027-10-16", location: "Olympiahalle"}
+  - {name: "Andreas Gabalier", start: "2027-11-05", location: "Olympiahalle"}
+  - {name: "Faschingsauftakt", start: "2027-11-11", location: "Viktualienmarkt"}
+  - {name: "Münchner Christkindlmarkt", start: "2027-11-19", end: "2027-12-24", location: "Marienplatz"}
+  - {name: "Disney in Concert", start: "2027-12-03"}
+  - {name: "Die Prinzen", start: "2027-12-15"}
+  - {name: "Tollwood-Silvesterfest", start: "2027-12-31", location: "Theresienwiese"}
