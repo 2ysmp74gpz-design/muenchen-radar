@@ -10,6 +10,17 @@
    "start": "2027-05-28T19:30:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=2"
   },
+  "03ae8c385431c53b": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Hadern",
+   "manual": true,
+   "name": "Hofflohmarkt Hadern",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-04-03",
+   "url": ""
+  },
   "04148ebc0a9c6013": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -30,6 +41,17 @@
    "source": "Olympiahalle (muenchen.de)",
    "start": "2027-09-17T20:00:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=3"
+  },
+  "076fedcd2883cbe9": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Ramersdorf",
+   "manual": true,
+   "name": "Hofflohmarkt Ramersdorf",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-09-11",
+   "url": ""
   },
   "0901d52b12efc0d3": {
    "all_day": true,
@@ -139,6 +161,17 @@
    "start": "2027-05-10",
    "url": ""
   },
+  "104f73fcc80fcbe6": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Haidhausen",
+   "manual": true,
+   "name": "Hofflohmarkt Haidhausen",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-06-12",
+   "url": ""
+  },
   "11d4bf5e2aae8e0a": {
    "all_day": false,
    "description": "",
@@ -190,6 +223,17 @@
    "source": "Olympiahalle (muenchen.de)",
    "start": "2027-05-28T19:30:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=2"
+  },
+  "1982111fe5428930": {
+   "all_day": true,
+   "description": "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Gern",
+   "manual": true,
+   "name": "Hofflohmarkt Gern",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-06-25",
+   "url": ""
   },
   "1b7a4487c9639dff": {
    "all_day": true,
@@ -266,6 +310,28 @@
    "start": "2027-04-10",
    "url": ""
   },
+  "2545525a7ef78a46": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Alt-Perlach",
+   "manual": true,
+   "name": "Hofflohmarkt Alt-Perlach",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-10-17",
+   "url": ""
+  },
+  "25994b2584f8c0d7": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Solln & Obersendling",
+   "manual": true,
+   "name": "Hofflohmarkt Solln & Obersendling",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-07-17",
+   "url": ""
+  },
   "26477c03fcd04b4a": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -286,6 +352,17 @@
    "name": "Five Finger Death Punch",
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-02-02",
+   "url": ""
+  },
+  "293ff4d0db63e40f": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Freiham",
+   "manual": true,
+   "name": "Hofflohmarkt Freiham",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-07-11",
    "url": ""
   },
   "294e7cf87c796e2a": {
@@ -341,6 +418,17 @@
    "start": "2027-09-07",
    "url": ""
   },
+  "2c82c8ee63653762": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Aubing",
+   "manual": true,
+   "name": "Hofflohmarkt Aubing",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-09-18",
+   "url": ""
+  },
   "2d26a3877baec869": {
    "all_day": false,
    "description": "",
@@ -362,6 +450,28 @@
    "start": "2027-05-02",
    "url": ""
   },
+  "2f6c00d2574fd510": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Sendling",
+   "manual": true,
+   "name": "Hofflohmarkt Sendling",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-10-16",
+   "url": ""
+  },
+  "2f74b8fd019a7e6a": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Mittersendling",
+   "manual": true,
+   "name": "Hofflohmarkt Mittersendling",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-06-27",
+   "url": ""
+  },
   "3126b060e8a0e088": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -373,6 +483,17 @@
    "start": "2027-01-16",
    "url": ""
   },
+  "31c33189a2594fa6": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Thalkirchen",
+   "manual": true,
+   "name": "Hofflohmarkt Thalkirchen",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-04-24",
+   "url": ""
+  },
   "33331612e1965e74": {
    "all_day": false,
    "description": "",
@@ -382,6 +503,17 @@
    "source": "Olympiahalle (muenchen.de)",
    "start": "2027-05-28T19:30:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=2"
+  },
+  "345722dca8839f58": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Obermenzing",
+   "manual": true,
+   "name": "Hofflohmarkt Obermenzing",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-07-03",
+   "url": ""
   },
   "35321c99589f7598": {
    "all_day": true,
@@ -424,6 +556,28 @@
    "source": "Midnight Bazar",
    "start": "2026-12-25T11:00:00+01:00",
    "url": "https://midnightbazar.de/events/143"
+  },
+  "3a4766dd05d5f7c4": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Obere & Untere Au",
+   "manual": true,
+   "name": "Hofflohmarkt Obere & Untere Au",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-10-02",
+   "url": ""
+  },
+  "3a55b84b0399f29a": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Allach",
+   "manual": true,
+   "name": "Hofflohmarkt Allach",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-07-04",
+   "url": ""
   },
   "3a717327b781a390": {
    "all_day": false,
@@ -519,6 +673,28 @@
    "source": "Olympiahalle (muenchen.de)",
    "start": "2027-08-17T20:00:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=3"
+  },
+  "482ab4942d258b26": {
+   "all_day": true,
+   "description": "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Lehel",
+   "manual": true,
+   "name": "Hofflohmarkt Lehel",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-07-23",
+   "url": ""
+  },
+  "48f374471e39c3ae": {
+   "all_day": true,
+   "description": "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Harlaching",
+   "manual": true,
+   "name": "Hofflohmarkt Harlaching",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-07-09",
+   "url": ""
   },
   "4a56276bab004e16": {
    "all_day": false,
@@ -720,6 +896,17 @@
    "start": "2027-06-18",
    "url": ""
   },
+  "5a7a29ec9c364a93": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Österreicher Viertel",
+   "manual": true,
+   "name": "Hofflohmarkt Österreicher Viertel",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-07-25",
+   "url": ""
+  },
   "5a850b1f6f178399": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -752,6 +939,17 @@
    "start": "2028-01-14T20:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=4"
   },
+  "5f58bb27c91050b5": {
+   "all_day": true,
+   "description": "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Bogenhausen",
+   "manual": true,
+   "name": "Hofflohmarkt Bogenhausen",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-06-11",
+   "url": ""
+  },
   "5fc40f41739fb9a4": {
    "all_day": false,
    "description": "",
@@ -771,6 +969,17 @@
    "source": "Olympiahalle (muenchen.de)",
    "start": "2027-06-17T19:30:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=2"
+  },
+  "62cc2e524fcdca8a": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Maxvorstadt",
+   "manual": true,
+   "name": "Hofflohmarkt Maxvorstadt",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-06-19",
+   "url": ""
   },
   "638f97a411177ce3": {
    "all_day": false,
@@ -802,6 +1011,28 @@
    "name": "Jennifer Lopez",
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-06-06",
+   "url": ""
+  },
+  "68cc84bd149ed5b0": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Kieferngarten",
+   "manual": true,
+   "name": "Hofflohmarkt Kieferngarten",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-04-18",
+   "url": ""
+  },
+  "6be2dc3dd70f852d": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Englschalking & Daglfing",
+   "manual": true,
+   "name": "Hofflohmarkt Englschalking & Daglfing",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-05-09",
    "url": ""
   },
   "6d84edfce0a09088": {
@@ -857,6 +1088,17 @@
    "start": "2027-03-13",
    "url": ""
   },
+  "7186cf0ce443b3b0": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Johanneskirchen",
+   "manual": true,
+   "name": "Hofflohmarkt Johanneskirchen",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-10-10",
+   "url": ""
+  },
   "72114cc325ba058a": {
    "all_day": false,
    "description": "",
@@ -899,6 +1141,28 @@
    "start": "2027-05-08",
    "url": ""
   },
+  "790fb38a254c4a98": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Viehhofviertel",
+   "manual": true,
+   "name": "Hofflohmarkt Viehhofviertel",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-06-05",
+   "url": ""
+  },
+  "7a346946f3e8d109": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Neuhausen",
+   "manual": true,
+   "name": "Hofflohmarkt Neuhausen",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-06-26",
+   "url": ""
+  },
   "7bc969de9d900680": {
    "all_day": false,
    "description": "",
@@ -908,6 +1172,17 @@
    "source": "Olympiahalle (muenchen.de)",
    "start": "2027-03-20T18:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=1"
+  },
+  "8058794150ab3d22": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Moosach",
+   "manual": true,
+   "name": "Hofflohmarkt Moosach",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-05-02",
+   "url": ""
   },
   "81583a6bd8a79442": {
    "all_day": false,
@@ -950,6 +1225,17 @@
    "start": "2027-01-29T17:00:00+01:00",
    "url": "https://midnightbazar.de/events/148?day=day-1"
   },
+  "8628ab546193ad4d": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Laim",
+   "manual": true,
+   "name": "Hofflohmarkt Laim",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-07-24",
+   "url": ""
+  },
   "86eb762bdb787380": {
    "all_day": true,
    "description": "",
@@ -989,6 +1275,17 @@
    "name": "Tollwood-Silvesterfest",
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-12-31",
+   "url": ""
+  },
+  "8afb20dfa3caaffb": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Obergiesing",
+   "manual": true,
+   "name": "Hofflohmarkt Obergiesing",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-09-25",
    "url": ""
   },
   "8e08cb36a4daa1d3": {
@@ -1087,6 +1384,17 @@
    "start": "2027-05-05",
    "url": ""
   },
+  "9580d21490a24951": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Milbertshofen",
+   "manual": true,
+   "name": "Hofflohmarkt Milbertshofen",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-10-23",
+   "url": ""
+  },
   "9b626ddc07da33ad": {
    "all_day": false,
    "description": "Secondhand-Schätze, Live-Musik, Streetfood und Drinks – bis spät in die Nacht.",
@@ -1127,6 +1435,17 @@
    "name": "Disney in Concert",
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-12-03",
+   "url": ""
+  },
+  "a4067d7235816c23": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Waldtrudering",
+   "manual": true,
+   "name": "Hofflohmarkt Waldtrudering",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-09-05",
    "url": ""
   },
   "a48bca1b7ab689ab": {
@@ -1254,6 +1573,17 @@
    "start": "2027-07-24",
    "url": ""
   },
+  "b1e22cfb3ad7d208": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Feldmoching",
+   "manual": true,
+   "name": "Hofflohmarkt Feldmoching",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-09-12",
+   "url": ""
+  },
   "b20eb69802d73b87": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -1372,6 +1702,17 @@
    "start": "2027-03-10",
    "url": ""
   },
+  "c14c94c4ca6c1294": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Westparkviertel",
+   "manual": true,
+   "name": "Hofflohmarkt Westparkviertel",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-07-31",
+   "url": ""
+  },
   "c1cdcd673098b0d7": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -1436,6 +1777,39 @@
    "start": "2027-11-10T20:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=3"
   },
+  "c860f82ce8f42a56": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Untergiesing",
+   "manual": true,
+   "name": "Hofflohmarkt Untergiesing",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-10-09",
+   "url": ""
+  },
+  "c8d65f294f412b45": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Fürstenried & Maxhof",
+   "manual": true,
+   "name": "Hofflohmarkt Fürstenried & Maxhof",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-07-18",
+   "url": ""
+  },
+  "cb1eb4be9090a39d": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Stadtparkviertel",
+   "manual": true,
+   "name": "Hofflohmarkt Stadtparkviertel",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-04-11",
+   "url": ""
+  },
   "cba6297b14e2a19b": {
    "all_day": false,
    "description": "",
@@ -1445,6 +1819,17 @@
    "source": "Olympiahalle (muenchen.de)",
    "start": "2027-11-16T19:15:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=4"
+  },
+  "ce605e12d34a03c5": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Hasenbergl & Am Hart",
+   "manual": true,
+   "name": "Hofflohmarkt Hasenbergl & Am Hart",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-09-26",
+   "url": ""
   },
   "cf43906d75b12df1": {
    "all_day": true,
@@ -1476,6 +1861,17 @@
    "name": "Pet Shop Boys",
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-06-30",
+   "url": ""
+  },
+  "d530519671b85c14": {
+   "all_day": true,
+   "description": "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Forstenried",
+   "manual": true,
+   "name": "Hofflohmarkt Forstenried",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-07-16",
    "url": ""
   },
   "d622414e5f307b69": {
@@ -1634,6 +2030,17 @@
    "start": "2027-03-22T19:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=1"
   },
+  "e7b85539867ae7c3": {
+   "all_day": true,
+   "description": "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Untermenzing",
+   "manual": true,
+   "name": "Hofflohmarkt Untermenzing",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-07-02",
+   "url": ""
+  },
   "e8d1d8cadeab5ac1": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -1665,6 +2072,17 @@
    "name": "Nothing But Thieves",
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-01-20",
+   "url": ""
+  },
+  "ea1225039f6d4bc2": {
+   "all_day": true,
+   "description": "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Nymphenburg",
+   "manual": true,
+   "name": "Hofflohmarkt Nymphenburg",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-06-18",
    "url": ""
   },
   "ebd15d43b8450e48": {
@@ -1739,6 +2157,17 @@
    "start": "2027-06-19T18:30:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=2"
   },
+  "ee7f7c683615576e": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Berg am Laim",
+   "manual": true,
+   "name": "Hofflohmarkt Berg am Laim",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-05-29",
+   "url": ""
+  },
   "eea6de66030ed86d": {
    "all_day": false,
    "description": "",
@@ -1760,6 +2189,17 @@
    "start": "2027-06-26",
    "url": ""
   },
+  "f0f50009aeb47da5": {
+   "all_day": true,
+   "description": "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Lochhausen",
+   "manual": true,
+   "name": "Hofflohmarkt Lochhausen",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-09-19",
+   "url": ""
+  },
   "f1c242fd8ee8261f": {
    "all_day": false,
    "description": "",
@@ -1769,6 +2209,17 @@
    "source": "Olympiahalle (muenchen.de)",
    "start": "2027-04-17T19:00:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=2"
+  },
+  "f3bf7cf96c0b8c10": {
+   "all_day": true,
+   "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
+   "end": null,
+   "location": "Trudering",
+   "manual": true,
+   "name": "Hofflohmarkt Trudering",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-09-04",
+   "url": ""
   },
   "f45979093a563798": {
    "all_day": true,
