@@ -6,6 +6,9 @@
 # Wie weit in die Zukunft sollen Events in den Kalender? (Tage)
 horizon_days: 400
 
+# Protokoll: bei Terminlisten die gefundenen Events auflisten (+ = übernommen, - = aussortiert)
+log_events: true
+
 # Quellen. "trust_all: true" heißt: ALLE Events dieser Seite übernehmen
 # (sinnvoll bei Großveranstaltern wie dem Olympiapark).
 sources:
@@ -22,48 +25,69 @@ sources:
   - name: SAP Garden
     url: https://www.sapgarden.com/de/kalender/events
     trust_all: true
-  - name: Allianz Arena
-    url: https://allianz-arena.com/
-    trust_all: true
-  - name: Zenith
-    url: https://www.zenith-muenchen.de/
-    trust_all: true
   - name: Tollwood
     url: https://www.tollwood.de/
     trust_all: true
+    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
+    max_events: 3
+    event_name: Tollwood Festival
+    location: Theresienwiese / Olympiapark
   - name: MASH
     url: https://www.munich-mash.com/
     trust_all: true
+    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
+    max_events: 3
+    event_name: MASH Festival
+    location: Olympiapark
   - name: Corso Leopold
     url: https://www.corso-leopold.de/
     trust_all: true
+    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
+    max_events: 3
+    location: Leopoldstraße
   - name: CSD München
     url: https://www.csd-muenchen.de/
     trust_all: true
+    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
+    max_events: 3
+    location: Innenstadt
   - name: Oktoberfest
     url: https://www.oktoberfest.de/
     trust_all: true
+    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
+    max_events: 3
+    location: Theresienwiese
   - name: Auer Dult
     url: https://www.auerdult.de/
     trust_all: true
-  - name: IN München Märkte
-    url: https://www.in-muenchen.de/maerkte
-    trust_all: true
+    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
+    max_events: 3
+    location: Mariahilfplatz
   - name: Hofflohmärkte
     url: https://www.hofflohmaerkte.de/
     trust_all: true
+    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
+    max_events: 3
+    event_name: Hofflohmarkt
   - name: Midnight Bazar
     url: https://midnightbazar.de/events
     trust_all: true
   - name: Markt der Sinne
     url: https://www.markt-der-sinne.de/
     trust_all: true
+    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
+    max_events: 3
   - name: Street Food Festival
     url: https://street-food-festival.de/
     trust_all: true
+    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
+    max_events: 3
   - name: Kreativmärkte
     url: https://www.kreativmaerkte.de/
     trust_all: true
+    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
+    max_events: 3
+    event_name: Kreativmarkt
 
 # Interessenprofil: Großveranstaltungen aller Art und alle Märkte,
 # nicht jede beliebige Club-Party.

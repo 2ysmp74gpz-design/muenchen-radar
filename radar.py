@@ -170,6 +170,72 @@ def extract_list_events(html, base_url, source_name):
     return events
 
 
+MONTHS = {"januar": 1, "februar": 2, "märz": 3, "maerz": 3, "april": 4, "mai": 5, "juni": 6,
+          "juli": 7, "august": 8, "september": 9, "oktober": 10, "november": 11, "dezember": 12}
+MON = "(" + "|".join(sorted(MONTHS, key=len, reverse=True)) + ")"
+P_CROSS = re.compile(r"(\d{1,2})\.\s*" + MON + r"\s*(?:bis|-|–)\s*(\d{1,2})\.\s*" + MON + r"\s+(\d{4})", re.I)
+P_SAME = re.compile(r"(\d{1,2})\.?\s*(?:/|und|&|bis|-|–)\s*(\d{1,2})\.\s*" + MON + r"\s+(\d{4})", re.I)
+P_NAME = re.compile(r"(\d{1,2})\.\s*" + MON + r"\s+(\d{4})", re.I)
+
+
+def find_dates(text):
+    """Findet Datumsangaben MIT Jahreszahl (Tag.Monat.Jahr, '8./9. Mai 2027', '18. Sept bis 3. Okt 2027').
+    Angaben ohne Jahr werden bewusst ignoriert, damit alte Meldungen keine falschen Termine erzeugen."""
+    found = []
+
+    def run(pattern, build):
+        nonlocal text
+        spans = []
+        for m in pattern.finditer(text):
+            try:
+                found.append(build(m))
+            except ValueError:
+                pass
+            spans.append(m.span())
+        chars = list(text)
+        for a, b in spans:
+            for k in range(a, b):
+                chars[k] = " "
+        text = "".join(chars)
+
+    mo = lambda name: MONTHS[name.lower()]
+    run(P_CROSS, lambda m: (dt.date(int(m.group(5)) - (1 if mo(m.group(2)) > mo(m.group(4)) else 0), mo(m.group(2)), int(m.group(1))),
+                            dt.date(int(m.group(5)), mo(m.group(4)), int(m.group(3)))))
+    run(P_SAME, lambda m: (dt.date(int(m.group(4)), mo(m.group(3)), int(m.group(1))),
+                           dt.date(int(m.group(4)), mo(m.group(3)), int(m.group(2)))))
+    run(RE_RANGE, lambda m: (dt.date(int(m.group(3)) if m.group(3) else int(m.group(6)) - (1 if int(m.group(2)) > int(m.group(5)) else 0),
+                                     int(m.group(2)), int(m.group(1))),
+                             dt.date(int(m.group(6)), int(m.group(5)), int(m.group(4)))))
+    run(P_NAME, lambda m: (dt.date(int(m.group(3)), mo(m.group(2)), int(m.group(1))),) * 2)
+    run(RE_DATE, lambda m: (dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1))),) * 2)
+    return found
+
+
+def extract_single_events(html, src, today, horizon):
+    """Für Seiten eines einzelnen Festes: die nächsten Termine aus dem Text lesen."""
+    soup = BeautifulSoup(html, "html.parser")
+    parts = []
+    for m in soup.find_all("meta"):
+        if (m.get("name") in ("description",) or m.get("property") in ("og:description", "og:title")) and m.get("content"):
+            parts.append(m["content"])
+    if soup.title and soup.title.string:
+        parts.append(soup.title.string)
+    for tag in soup(["script", "style", "noscript", "svg"]):
+        tag.decompose()
+    parts.append(soup.get_text("\n"))
+    text = re.sub(r"[ \t\r\f\v]+", " ", "\n".join(parts))
+    upcoming = sorted({(a, b) for a, b in find_dates(text) if b >= today and a <= horizon and a <= b})
+    events = []
+    for a, b in upcoming[: int(src.get("max_events", 3))]:
+        node = {"name": src.get("event_name", src["name"]), "startDate": a.isoformat(),
+                "endDate": b.isoformat() if b != a else None, "location": src.get("location", ""),
+                "url": src["url"], "description": "Datum automatisch von der Webseite gelesen, bitte prüfen."}
+        ev = node_to_event(node, src["name"], src["url"])
+        if ev:
+            events.append(ev)
+    return events
+
+
 def walk(node):
     """Findet in verschachtelten JSON-Daten alle Objekte vom Typ Event."""
     if isinstance(node, list):
@@ -366,7 +432,7 @@ def source_urls(src, today):
     if not n:
         return [src["url"]]
     p = src.get("month_params", {"start": "startDate", "end": "endDate"})
-    urls = []
+    urls = [src["url"]]
     y, m = today.year, today.month
     for i in range(n):
         first = today if i == 0 else dt.date(y, m, 1)
@@ -380,10 +446,14 @@ def source_urls(src, today):
 
 
 def collect(src, cfg, today):
-    """Gibt (Liste von Events, Verfahren) zurück."""
+    """Gibt (Liste von Events, Verfahren) zurück. parser: auto | structured | list | single"""
     urls = source_urls(src, today)
-    structured, listed, last_err, ok = [], [], None, 0
-    for u in urls:
+    horizon = today + dt.timedelta(days=int(cfg.get("horizon_days", 400)))
+    mode = src.get("parser", "auto")
+    structured, listed, single, last_err, ok = [], [], [], None, 0
+    for i, u in enumerate(urls):
+        if i:
+            time.sleep(1)
         try:
             html = fetch(u)
         except Exception as e:
@@ -394,10 +464,16 @@ def collect(src, cfg, today):
             ev = node_to_event(node, src["name"], src["url"])
             if ev:
                 structured.append(ev)
-        listed.extend(extract_list_events(html, u, src["name"]))
+        if mode in ("auto", "list"):
+            listed.extend(extract_list_events(html, u, src["name"]))
+        if mode == "single":
+            single.extend(extract_single_events(html, src, today, horizon))
     if not ok:
         raise last_err
-    mode = src.get("parser", "auto")
+    if ok < len(urls):
+        print(f"  ({src['name']}: {ok} von {len(urls)} Seiten geladen)")
+    if mode == "single":
+        return single, "Datum von Seite"
     if mode == "structured" or (mode == "auto" and structured):
         return structured, "strukturiert"
     return listed, "Terminliste"
@@ -422,11 +498,14 @@ def main():
         found = kept = new = 0
         try:
             candidates, how = collect(src, cfg, today)
+            detail = []
             for ev in candidates:
                 found += 1
                 if not (end_date(ev) >= today - dt.timedelta(days=1) and start_date(ev) <= horizon):
                     continue
-                if not is_relevant(ev, src, cfg["interests"]):
+                relevant = is_relevant(ev, src, cfg["interests"])
+                detail.append(f"   {'+' if relevant else '-'} {ev['start'][:10]} {ev['name'][:55]}")
+                if not relevant:
                     continue
                 kept += 1
                 eid = event_id(ev)
@@ -435,6 +514,9 @@ def main():
                     new_events.append(ev)
                     new += 1
             print(f"{src['name']} ({how}): {found} gefunden, {kept} relevant, {new} neu")
+            if how != "strukturiert" and cfg.get("log_events", True):
+                for line in detail[:12]:
+                    print(line)
         except Exception as e:  # eine kaputte Quelle darf nicht alles stoppen
             print(f"{src['name']}: FEHLER ({type(e).__name__}: {str(e)[:160]})")
 
