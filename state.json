@@ -128,6 +128,17 @@
    "start": "2027-09-25T19:30:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=3"
   },
+  "101f750494e6f801": {
+   "all_day": true,
+   "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": "2027-05-16",
+   "location": "",
+   "manual": true,
+   "name": "Munich Creative Business Week",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-05-10",
+   "url": ""
+  },
   "11d4bf5e2aae8e0a": {
    "all_day": false,
    "description": "",
@@ -157,6 +168,17 @@
    "name": "Cavalluna",
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-02-20",
+   "url": ""
+  },
+  "1733831380aeae7a": {
+   "all_day": true,
+   "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": null,
+   "location": "Fischbrunnen",
+   "manual": true,
+   "name": "Geldbeutelwaschen",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-02-10",
    "url": ""
   },
   "19019ab9d99338d3": {
@@ -190,16 +212,6 @@
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-04-14",
    "url": ""
-  },
-  "1dd2f4dc2c2b50c3": {
-   "all_day": true,
-   "description": "",
-   "end": "2027-10-31",
-   "location": "Olympiahalle",
-   "name": "SPIDER MURPHY GANG - 50 Jahre Jubiläumskonzert",
-   "source": "Olympiahalle (muenchen.de)",
-   "start": "2027-10-30",
-   "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=3"
   },
   "1dfee8e3a75486b2": {
    "all_day": true,
@@ -243,16 +255,6 @@
    "start": "2027-09-11",
    "url": ""
   },
-  "239c2db0d105a53c": {
-   "all_day": true,
-   "description": "Datum automatisch von der Webseite gelesen, bitte prüfen.",
-   "end": null,
-   "location": "Theresienwiese / Olympiapark",
-   "name": "Tollwood Festival",
-   "source": "Tollwood",
-   "start": "2026-12-31",
-   "url": "https://www.tollwood.de/"
-  },
   "23e9787178020187": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -262,6 +264,17 @@
    "name": "BMW Open",
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-04-10",
+   "url": ""
+  },
+  "26477c03fcd04b4a": {
+   "all_day": true,
+   "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": "2027-12-23",
+   "location": "verschiedene Standorte",
+   "manual": true,
+   "name": "Weihnachtsmärkte in München (Advent)",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-11-28",
    "url": ""
   },
   "27181db39f155bec": {
@@ -486,6 +499,17 @@
    "start": "2027-01-21T19:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
+  "4546af26a6c4e4e7": {
+   "all_day": true,
+   "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": "2027-04-04",
+   "location": "Circus Krone",
+   "manual": true,
+   "name": "Circus Krone Winterprogramm",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2026-12-25",
+   "url": ""
+  },
   "474c1391e3d507d7": {
    "all_day": false,
    "description": "",
@@ -652,6 +676,17 @@
    "start": "2027-04-15T20:00:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=2"
   },
+  "554dce7f9dbacf4e": {
+   "all_day": true,
+   "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": "2027-02-14",
+   "location": "",
+   "manual": true,
+   "name": "f.re.e",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-02-10",
+   "url": ""
+  },
   "55f4e7ee8dae527d": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -747,6 +782,17 @@
    "start": "2027-02-13T19:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
+  "67290e4120aa8abc": {
+   "all_day": true,
+   "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": null,
+   "location": "Altstadt",
+   "manual": true,
+   "name": "Gärtnerjahrtag",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-08-03",
+   "url": ""
+  },
   "67d90d99a6c13319": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -767,6 +813,17 @@
    "source": "Olympiahalle (muenchen.de)",
    "start": "2027-06-08T20:00:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=2"
+  },
+  "6dbf6a50e6f57e0d": {
+   "all_day": true,
+   "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": null,
+   "location": "",
+   "manual": true,
+   "name": "Spider Murphy Gang",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-10-30",
+   "url": ""
   },
   "6dc187027fb91f03": {
    "all_day": true,
@@ -933,16 +990,6 @@
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-12-31",
    "url": ""
-  },
-  "8b67708267e9eaf9": {
-   "all_day": true,
-   "description": "",
-   "end": "2026-12-26",
-   "location": "Circus Krone",
-   "name": "Circus Krone Winterprogramm 2026-27",
-   "source": "muenchen.de Termine der Woche",
-   "start": "2026-12-25",
-   "url": "https://www.muenchen.de/veranstaltungen/musical/zirkus/circus-krone-winterprogramm-2026-27"
   },
   "8e08cb36a4daa1d3": {
    "all_day": true,
@@ -1207,6 +1254,17 @@
    "start": "2027-07-24",
    "url": ""
   },
+  "b20eb69802d73b87": {
+   "all_day": true,
+   "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": null,
+   "location": "Marienplatz",
+   "manual": true,
+   "name": "Münchner Faschingsprinzenpaar",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-01-05",
+   "url": ""
+  },
   "b2fb3a0f5633ab33": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -1430,6 +1488,17 @@
    "start": "2027-11-20T18:30:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=4"
   },
+  "d6288068292f3dbb": {
+   "all_day": true,
+   "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": null,
+   "location": "Viktualienmarkt",
+   "manual": true,
+   "name": "Neuer Maibaum",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-05-09",
+   "url": ""
+  },
   "dbd49001bf2ba669": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -1564,6 +1633,17 @@
    "source": "Olympiahalle (muenchen.de)",
    "start": "2027-03-22T19:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=1"
+  },
+  "e8d1d8cadeab5ac1": {
+   "all_day": true,
+   "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": null,
+   "location": "Viktualienmarkt",
+   "manual": true,
+   "name": "Tanz der Marktweiber",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-02-09",
+   "url": ""
   },
   "e94825752d5b2f71": {
    "all_day": true,
@@ -1774,6 +1854,17 @@
    "start": "2027-04-09T19:30:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=1"
   },
+  "fd76c8c0e8c865dd": {
+   "all_day": true,
+   "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": null,
+   "location": "",
+   "manual": true,
+   "name": "1. Mai (Maifeiern)",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-05-01",
+   "url": ""
+  },
   "fea449da07ddddb9": {
    "all_day": false,
    "description": "",
@@ -1786,5 +1877,5 @@
   }
  },
  "initialized": true,
- "version": 4
+ "version": 5
 }
