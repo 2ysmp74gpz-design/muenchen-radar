@@ -61,12 +61,6 @@ sources:
     parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
     max_events: 3
     location: Mariahilfplatz
-  - name: Hofflohmärkte
-    url: https://www.hofflohmaerkte.de/
-    trust_all: true
-    parser: single        # Datum steht im Seitentext (nur Angaben mit Jahreszahl)
-    max_events: 3
-    event_name: Hofflohmarkt
   - name: Midnight Bazar
     url: https://midnightbazar.de/events
     trust_all: true
@@ -252,3 +246,44 @@ manual_events:
   - {name: "Gärtnerjahrtag", start: "2027-08-03", location: "Altstadt"}
   - {name: "Spider Murphy Gang", start: "2027-10-30"}
   - {name: "Weihnachtsmärkte in München (Advent)", start: "2027-11-28", end: "2027-12-23", location: "verschiedene Standorte"}
+  - {name: "Hofflohmarkt Hadern", start: "2027-04-03", location: "Hadern", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Stadtparkviertel", start: "2027-04-11", location: "Stadtparkviertel", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Kieferngarten", start: "2027-04-18", location: "Kieferngarten", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Thalkirchen", start: "2027-04-24", location: "Thalkirchen", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Moosach", start: "2027-05-02", location: "Moosach", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Englschalking & Daglfing", start: "2027-05-09", location: "Englschalking & Daglfing", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Berg am Laim", start: "2027-05-29", location: "Berg am Laim", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Viehhofviertel", start: "2027-06-05", location: "Viehhofviertel", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Bogenhausen", start: "2027-06-11", location: "Bogenhausen", note: "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Haidhausen", start: "2027-06-12", location: "Haidhausen", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Nymphenburg", start: "2027-06-18", location: "Nymphenburg", note: "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Maxvorstadt", start: "2027-06-19", location: "Maxvorstadt", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Gern", start: "2027-06-25", location: "Gern", note: "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Neuhausen", start: "2027-06-26", location: "Neuhausen", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Mittersendling", start: "2027-06-27", location: "Mittersendling", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Untermenzing", start: "2027-07-02", location: "Untermenzing", note: "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Obermenzing", start: "2027-07-03", location: "Obermenzing", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Allach", start: "2027-07-04", location: "Allach", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Harlaching", start: "2027-07-09", location: "Harlaching", note: "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Freiham", start: "2027-07-11", location: "Freiham", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Forstenried", start: "2027-07-16", location: "Forstenried", note: "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Solln & Obersendling", start: "2027-07-17", location: "Solln & Obersendling", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Fürstenried & Maxhof", start: "2027-07-18", location: "Fürstenried & Maxhof", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Lehel", start: "2027-07-23", location: "Lehel", note: "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Laim", start: "2027-07-24", location: "Laim", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Österreicher Viertel", start: "2027-07-25", location: "Österreicher Viertel", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Westparkviertel", start: "2027-07-31", location: "Westparkviertel", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Trudering", start: "2027-09-04", location: "Trudering", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Waldtrudering", start: "2027-09-05", location: "Waldtrudering", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Ramersdorf", start: "2027-09-11", location: "Ramersdorf", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Feldmoching", start: "2027-09-12", location: "Feldmoching", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Aubing", start: "2027-09-18", location: "Aubing", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Lochhausen", start: "2027-09-19", location: "Lochhausen", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Obergiesing", start: "2027-09-25", location: "Obergiesing", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Hasenbergl & Am Hart", start: "2027-09-26", location: "Hasenbergl & Am Hart", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Obere & Untere Au", start: "2027-10-02", location: "Obere & Untere Au", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Untergiesing", start: "2027-10-09", location: "Untergiesing", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Johanneskirchen", start: "2027-10-10", location: "Johanneskirchen", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Sendling", start: "2027-10-16", location: "Sendling", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Alt-Perlach", start: "2027-10-17", location: "Alt-Perlach", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Hofflohmarkt Milbertshofen", start: "2027-10-23", location: "Milbertshofen", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
