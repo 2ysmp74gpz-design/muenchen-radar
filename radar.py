@@ -31,6 +31,7 @@ STATE_FILE = ROOT / "state.json"
 ICS_FILE = ROOT / "docs" / "muenchen-events.ics"
 BERLIN = ZoneInfo("Europe/Berlin")
 UTC = ZoneInfo("UTC")
+STATE_VERSION = 3
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; MuenchenEventRadar/0.1)"}
 
 
@@ -211,6 +212,47 @@ def find_dates(text):
     return found
 
 
+NY_CROSS = re.compile(r"(\d{1,2})\.\s*" + MON + r"\s*(?:bis|-|–)\s*(\d{1,2})\.\s*" + MON, re.I)
+NY_SAME = re.compile(r"(\d{1,2})\.?\s*(?:/|und|&|bis|-|–)\s*(\d{1,2})\.\s*" + MON, re.I)
+
+
+def find_dates_noyear(text, today):
+    """Rückfallebene: Zeiträume ohne Jahr ('29. Juli bis 7. August'; Einzeldaten ohne Jahr sind zu unsicher). Das Jahr wird auf das nächste
+    passende gesetzt, aber nur, wenn es irgendwo auf der Seite vorkommt (z.B. 'MASH 2027')."""
+    found = []
+    mo = lambda name: MONTHS[name.lower()]
+    original = text
+
+    def resolve(d1, m1, d2, m2):
+        for y in (today.year, today.year + 1):
+            try:
+                a = dt.date(y - (1 if m1 > m2 else 0), m1, d1)
+                b = dt.date(y, m2, d2)
+            except ValueError:
+                return None
+            if b >= today:
+                return (a, b) if str(y) in original and a <= b else None
+        return None
+
+    blank = text
+    for pattern, build in (
+        (NY_CROSS, lambda m: resolve(int(m.group(1)), mo(m.group(2)), int(m.group(3)), mo(m.group(4)))),
+        (NY_SAME, lambda m: resolve(int(m.group(1)), mo(m.group(3)), int(m.group(2)), mo(m.group(3)))),
+    ):
+        spans = []
+        for m in pattern.finditer(blank):
+            r = build(m)
+            if r:
+                found.append(r)
+            spans.append(m.span())
+        chars = list(blank)
+        for a, b in spans:
+            for k in range(a, b):
+                chars[k] = " "
+        blank = "".join(chars)
+    return found
+
+
 def extract_single_events(html, src, today, horizon):
     """Für Seiten eines einzelnen Festes: die nächsten Termine aus dem Text lesen."""
     soup = BeautifulSoup(html, "html.parser")
@@ -224,7 +266,10 @@ def extract_single_events(html, src, today, horizon):
         tag.decompose()
     parts.append(soup.get_text("\n"))
     text = re.sub(r"[ \t\r\f\v]+", " ", "\n".join(parts))
-    upcoming = sorted({(a, b) for a, b in find_dates(text) if b >= today and a <= horizon and a <= b})
+    explicit = [(a, b) for a, b in find_dates(text) if b >= today and a <= horizon and a <= b]
+    if not explicit:  # nur wenn gar keine Angabe mit Jahr gefunden wurde
+        explicit = [(a, b) for a, b in find_dates_noyear(text, today) if a <= horizon]
+    upcoming = sorted(set(explicit))
     events = []
     for a, b in upcoming[: int(src.get("max_events", 3))]:
         node = {"name": src.get("event_name", src["name"]), "startDate": a.isoformat(),
@@ -340,7 +385,9 @@ def is_relevant(ev, source_cfg, interests):
         return True
     if any(v in text for v in interests.get("big_venues", [])):
         return True
-    return any(k in text for k in interests.get("include_keywords", []))
+    if any(k in text for k in interests.get("include_keywords", [])):
+        return True
+    return any(re.search(r"\b" + re.escape(w) + r"\b", text) for w in interests.get("include_words", []))
 
 
 def event_id(ev):
@@ -428,6 +475,9 @@ def notify(message, title):
 
 def source_urls(src, today):
     """Normalerweise eine Adresse; mit 'months' eine pro Monat (für Seiten mit Datumsfilter)."""
+    pages = int(src.get("pages", 0))
+    if pages:
+        return [src["url"]] + [f"{src['url']}?page={i}" for i in range(1, pages)]
     n = int(src.get("months", 0))
     if not n:
         return [src["url"]]
@@ -450,7 +500,7 @@ def collect(src, cfg, today):
     urls = source_urls(src, today)
     horizon = today + dt.timedelta(days=int(cfg.get("horizon_days", 400)))
     mode = src.get("parser", "auto")
-    structured, listed, single, last_err, ok = [], [], [], None, 0
+    structured, listed, single, last_err, ok, streak = [], [], [], None, 0, 0
     for i, u in enumerate(urls):
         if i:
             time.sleep(1)
@@ -458,7 +508,11 @@ def collect(src, cfg, today):
             html = fetch(u)
         except Exception as e:
             last_err = e
+            streak += 1
+            if streak >= 2 and i >= 1 and len(urls) > 2:
+                break  # Seite lehnt die Anfragen ab, weitere Versuche sparen wir uns
             continue
+        streak = 0
         ok += 1
         for node in extract_event_nodes(html):
             ev = node_to_event(node, src["name"], src["url"])
@@ -483,9 +537,13 @@ def collect(src, cfg, today):
 
 def main():
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
-    state = {"initialized": False, "events": {}}
+    state = {"initialized": False, "events": {}, "version": STATE_VERSION}
     if STATE_FILE.exists():
-        state = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+        old = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+        if old.get("version") == STATE_VERSION:
+            state = old
+        else:
+            print("Hinweis: Filter wurde geändert, die Eventliste wird neu aufgebaut.")
     first_run = not state.get("initialized")
     events = state["events"]
 
@@ -504,7 +562,7 @@ def main():
                 if not (end_date(ev) >= today - dt.timedelta(days=1) and start_date(ev) <= horizon):
                     continue
                 relevant = is_relevant(ev, src, cfg["interests"])
-                detail.append(f"   {'+' if relevant else '-'} {ev['start'][:10]} {ev['name'][:55]}")
+                detail.append(f"   {'+' if relevant else '-'} {ev['start'][:10]} {ev['name'][:45]} [{ev['location'][:25]}]")
                 if not relevant:
                     continue
                 kept += 1
@@ -529,6 +587,7 @@ def main():
     ICS_FILE.parent.mkdir(exist_ok=True)
     ICS_FILE.write_text(build_ics(events), encoding="utf-8", newline="")
     state["initialized"] = True
+    state["version"] = STATE_VERSION
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
     # Benachrichtigung

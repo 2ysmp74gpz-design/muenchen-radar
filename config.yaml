@@ -18,10 +18,13 @@ sources:
     months: 12            # lädt jeden der nächsten 12 Monate einzeln
   - name: muenchen.de Termine der Woche
     url: https://www.muenchen.de/veranstaltungen/event/termine-der-woche
+    pages: 6              # lädt zusätzlich ?page=1 bis ?page=5, endet bei Fehlern
   - name: muenchen.de Feste und Festivals
     url: https://www.muenchen.de/veranstaltungen/event/feste-festivals
+    pages: 6              # lädt zusätzlich ?page=1 bis ?page=5, endet bei Fehlern
   - name: muenchen.de Konzerte
     url: https://www.muenchen.de/veranstaltungen/event/konzerte
+    pages: 6              # lädt zusätzlich ?page=1 bis ?page=5, endet bei Fehlern
   - name: SAP Garden
     url: https://www.sapgarden.com/de/kalender/events
     trust_all: true
@@ -107,25 +110,32 @@ interests:
     - circus krone
     - odeonsplatz
     - marienplatz
-  # Stichwörter im Titel oder in der Beschreibung
+  # Stichwörter im Titel oder in der Beschreibung (Teilwort genügt)
   include_keywords:
     - festival
     - open air
-    - konzert
-    - tour
-    - markt
+    - openair
     - flohmarkt
     - dult
-    - lauf
     - marathon
     - krampus
     - christkindl
+    - weihnachtsmarkt
     - volksfest
     - stadtfest
     - corso
     - csd
     - weltmeisterschaft
+    - europameisterschaft
+    - wiesn
+    - tollwood
+  # Nur als ganzes Wort (sonst trifft "lauf" auch "Verlauf", "markt" auch "Supermarkt")
+  include_words:
+    - markt
+    - märkte
+    - lauf
     - derby
+    - tour
   # Wird immer aussortiert
   exclude_keywords:
     - clubnacht
@@ -133,6 +143,10 @@ interests:
     - afterwork
     - dj set
     - ladies night
+    - führung
+    - lesung
+    - kinderkonzert
+    - ausstellung
 
 # Benachrichtigung aufs iPhone (ntfy). Das Thema steht NICHT hier,
 # sondern als geheimer Wert (Secret) bei GitHub.
