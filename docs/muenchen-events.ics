@@ -5,509 +5,2031 @@ PRODID:-//Muenchen Radar//DE
 X-WR-CALNAME:München Events
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
+UID:fa0820063b4803b6@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+SUMMARY:Märchenbazar
+LOCATION:Olympiapark Süd
+URL:https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christ
+ kindlmarkt/maerchenbazar
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\n\nhttps://www.muenchen.d
+ e/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/maerchenbazar
+END:VEVENT
+BEGIN:VEVENT
 UID:86eb762bdb787380@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261227
 SUMMARY:Christkindlmarkt und Winterdorf unterm Maibaum
-LOCATION:-
+LOCATION:Luise-Kiesselbach-Platz
 URL:https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christ
  kindlmarkt/christkindlmarkt-am-luise-kiesselbach
-DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
- veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/christkindlmarkt
- -am-luise-kiesselbach
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\n\nhttps://www.muenchen.d
+ e/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/christkindlmar
+ kt-am-luise-kiesselbach
 END:VEVENT
 BEGIN:VEVENT
 UID:8b67708267e9eaf9@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261227
 SUMMARY:Circus Krone Winterprogramm 2026-27
-LOCATION:-
+LOCATION:Circus Krone
 URL:https://www.muenchen.de/veranstaltungen/musical/zirkus/circus-krone-win
  terprogramm-2026-27
-DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
- veranstaltungen/musical/zirkus/circus-krone-winterprogramm-2026-27
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\n\nhttps://www.muenchen.d
+ e/veranstaltungen/musical/zirkus/circus-krone-winterprogramm-2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:3a0232b1ed7ed11c@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20261225T100000Z
 DTEND:20270103T150000Z
 SUMMARY:FLARE Festival
 LOCATION:Paketposthalle / Pineapple Park\, Arnulfstraße 195–199\, Münch
  en
 URL:https://midnightbazar.de/events/143
-DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/143
-END:VEVENT
-BEGIN:VEVENT
-UID:9ff2f1cba6e382c8@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Circus Krone Winterprogramm 2026-27
-LOCATION:-
-URL:https://www.muenchen.de/veranstaltungen/musical/zirkus/circus-krone-win
- terprogramm-2026-27
-DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
- veranstaltungen/musical/zirkus/circus-krone-winterprogramm-2026-27
-END:VEVENT
-BEGIN:VEVENT
-UID:05be879fbc1cfcb9@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART:20261226T100000Z
-DTEND:20261226T120000Z
-SUMMARY:Christkindlmarkt und Winterdorf unterm Maibaum
-LOCATION:-
-URL:https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christ
- kindlmarkt/christkindlmarkt-am-luise-kiesselbach
-DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
- veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/christkindlmarkt
- -am-luise-kiesselbach
-END:VEVENT
-BEGIN:VEVENT
-UID:aff7dd139ec0ff14@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Circus Krone Winterprogramm 2026-27
-LOCATION:-
-URL:https://www.muenchen.de/veranstaltungen/musical/zirkus/circus-krone-win
- terprogramm-2026-27
-DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
- veranstaltungen/musical/zirkus/circus-krone-winterprogramm-2026-27
-END:VEVENT
-BEGIN:VEVENT
-UID:683685c1c7ab00a3@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART:20261227T100000Z
-DTEND:20261227T120000Z
-SUMMARY:Christkindlmarkt und Winterdorf unterm Maibaum
-LOCATION:-
-URL:https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christ
- kindlmarkt/christkindlmarkt-am-luise-kiesselbach
-DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
- veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/christkindlmarkt
- -am-luise-kiesselbach
-END:VEVENT
-BEGIN:VEVENT
-UID:302e7ab43c0959c7@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART:20261227T120000Z
-DTEND:20261227T140000Z
-SUMMARY:Weihnachtsmarkt Alpenwahn
-LOCATION:-
-URL:https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christ
- kindlmarkt/weihnachtsmarkt-alpenwahn
-DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
- veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsmarkt-
- alpenwahn
+DESCRIPTION:Quelle: Midnight Bazar\nWhere Art Finds People: Urban Art triff
+ t klassische bildende Kunst. Über zwei Wochen Ausstellung\, Artist Sessio
+ ns\, Live-Performances und Musik in der Paketposthalle.\nhttps://midnightb
+ azar.de/events/143
 END:VEVENT
 BEGIN:VEVENT
 UID:5268ce192aaa09b1@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20261230T183000Z
 DTEND:20261230T203000Z
 SUMMARY:BLASTING BAVARIA TOUR
-LOCATION:-
+LOCATION:Backstage
 URL:https://www.muenchen.de/veranstaltungen/event/konzerte
-DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
- tungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\n\nhttps://www.muenchen.de/veranst
+ altungen/event/konzerte
 END:VEVENT
 BEGIN:VEVENT
 UID:239c2db0d105a53c@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Tollwood Festival
 LOCATION:Theresienwiese / Olympiapark
 URL:https://www.tollwood.de/
-DESCRIPTION:Quelle: Tollwood\nhttps://www.tollwood.de/
+DESCRIPTION:Quelle: Tollwood\nDatum automatisch von der Webseite gelesen\, 
+ bitte prüfen.\nhttps://www.tollwood.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:9f86d7f5c87cd31f@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20261231T100000Z
 DTEND:20261231T140000Z
 SUMMARY:41. MRRC Silvesterlauf
 LOCATION:Olympiapark München
 URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Olympiapark\n\nhttps://www.olympiapark.de/de/veranstalt
+ ungen
 END:VEVENT
 BEGIN:VEVENT
 UID:df5072701a4ad04f@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270102T140000Z
 DTEND:20270102T230000Z
 SUMMARY:Riesen-Nachtflohmarkt im Printhouse
 LOCATION:Printhouse P10\, Dessauer Straße 10\, München
 URL:https://midnightbazar.de/marktinfos/riesen-nachtflohmarkt
-DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/marktinfos/rie
- sen-nachtflohmarkt
+DESCRIPTION:Quelle: Midnight Bazar\nDrei Hallen voller Flohmarkt. Über 10.
+ 000 m²\, alles drinnen\, alles beheizt.\nhttps://midnightbazar.de/marktin
+ fos/riesen-nachtflohmarkt
 END:VEVENT
 BEGIN:VEVENT
-UID:d80c06428868852d@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART:20270106T150000Z
-DTEND:20270110T160000Z
-SUMMARY:Holiday on Ice
+UID:9093cfa2444e9aed@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270111
+SUMMARY:Holiday on Ice: Mirage
 LOCATION:Olympiahalle
-URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:72114cc325ba058a@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270107T190000Z
 DTEND:20270107T210000Z
 SUMMARY:Das Phantom der Oper
 LOCATION:Kleine Olympiahalle
 URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Olympiapark\n\nhttps://www.olympiapark.de/de/veranstalt
+ ungen
 END:VEVENT
 BEGIN:VEVENT
 UID:f994f38713d651f7@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270108T160000Z
 DTEND:20270108T220000Z
 SUMMARY:Midnightbazar · Nachtflohmarkt
 LOCATION:Paketposthalle / Pineapple Park\, Arnulfstraße 195–199\, Münch
  en
 URL:https://midnightbazar.de/marktinfos/nachtflohmarkt
-DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/marktinfos/nac
- htflohmarkt
+DESCRIPTION:Quelle: Midnight Bazar\nSecondhand-Schätze\, Live-Musik\, Stre
+ etfood und Drinks – bis spät in die Nacht.\nhttps://midnightbazar.de/ma
+ rktinfos/nachtflohmarkt
 END:VEVENT
 BEGIN:VEVENT
 UID:3dc90cac31702d3b@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270109T080000Z
 DTEND:20270109T120000Z
 SUMMARY:Kinderflohmarkt mit Mitmachzaubershow
 LOCATION:Paketposthalle / Pineapple Park\, Arnulfstraße 195–199\, Münch
  en
 URL:https://midnightbazar.de/marktinfos/kinderflohmarkt
-DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/marktinfos/kin
- derflohmarkt
-END:VEVENT
-BEGIN:VEVENT
-UID:b49fd55b2ed275f2@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART:20270109T160000Z
-DTEND:20270109T220000Z
-SUMMARY:Midnightbazar · Nachtflohmarkt
-LOCATION:Paketposthalle / Pineapple Park\, Arnulfstraße 195–199\, Münch
- en
-URL:https://midnightbazar.de/events/137?day=samstag
-DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/137?day
- =samstag
+DESCRIPTION:Quelle: Midnight Bazar\nKindersachen kaufen und verkaufen – m
+ it Kaffee\, Kuchen und Mitmachzaubershow.\nhttps://midnightbazar.de/markti
+ nfos/kinderflohmarkt
 END:VEVENT
 BEGIN:VEVENT
 UID:4e5e820cfe815d3b@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270110T170000Z
 DTEND:20270110T210000Z
 SUMMARY:Der Herr der Ringe & Der Hobbit
 LOCATION:Kleine Olympiahalle
 URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Olympiapark\n\nhttps://www.olympiapark.de/de/veranstalt
+ ungen
+END:VEVENT
+BEGIN:VEVENT
+UID:df09064e73c38ffb@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270119
+SUMMARY:Handball-WM (Spiele in München)
+LOCATION:SAP Garden
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:c509e0e159383060@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270113T163000Z
 DTEND:20270118T220000Z
 SUMMARY:30. IHF Männer-Handball-Weltmeisterschaft
 LOCATION:SAP Garden
 URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Olympiapark\n\nhttps://www.olympiapark.de/de/veranstalt
+ ungen
+END:VEVENT
+BEGIN:VEVENT
+UID:5cb72f9a0dcda52f@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:André Rieu und sein Johann Strauss Orchester
+LOCATION:Olympiahalle
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:ba7a659974b68847@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270115T160000Z
 DTEND:20270115T220000Z
 SUMMARY:Midnightbazar · Nachtflohmarkt
 LOCATION:Paketposthalle / Pineapple Park\, Arnulfstraße 195–199\, Münch
  en
 URL:https://midnightbazar.de/events/146?day=day-1
-DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/146?day
- =day-1
+DESCRIPTION:Quelle: Midnight Bazar\nSecondhand-Schätze\, Live-Musik\, Stre
+ etfood und Drinks – bis spät in die Nacht.\nhttps://midnightbazar.de/ev
+ ents/146?day=day-1
 END:VEVENT
 BEGIN:VEVENT
-UID:a5071e67ab7549d6@muenchen-radar
-DTSTAMP:20261225T131139Z
+UID:e1969e2bc045074d@muenchen-radar
+DTSTAMP:20261225T131817Z
 DTSTART:20270115T183000Z
-DTEND:20270115T213000Z
-SUMMARY:André Rieu
+DTEND:20270115T203000Z
+SUMMARY:DIE WELTTOURNEE 2027
 LOCATION:Olympiahalle
-URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=
 END:VEVENT
 BEGIN:VEVENT
 UID:3126b060e8a0e088@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART:20270116T130000Z
-DTEND:20270116T210000Z
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
 SUMMARY:Feuerwerk der Turnkunst
 LOCATION:Olympiahalle
-URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
-END:VEVENT
-BEGIN:VEVENT
-UID:a10e1a77cd822961@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART:20270116T160000Z
-DTEND:20270116T220000Z
-SUMMARY:Midnightbazar · Nachtflohmarkt
-LOCATION:Paketposthalle / Pineapple Park\, Arnulfstraße 195–199\, Münch
- en
-URL:https://midnightbazar.de/events/146?day=samstag
-DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/146?day
- =samstag
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:1e9abda449a49c9a@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART:20270117T190000Z
-DTEND:20270118T220000Z
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270119
 SUMMARY:Die Fantastischen Vier
 LOCATION:Olympiahalle
-URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:e9ae2ff22b0e2439@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Nothing But Thieves
+LOCATION:Olympiahalle
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:4359d780baa2dca1@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270121T180000Z
 DTEND:20270121T210000Z
 SUMMARY:Ricchi e Poveri
 LOCATION:Olympiahalle
 URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Olympiapark\n\nhttps://www.olympiapark.de/de/veranstalt
+ ungen
 END:VEVENT
 BEGIN:VEVENT
 UID:9b626ddc07da33ad@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270123T160000Z
 DTEND:20270123T220000Z
 SUMMARY:Midnightbazar · Nachtflohmarkt
 LOCATION:Paketposthalle / Pineapple Park\, Arnulfstraße 195–199\, Münch
  en
 URL:https://midnightbazar.de/events/147
-DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/147
+DESCRIPTION:Quelle: Midnight Bazar\nSecondhand-Schätze\, Live-Musik\, Stre
+ etfood und Drinks – bis spät in die Nacht.\nhttps://midnightbazar.de/ev
+ ents/147
 END:VEVENT
 BEGIN:VEVENT
 UID:5479057c5af04784@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270123T170000Z
 DTEND:20270123T210000Z
 SUMMARY:Night of Freestyle
 LOCATION:Olympiahalle
 URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Olympiapark\n\nhttps://www.olympiapark.de/de/veranstalt
+ ungen
 END:VEVENT
 BEGIN:VEVENT
 UID:5058de18676c39ee@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270123T190000Z
 DTEND:20270123T213000Z
 SUMMARY:Sing for Joy mit Mano Michael
 LOCATION:Kleine Olympiahalle
 URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Olympiapark\n\nhttps://www.olympiapark.de/de/veranstalt
+ ungen
 END:VEVENT
 BEGIN:VEVENT
-UID:f193ef0f526a14a5@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART:20270127T190000Z
-DTEND:20270131T190000Z
-SUMMARY:Cirque du Soleil
+UID:b92072d44a62285f@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270201
+SUMMARY:Cirque du Soleil: OVO
 LOCATION:Olympiahalle
-URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:85f273a4ad8738aa@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270129T160000Z
 DTEND:20270129T220000Z
 SUMMARY:Midnightbazar · Nachtflohmarkt
 LOCATION:Paketposthalle / Pineapple Park\, Arnulfstraße 195–199\, Münch
  en
 URL:https://midnightbazar.de/events/148?day=day-1
-DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/148?day
- =day-1
+DESCRIPTION:Quelle: Midnight Bazar\nSecondhand-Schätze\, Live-Musik\, Stre
+ etfood und Drinks – bis spät in die Nacht.\nhttps://midnightbazar.de/ev
+ ents/148?day=day-1
 END:VEVENT
 BEGIN:VEVENT
-UID:17a5e2616fe52191@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART:20270130T160000Z
-DTEND:20270130T220000Z
-SUMMARY:Midnightbazar · Nachtflohmarkt
-LOCATION:Paketposthalle / Pineapple Park\, Arnulfstraße 195–199\, Münch
- en
-URL:https://midnightbazar.de/events/148?day=samstag
-DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/148?day
- =samstag
+UID:3dc14b5e9c40915b@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Faschingsumzug der Damischen Ritter
+LOCATION:Altstadt
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:27181db39f155bec@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART:20270202T180000Z
-DTEND:20270202T220000Z
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
 SUMMARY:Five Finger Death Punch
 LOCATION:Olympiahalle
-URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:aa48161ddcd72a17@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270211
+SUMMARY:Münchner Fasching
+LOCATION:Innenstadt
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:a6b5e0aec100f102@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270205T170000Z
 DTEND:20270205T210000Z
 SUMMARY:Die Eiskönigin 1&2
 LOCATION:Kleine Olympiahalle
 URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Olympiapark\n\nhttps://www.olympiapark.de/de/veranstalt
+ ungen
 END:VEVENT
 BEGIN:VEVENT
 UID:2d26a3877baec869@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270206T130000Z
 DTEND:20270206T210000Z
 SUMMARY:BEAT IT!
 LOCATION:Kleine Olympiahalle
 URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Olympiapark\n\nhttps://www.olympiapark.de/de/veranstalt
+ ungen
+END:VEVENT
+BEGIN:VEVENT
+UID:563e24c026361651@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270210
+SUMMARY:München narrisch
+LOCATION:Stachus bis Marienplatz
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:e08ad3b09515453b@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270207T170000Z
 DTEND:20270207T210000Z
 SUMMARY:The Music of Star Wars
 LOCATION:Kleine Olympiahalle
 URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Olympiapark\n\nhttps://www.olympiapark.de/de/veranstalt
+ ungen
 END:VEVENT
 BEGIN:VEVENT
 UID:907f55e151d89b18@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270213T170000Z
 DTEND:20270213T220000Z
 SUMMARY:80s Super Show
 LOCATION:Olympiahalle
 URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Olympiapark\n\nhttps://www.olympiapark.de/de/veranstalt
+ ungen
 END:VEVENT
 BEGIN:VEVENT
 UID:638f97a411177ce3@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART:20270213T180000Z
 DTEND:20270213T210000Z
 SUMMARY:We love MMA 93
 LOCATION:Kleine Olympiahalle
 URL:https://www.olympiapark.de/de/veranstaltungen
-DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
- gen
+DESCRIPTION:Quelle: Olympiapark\n\nhttps://www.olympiapark.de/de/veranstalt
+ ungen
 END:VEVENT
 BEGIN:VEVENT
-UID:66c18c853996a79e@muenchen-radar
-DTSTAMP:20261225T131139Z
-DTSTART;VALUE=DATE:20270424
-DTEND;VALUE=DATE:20270503
-SUMMARY:Auer Dult - Maidult
-LOCATION:-
-URL:https://www.muenchen.de/veranstaltungen/freizeit/feste-festivals/auer-d
- ult-2027
-DESCRIPTION:Quelle: muenchen.de Feste und Festivals\nhttps://www.muenchen.d
- e/veranstaltungen/freizeit/feste-festivals/auer-dult-2027
+UID:144b2a77f8f00a3b@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:Cavalluna
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
-UID:da1c8b540dffbb58@muenchen-radar
-DTSTAMP:20261225T131139Z
+UID:526ee87446f40cb0@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270223T190000Z
+DTEND:20270223T210000Z
+SUMMARY:XAVIER NAIDOO
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=1
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=1
+END:VEVENT
+BEGIN:VEVENT
+UID:dbd49001bf2ba669@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Rush
+LOCATION:Olympiahalle
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:fea449da07ddddb9@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270226T190000Z
+DTEND:20270226T210000Z
+SUMMARY:James Blunt
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=1
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=1
+END:VEVENT
+BEGIN:VEVENT
+UID:5fc40f41739fb9a4@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270227T190000Z
+DTEND:20270227T210000Z
+SUMMARY:INA MÜLLER und Band
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=1
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=1
+END:VEVENT
+BEGIN:VEVENT
+UID:6f61d3a81642756a@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270228T180000Z
+DTEND:20270228T200000Z
+SUMMARY:RIVERDANCE
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=1
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=1
+END:VEVENT
+BEGIN:VEVENT
+UID:c03e52cd2bbf1e13@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:One Vision of Queen 2027
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=1
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=1
+END:VEVENT
+BEGIN:VEVENT
+UID:b2fb3a0f5633ab33@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Monster Jam
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:c09774333c382422@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270315
+SUMMARY:Internationale Handwerksmesse (IHM) und FOOD & LIFE
+LOCATION:Messe München
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:538a5d26b9d696fe@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Ehrlich Brothers
+LOCATION:Olympiahalle
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:701af583cfc31d50@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:St. Patrick's Day
+LOCATION:Odeonsplatz
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:0901d52b12efc0d3@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Der Herr der Ringe: Die Gefährten (Konzert)
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:7bc969de9d900680@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270320T170000Z
+DTEND:20270320T190000Z
+SUMMARY:DIE SCHLAGERNACHT DES JAHRES
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=1
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=1
+END:VEVENT
+BEGIN:VEVENT
+UID:e59555961557d544@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270322T180000Z
+DTEND:20270322T200000Z
+SUMMARY:TASH SULTANA
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=1
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=1
+END:VEVENT
+BEGIN:VEVENT
+UID:04148ebc0a9c6013@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270403
+SUMMARY:Olivia Rodrigo
+LOCATION:Olympiahalle
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:de0554123bb5ce44@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270403T180000Z
+DTEND:20270403T200000Z
+SUMMARY:Kool & The Gang
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=1
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=1
+END:VEVENT
+BEGIN:VEVENT
+UID:11d4bf5e2aae8e0a@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270404T160000Z
+DTEND:20270404T180000Z
+SUMMARY:ÖZCAN COSAR
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=1
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=1
+END:VEVENT
+BEGIN:VEVENT
+UID:8ee0c5604fb16d54@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270406T180000Z
+DTEND:20270406T200000Z
+SUMMARY:THOMAS BERGERSEN LIVE
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=1
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=1
+END:VEVENT
+BEGIN:VEVENT
+UID:fbb9cc1872160841@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270409T173000Z
+DTEND:20270409T193000Z
+SUMMARY:ROLAND KAISER
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=1
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=1
+END:VEVENT
+BEGIN:VEVENT
+UID:23e9787178020187@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270419
+SUMMARY:BMW Open
+LOCATION:MTTC Iphitos
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:0bd094586841212b@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Thirty Seconds to Mars
+LOCATION:Olympiapark
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:1bb3ac38cfd37d1f@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270424
+SUMMARY:Literaturfest München
+LOCATION:Literaturhaus
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:549b35ace69ffca9@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270415T180000Z
+DTEND:20270415T200000Z
+SUMMARY:CHASE ATLANTIC
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:bf16c186b38e43a6@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270503
+SUMMARY:Frühlingsfest
+LOCATION:Theresienwiese
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:a57babd7c6789386@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Eros Ramazzotti
+LOCATION:Olympiahalle
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:f1c242fd8ee8261f@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270417T170000Z
+DTEND:20270417T190000Z
+SUMMARY:LEA
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:a97debe645f6f530@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270420T180000Z
+DTEND:20270420T200000Z
+SUMMARY:Simple Minds
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:8978794580905a79@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270421T180000Z
+DTEND:20270421T200000Z
+SUMMARY:MAFFAY + OERDING
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:c3f0aa26cdf5ba27@muenchen-radar
+DTSTAMP:20261225T131817Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270503
-SUMMARY:Auer Dult
+SUMMARY:Auer Dult: Maidult
 LOCATION:Mariahilfplatz
-URL:https://www.auerdult.de/
-DESCRIPTION:Quelle: Auer Dult\nhttps://www.auerdult.de/
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:090fa45c45d6bc56@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Lange Nacht der Musik
+LOCATION:mehrere Orte
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:51c4372d1537caa9@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Night of the Jumps
+LOCATION:Olympiahalle
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:35321c99589f7598@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270428
+SUMMARY:Die Ärzte
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:2dda97bd016c5dd1@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Giro di Monaco
+LOCATION:Altstadtring
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:9456faeb3872f360@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270518
+SUMMARY:DOK.fest München
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:0a75f84d0932a7de@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:Pferd International
+LOCATION:Olympia-Reitstadion Riem
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:7430ad0d89aa28ac@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:Zamanand Festival
+LOCATION:Ludwigstraße
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:bb7724b8d9e69705@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270510
 SUMMARY:Corso Leopold
 LOCATION:Leopoldstraße
-URL:https://www.corso-leopold.de/
-DESCRIPTION:Quelle: Corso Leopold\nhttps://www.corso-leopold.de/
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:ecec7c58aaba38b2@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270513T180000Z
+DTEND:20270513T200000Z
+SUMMARY:RIN
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:53e4eb26f12101d6@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270515T180000Z
+DTEND:20270515T200000Z
+SUMMARY:GRETA VAN FLEET
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:2b17b8d88a477b01@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270516T170000Z
+DTEND:20270516T190000Z
+SUMMARY:UNSER BLAUER PLANET III
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:a69c3bcbfcc0d83c@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270518T173000Z
+DTEND:20270518T193000Z
+SUMMARY:ANDREA BOCELLI
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:a337e3e5e685bb99@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Scorpions
+LOCATION:Olympiahalle
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:724864be366e693a@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270523T170000Z
+DTEND:20270523T190000Z
+SUMMARY:ABBAMANIA THE SHOW
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:be5d6b411efa63d6@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270531
+SUMMARY:BMW International Open
+LOCATION:Golfclub München Eichenried
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:02a1eacb78f6e3bf@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270528T173000Z
+DTEND:20270528T193000Z
+SUMMARY:SOMBR - VIP Package
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:33331612e1965e74@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270528T173000Z
+DTEND:20270528T193000Z
+SUMMARY:SOMBR
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:19019ab9d99338d3@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270528T173000Z
+DTEND:20270528T193000Z
+SUMMARY:SOMBR - Upgrade
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:e16e5f72b9f7ff6e@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+SUMMARY:Herbert Grönemeyer
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:67d90d99a6c13319@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Jennifer Lopez
+LOCATION:Olympiahalle
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:6d84edfce0a09088@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270608T180000Z
+DTEND:20270608T200000Z
+SUMMARY:THE SMASHING PUMPKINS
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:92f05eb3733c9088@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270628
+SUMMARY:CSD PrideWeeks
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:2b326a6b17a3d431@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270628
 SUMMARY:CSD München
 LOCATION:Innenstadt
 URL:https://www.csd-muenchen.de/
-DESCRIPTION:Quelle: CSD München\nhttps://www.csd-muenchen.de/
+DESCRIPTION:Quelle: CSD München\nDatum automatisch von der Webseite gelese
+ n\, bitte prüfen.\nhttps://www.csd-muenchen.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:e38b948dc137988a@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:MASH Festival (Munich Mash)
+LOCATION:Olympiapark
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:aaa0680ae8b9fb00@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:Stadtgründungsfest
+LOCATION:Altstadt
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:3a717327b781a390@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270615T180000Z
+DTEND:20270615T200000Z
+SUMMARY:Mötley Crüe
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:53dccff601a9797d@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Bon Jovi
+LOCATION:Allianz Arena
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:615150d866949297@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270617T173000Z
+DTEND:20270617T193000Z
+SUMMARY:IKKIMEL
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:5761fdafd8c451c0@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Bon Jovi
+LOCATION:Allianz Arena
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:726cb710d41c48b0@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270719
+SUMMARY:Tollwood Sommerfestival
+LOCATION:Olympiapark Süd
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:1b7a4487c9639dff@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:Anyma presents ÆDEN
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:ee6e53cfd0f1ec41@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270619T163000Z
+DTEND:20270619T183000Z
+SUMMARY:NICKELBACK
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:dcdc7a4d3197fe30@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270620T180000Z
+DTEND:20270620T200000Z
+SUMMARY:Rod Stewart - VIP Package
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=2
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=2
+END:VEVENT
+BEGIN:VEVENT
+UID:c1cdcd673098b0d7@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270801
+SUMMARY:Münchner Opernfestspiele
+LOCATION:Bayerische Staatsoper
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:8e08cb36a4daa1d3@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270705
+SUMMARY:Filmfest München
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:f0ab7309c2c97c59@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:CSD-PolitParade
+LOCATION:Innenstadt
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:d2050bd3f72755f4@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Pet Shop Boys
+LOCATION:Olympiahalle
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:8f121e6f1359b6f3@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270704
+SUMMARY:Oasis
+LOCATION:Allianz Arena
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:294e7cf87c796e2a@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270719
+SUMMARY:Magdalenenfest
+LOCATION:Hirschgarten
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:0be2f18dd062d4a7@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Oasis
+LOCATION:Allianz Arena
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:f45979093a563798@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270712
+SUMMARY:Klassik am Odeonsplatz
+LOCATION:Odeonsplatz
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:f8204377edd37f68@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Bruno Mars
+LOCATION:Allianz Arena
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:2a3b6e48c8ef9f5c@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270715
+SUMMARY:Bruno Mars
+LOCATION:Allianz Arena
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:4d7838a43c9b312f@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Münchner Sommernachtstraum
+LOCATION:Olympiapark
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:ebf5498f17232a0e@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Oper für alle
+LOCATION:Max-Joseph-Platz
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:0e0ab6ac00f0e62b@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270719
+SUMMARY:Stray Kids
+LOCATION:Allianz Arena
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:4bebc3ac1bbf1aaa@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Kocherlball
+LOCATION:Chinesischer Turm
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:b182e057204f82ae@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270802
+SUMMARY:Jakobidult
+LOCATION:Mariahilfplatz
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:e94825752d5b2f71@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:OBEN OHNE Open Air
+LOCATION:Königsplatz
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:6dc187027fb91f03@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270726
+SUMMARY:Zamanand Festival
+LOCATION:Ludwigstraße
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:83091435d1965c6f@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270802
 SUMMARY:Auer Dult
 LOCATION:Mariahilfplatz
 URL:https://www.auerdult.de/
-DESCRIPTION:Quelle: Auer Dult\nhttps://www.auerdult.de/
+DESCRIPTION:Quelle: Auer Dult\nDatum automatisch von der Webseite gelesen\,
+  bitte prüfen.\nhttps://www.auerdult.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:f5a34595d9ae3fbd@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Munich Triathlon
+LOCATION:Olympiapark
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:82677976e8653d81@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270802
+SUMMARY:Backstreet Boys
+LOCATION:Allianz Arena
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:b3bdb4b3d6d466cf@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Greenfields Open Air
+LOCATION:Galopprennbahn München-Riem
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:aca6fe82f11a695c@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Brunnenfest
+LOCATION:Viktualienmarkt
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:50288c77fc540d2f@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270815
+SUMMARY:Kraftklub
+LOCATION:Königsplatz
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:474c1391e3d507d7@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270817T180000Z
+DTEND:20270817T200000Z
+SUMMARY:FONTAINES D.C.
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:2c00c39d8ba7d341@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270913
+SUMMARY:IAA Mobility
+LOCATION:Messegelände und Innenstadt
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:22d3d7978acf4c97@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270913
 SUMMARY:Corso Leopold
 LOCATION:Leopoldstraße
-URL:https://www.corso-leopold.de/
-DESCRIPTION:Quelle: Corso Leopold\nhttps://www.corso-leopold.de/
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:06b64cb5df666300@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270917T180000Z
+DTEND:20270917T200000Z
+SUMMARY:RONAN KEATING
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
 END:VEVENT
 BEGIN:VEVENT
 UID:cf43906d75b12df1@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20271004
 SUMMARY:Oktoberfest
 LOCATION:Theresienwiese
-URL:https://www.oktoberfest.de/
-DESCRIPTION:Quelle: Oktoberfest\nhttps://www.oktoberfest.de/
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:0b973444a125011c@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Einzug der Wiesnwirte
+LOCATION:Theresienwiese
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:55f4e7ee8dae527d@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Trachten- und Schützenzug
+LOCATION:Innenstadt
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:f8b4c0ba1f6ef4d7@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Ander Art Festival
+LOCATION:Odeonsplatz
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:0f1592e5912fcd7c@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20270925T173000Z
+DTEND:20270925T193000Z
+SUMMARY:BROILERS
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:3bf1d2f8ad4970d3@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Outdoorsportfestival
+LOCATION:Olympiapark
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:357423857c5e9c2c@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271001T170000Z
+DTEND:20271001T190000Z
+SUMMARY:MONTEZ
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:1faec653052c2a33@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271002T180000Z
+DTEND:20271002T200000Z
+SUMMARY:SIDO
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:d070930ba0b130af@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271006
+SUMMARY:ROY BIANCO & DIE ABBRUNZATI BOYS
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:372b8ef3d613e290@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:München Marathon (voraussichtlich)
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:923a9ec8d747d8cc@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271025
+SUMMARY:Residenzwoche
+LOCATION:Residenz
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:0c3e0704115a9c14@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271015T163000Z
+DTEND:20271015T183000Z
+SUMMARY:Zah1de
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:e0996373812a7e1e@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Lange Nacht der Münchner Museen
+LOCATION:Museen
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:5a850b1f6f178399@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271025
+SUMMARY:Kirchweihdult
+LOCATION:Mariahilfplatz
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:c4415828d78f7652@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Andrea Berg
+LOCATION:Olympiahalle
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:13674f848c4ed0ca@muenchen-radar
-DTSTAMP:20261225T131139Z
+DTSTAMP:20261225T131817Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271025
 SUMMARY:Auer Dult
 LOCATION:Mariahilfplatz
 URL:https://www.auerdult.de/
-DESCRIPTION:Quelle: Auer Dult\nhttps://www.auerdult.de/
+DESCRIPTION:Quelle: Auer Dult\nDatum automatisch von der Webseite gelesen\,
+  bitte prüfen.\nhttps://www.auerdult.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:bcc16362a1a0a7b3@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271020T180000Z
+DTEND:20271020T200000Z
+SUMMARY:FOREIGNER
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:81583a6bd8a79442@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271021T180000Z
+DTEND:20271021T200000Z
+SUMMARY:A Symphonic Tribute to MICHAEL JACKSON
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:f88c016d696b6685@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271022T180000Z
+DTEND:20271022T200000Z
+SUMMARY:GIANNA NANNINI - Upgrade
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:df4f1d86d1ad6a65@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271023T173000Z
+DTEND:20271023T193000Z
+SUMMARY:GZUZ
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:ac63b1ab08067521@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271025T180000Z
+DTEND:20271025T200000Z
+SUMMARY:KONTRA K
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:1dd2f4dc2c2b50c3@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271101
+SUMMARY:SPIDER MURPHY GANG - 50 Jahre Jubiläumskonzert
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:ed09f202ac033daa@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271102T190000Z
+DTEND:20271102T210000Z
+SUMMARY:IL VOLO
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:ebd15d43b8450e48@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Andreas Gabalier
+LOCATION:Olympiahalle
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:1dfee8e3a75486b2@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271108
+SUMMARY:LET'S DANCE
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:4e00054a9f90789d@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271108T190000Z
+DTEND:20271108T210000Z
+SUMMARY:NENA
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:c5396f4c8a92cae5@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271110T190000Z
+DTEND:20271110T210000Z
+SUMMARY:DREAM THEATER
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:400d928ac3b284f5@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Faschingsauftakt
+LOCATION:Viktualienmarkt
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:ee15b78c4600cfa2@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271113T183000Z
+DTEND:20271113T203000Z
+SUMMARY:Pizzera & Jaus
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:ee01255e8f9a4fed@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271115T190000Z
+DTEND:20271115T210000Z
+SUMMARY:TILL LINDEMANN
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=3
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=3
+END:VEVENT
+BEGIN:VEVENT
+UID:cba6297b14e2a19b@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271116T181500Z
+DTEND:20271116T201500Z
+SUMMARY:Within Temptation
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=4
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=4
+END:VEVENT
+BEGIN:VEVENT
+UID:aeacd8c539a6b212@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271118T190000Z
+DTEND:20271118T210000Z
+SUMMARY:Provinz - VIP Package
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=4
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=4
+END:VEVENT
+BEGIN:VEVENT
+UID:90863b31f798fb4c@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271118T190000Z
+DTEND:20271118T210000Z
+SUMMARY:Provinz - Upgrade
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=4
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=4
+END:VEVENT
+BEGIN:VEVENT
+UID:ad087c713286cbd1@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271118T190000Z
+DTEND:20271118T210000Z
+SUMMARY:Provinz
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=4
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=4
+END:VEVENT
+BEGIN:VEVENT
+UID:c35f9a5d7c80f7e0@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271225
+SUMMARY:Münchner Christkindlmarkt
+LOCATION:Marienplatz
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:87ca16e7b8153318@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271119T190000Z
+DTEND:20271119T210000Z
+SUMMARY:WINCENT WEISS
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=4
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=4
+END:VEVENT
+BEGIN:VEVENT
+UID:d622414e5f307b69@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271120T173000Z
+DTEND:20271120T193000Z
+SUMMARY:Powerwolf
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=4
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=4
+END:VEVENT
+BEGIN:VEVENT
+UID:a3c191c539998334@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Disney in Concert
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:4a56276bab004e16@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271210T163000Z
+DTEND:20271210T183000Z
+SUMMARY:DEINE FREUNDE
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=4
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=4
+END:VEVENT
+BEGIN:VEVENT
+UID:eea6de66030ed86d@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271211T160000Z
+DTEND:20271211T180000Z
+SUMMARY:90s Super Show - live & on stage!
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=4
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=4
+END:VEVENT
+BEGIN:VEVENT
+UID:3a8aa25e8858ca7f@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Die Prinzen
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:a48bca1b7ab689ab@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20271218T190000Z
+DTEND:20271218T210000Z
+SUMMARY:Night of the Proms 2027
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=4
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=4
+END:VEVENT
+BEGIN:VEVENT
+UID:89918d608c5a775e@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Tollwood-Silvesterfest
+LOCATION:Theresienwiese
+DESCRIPTION:Quelle: Handliste (muenchen.de Top-Events 2027)\nTermin laut mu
+ enchen.de Top-Events 2027\, vor dem Ticketkauf beim Veranstalter prüfen.
+END:VEVENT
+BEGIN:VEVENT
+UID:5e0dec973ab9a200@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20280114T190000Z
+DTEND:20280114T210000Z
+SUMMARY:MARIO BARTH
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=4
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=4
+END:VEVENT
+BEGIN:VEVENT
+UID:dd7ac516de81f618@muenchen-radar
+DTSTAMP:20261225T131817Z
+DTSTART:20280129T190000Z
+DTEND:20280129T210000Z
+SUMMARY:Martin Rütter
+LOCATION:Olympiahalle
+URL:https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle
+ -muenchen-programm?search=1&type=paragraph&field_event_location_target_id=
+ 2890&field_subevent_tags_target_id=&page=4
+DESCRIPTION:Quelle: Olympiahalle (muenchen.de)\n\nhttps://www.muenchen.de/v
+ eranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&
+ type=paragraph&field_event_location_target_id=2890&field_subevent_tags_tar
+ get_id=&page=4
 END:VEVENT
 END:VCALENDAR
