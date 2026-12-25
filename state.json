@@ -1,24 +1,24 @@
 {
  "events": {
-  "085c67349be6cdd9": {
-   "all_day": true,
+  "05be879fbc1cfcb9": {
+   "all_day": false,
    "description": "",
    "end": null,
    "location": "-",
-   "name": "Silvesterkonzert",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-31",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+   "name": "Christkindlmarkt und Winterdorf unterm Maibaum",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2026-12-26T11:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/christkindlmarkt-am-luise-kiesselbach"
   },
-  "12e5e32c0d96efd3": {
-   "all_day": false,
-   "description": "Where Art Finds People: Urban Art trifft klassische bildende Kunst. Über zwei Wochen Ausstellung, Artist Sessions, Live-Performances und Musik in der Paketposthalle.",
-   "end": "2027-01-03T16:00:00+01:00",
-   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
-   "name": "FLARE Festival",
-   "source": "Midnight Bazar",
-   "start": "2026-12-18T16:00:00+01:00",
-   "url": "https://midnightbazar.de/events/143"
+  "13674f848c4ed0ca": {
+   "all_day": true,
+   "description": "Datum automatisch von der Webseite gelesen, bitte prüfen.",
+   "end": "2027-10-24",
+   "location": "Mariahilfplatz",
+   "name": "Auer Dult",
+   "source": "Auer Dult",
+   "start": "2027-10-16",
+   "url": "https://www.auerdult.de/"
   },
   "17a5e2616fe52191": {
    "all_day": false,
@@ -29,36 +29,6 @@
    "source": "Midnight Bazar",
    "start": "2027-01-30T17:00:00+01:00",
    "url": "https://midnightbazar.de/events/148?day=samstag"
-  },
-  "182a47c1f1e09aa3": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Neujahrskonzert I im Cuvillies-Theater",
-   "source": "muenchen.de Konzerte",
-   "start": "2027-01-01T16:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "1d38467eeadb01fe": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Meisterkonzert an Weihnachten II - ausverkauft",
-   "source": "muenchen.de Termine der Woche",
-   "start": "2026-12-26T16:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
-  },
-  "1d427a79260eec19": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "2. Konzert zwischen den Jahren in der Asamkirche",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-28T20:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
   "1e9abda449a49c9a": {
    "all_day": false,
@@ -100,6 +70,16 @@
    "start": "2027-02-02T19:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
+  "2b326a6b17a3d431": {
+   "all_day": true,
+   "description": "Datum automatisch von der Webseite gelesen, bitte prüfen.",
+   "end": "2027-06-27",
+   "location": "Innenstadt",
+   "name": "CSD München",
+   "source": "CSD München",
+   "start": "2027-06-10",
+   "url": "https://www.csd-muenchen.de/"
+  },
   "2d26a3877baec869": {
    "all_day": false,
    "description": "",
@@ -110,25 +90,15 @@
    "start": "2027-02-06T14:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
-  "2ebce65c170818f6": {
+  "302e7ab43c0959c7": {
    "all_day": false,
    "description": "",
    "end": null,
    "location": "-",
-   "name": "Wiener Johann Strauß Konzert-Gala",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-30T19:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "2f702d461176abf0": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Silvesterkonzert im Herkulessaal",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-31T15:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+   "name": "Weihnachtsmarkt Alpenwahn",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2026-12-27T13:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsmarkt-alpenwahn"
   },
   "3126b060e8a0e088": {
    "all_day": false,
@@ -140,16 +110,6 @@
    "start": "2027-01-16T14:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
-  "36ba384784bdd0cb": {
-   "all_day": false,
-   "description": "Where Art Finds People: Urban Art trifft klassische bildende Kunst. Über zwei Wochen Ausstellung, Artist Sessions, Live-Performances und Musik in der Paketposthalle.",
-   "end": "2027-01-03T16:00:00+01:00",
-   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
-   "name": "FLARE Festival",
-   "source": "Midnight Bazar",
-   "start": "2026-12-24T11:00:00+01:00",
-   "url": "https://midnightbazar.de/events/143"
-  },
   "3a0232b1ed7ed11c": {
    "all_day": false,
    "description": "Where Art Finds People: Urban Art trifft klassische bildende Kunst. Über zwei Wochen Ausstellung, Artist Sessions, Live-Performances und Musik in der Paketposthalle.",
@@ -159,16 +119,6 @@
    "source": "Midnight Bazar",
    "start": "2026-12-25T11:00:00+01:00",
    "url": "https://midnightbazar.de/events/143"
-  },
-  "3c2668ee04043c22": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Winterträume - Festliches Konzert",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-27T19:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
   "3dc90cac31702d3b": {
    "all_day": false,
@@ -189,16 +139,6 @@
    "source": "Olympiapark",
    "start": "2027-01-21T19:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
-  },
-  "459ca32b5977eccb": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Weihnachtskonzert im Cuvillies-Theater - ausverkauft",
-   "source": "muenchen.de Termine der Woche",
-   "start": "2026-12-25T20:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
   },
   "4e5e820cfe815d3b": {
    "all_day": false,
@@ -230,16 +170,6 @@
    "start": "2026-12-30T19:30:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
-  "542a161175d665d1": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "4. Konzert zwischen den Jahren in der Asamkirche",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-30T20:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
   "5479057c5af04784": {
    "all_day": false,
    "description": "",
@@ -249,26 +179,6 @@
    "source": "Olympiapark",
    "start": "2027-01-23T18:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
-  },
-  "585f79fcc2644744": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Meisterkonzert zu Silvester II",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-31T20:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "596468734c54e5c6": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Meisterkonzert an Weihnachten I",
-   "source": "muenchen.de Termine der Woche",
-   "start": "2026-12-25T20:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
   },
   "638f97a411177ce3": {
    "all_day": false,
@@ -280,16 +190,6 @@
    "start": "2027-02-13T19:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
-  "659e52c6b6dcddcf": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "3. Konzert zwischen den Jahren in der Asamkirche",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-29T20:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
   "66c18c853996a79e": {
    "all_day": true,
    "description": "",
@@ -300,25 +200,15 @@
    "start": "2027-04-24",
    "url": "https://www.muenchen.de/veranstaltungen/freizeit/feste-festivals/auer-dult-2027"
   },
-  "670db5467dffc8a4": {
-   "all_day": true,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Sonderkonzerte an Silvester - ausverkauft",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-31",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "68c64d3318efd7be": {
+  "683685c1c7ab00a3": {
    "all_day": false,
    "description": "",
    "end": null,
    "location": "-",
-   "name": "Sonderkonzerte zu Weihnachten - Restkarten",
+   "name": "Christkindlmarkt und Winterdorf unterm Maibaum",
    "source": "muenchen.de Termine der Woche",
-   "start": "2026-12-25T19:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
+   "start": "2026-12-27T11:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/christkindlmarkt-am-luise-kiesselbach"
   },
   "72114cc325ba058a": {
    "all_day": false,
@@ -330,35 +220,15 @@
    "start": "2027-01-07T20:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
-  "77ca3d8cfaf24d86": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Festliches Silvesterkonzert",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-31T17:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "79070a0b834010f3": {
+  "83091435d1965c6f": {
    "all_day": true,
-   "description": "",
-   "end": "2026-12-26",
-   "location": "-",
-   "name": "Weihnachts- und Wintermarkt am Flughafen",
-   "source": "muenchen.de Termine der Woche",
-   "start": "2026-12-25",
-   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachts-und-wintermarkt-am-flughafen"
-  },
-  "7bc9e3b510246aa7": {
-   "all_day": false,
-   "description": "",
-   "end": "2026-12-20T18:00:00+01:00",
-   "location": "Olympiahalle",
-   "name": "Night of the Proms",
-   "source": "Olympiapark",
-   "start": "2026-12-18T20:00:00+01:00",
-   "url": "https://www.olympiapark.de/de/veranstaltungen"
+   "description": "Datum automatisch von der Webseite gelesen, bitte prüfen.",
+   "end": "2027-08-01",
+   "location": "Mariahilfplatz",
+   "name": "Auer Dult",
+   "source": "Auer Dult",
+   "start": "2027-07-24",
+   "url": "https://www.auerdult.de/"
   },
   "85f273a4ad8738aa": {
    "all_day": false,
@@ -369,16 +239,6 @@
    "source": "Midnight Bazar",
    "start": "2027-01-29T17:00:00+01:00",
    "url": "https://midnightbazar.de/events/148?day=day-1"
-  },
-  "8667132ec862a34d": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Meisterkonzert an Weihnachten I - ausverkauft",
-   "source": "muenchen.de Termine der Woche",
-   "start": "2026-12-25T16:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
   },
   "86eb762bdb787380": {
    "all_day": true,
@@ -410,46 +270,6 @@
    "start": "2027-02-13T18:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
-  "9195b8572f2d964b": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Silvesterkonzert 2 in Heilig Geist",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-31T22:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "91c54163e046d8b6": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Meisterkonzert an Weihnachten II",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-26T20:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "927dac4d311205e5": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Neujahrskonzert der Münchner Symphoniker",
-   "source": "muenchen.de Konzerte",
-   "start": "2027-01-02T11:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "9761afbed2cf822c": {
-   "all_day": true,
-   "description": "",
-   "end": "2026-12-26",
-   "location": "-",
-   "name": "Sonderkonzert zu Weihnachten - ausverkauft",
-   "source": "muenchen.de Termine der Woche",
-   "start": "2026-12-25",
-   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
-  },
   "9b626ddc07da33ad": {
    "all_day": false,
    "description": "Secondhand-Schätze, Live-Musik, Streetfood und Drinks – bis spät in die Nacht.",
@@ -470,6 +290,16 @@
    "start": "2026-12-31T11:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
+  "9ff2f1cba6e382c8": {
+   "all_day": true,
+   "description": "",
+   "end": null,
+   "location": "-",
+   "name": "Circus Krone Winterprogramm 2026-27",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2026-12-26",
+   "url": "https://www.muenchen.de/veranstaltungen/musical/zirkus/circus-krone-winterprogramm-2026-27"
+  },
   "a10e1a77cd822961": {
    "all_day": false,
    "description": "Secondhand-Schätze, Live-Musik, Streetfood und Drinks – bis spät in die Nacht.",
@@ -479,16 +309,6 @@
    "source": "Midnight Bazar",
    "start": "2027-01-16T17:00:00+01:00",
    "url": "https://midnightbazar.de/events/146?day=samstag"
-  },
-  "a19315d379148c3a": {
-   "all_day": false,
-   "description": "",
-   "end": "2026-12-22T22:00:00+01:00",
-   "location": "Olympiahalle",
-   "name": "Bonez MC & RAF Camora",
-   "source": "Olympiapark",
-   "start": "2026-12-21T19:30:00+01:00",
-   "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
   "a5071e67ab7549d6": {
    "all_day": false,
@@ -510,35 +330,15 @@
    "start": "2027-02-05T18:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
-  "aca7993a9b14b937": {
-   "all_day": false,
-   "description": "Where Art Finds People: Urban Art trifft klassische bildende Kunst. Über zwei Wochen Ausstellung, Artist Sessions, Live-Performances und Musik in der Paketposthalle.",
-   "end": "2027-01-03T16:00:00+01:00",
-   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
-   "name": "FLARE Festival",
-   "source": "Midnight Bazar",
-   "start": "2026-12-23T15:00:00+01:00",
-   "url": "https://midnightbazar.de/events/143"
-  },
-  "ad01cf2d9281ef80": {
-   "all_day": false,
+  "aff7dd139ec0ff14": {
+   "all_day": true,
    "description": "",
    "end": null,
    "location": "-",
-   "name": "Silvesterkonzert 1 in Heilig Geist",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-31T19:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "adbfe2478f6a8b8f": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Sonderkonzerte zum Neujahr - Restkarten",
-   "source": "muenchen.de Konzerte",
-   "start": "2027-01-01T17:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+   "name": "Circus Krone Winterprogramm 2026-27",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2026-12-27",
+   "url": "https://www.muenchen.de/veranstaltungen/musical/zirkus/circus-krone-winterprogramm-2026-27"
   },
   "b49fd55b2ed275f2": {
    "all_day": false,
@@ -560,16 +360,6 @@
    "start": "2027-01-15T17:00:00+01:00",
    "url": "https://midnightbazar.de/events/146?day=day-1"
   },
-  "bad2f48b851f5f4b": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Festliches Silvesterkonzert ''Mit Pauken und Trompeten ins Neue Jahr''",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-31T19:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
   "bb7724b8d9e69705": {
    "all_day": true,
    "description": "Datum automatisch von der Webseite gelesen, bitte prüfen.",
@@ -579,16 +369,6 @@
    "source": "Corso Leopold",
    "start": "2027-05-08",
    "url": "https://www.corso-leopold.de/"
-  },
-  "bc0f2b2c19c7f7fa": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Sonderkonzert zu Wehnachten - ausverkauft",
-   "source": "muenchen.de Termine der Woche",
-   "start": "2026-12-26T17:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
   },
   "c509e0e159383060": {
    "all_day": false,
@@ -600,26 +380,6 @@
    "start": "2027-01-13T17:30:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
-  "cbc49408531b0475": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Neujahrskonzert in Heilig Geist",
-   "source": "muenchen.de Konzerte",
-   "start": "2027-01-01T19:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "cc3a7ad44cea2fb6": {
-   "all_day": false,
-   "description": "Where Art Finds People: Urban Art trifft klassische bildende Kunst. Über zwei Wochen Ausstellung, Artist Sessions, Live-Performances und Musik in der Paketposthalle.",
-   "end": "2027-01-03T16:00:00+01:00",
-   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
-   "name": "FLARE Festival",
-   "source": "Midnight Bazar",
-   "start": "2026-12-20T10:00:00+01:00",
-   "url": "https://midnightbazar.de/events/143"
-  },
   "cf43906d75b12df1": {
    "all_day": true,
    "description": "Datum automatisch von der Webseite gelesen, bitte prüfen.",
@@ -629,46 +389,6 @@
    "source": "Oktoberfest",
    "start": "2027-09-18",
    "url": "https://www.oktoberfest.de/"
-  },
-  "d14b6e1c6518c6a8": {
-   "all_day": false,
-   "description": "Where Art Finds People: Urban Art trifft klassische bildende Kunst. Über zwei Wochen Ausstellung, Artist Sessions, Live-Performances und Musik in der Paketposthalle.",
-   "end": "2027-01-03T16:00:00+01:00",
-   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
-   "name": "FLARE Festival",
-   "source": "Midnight Bazar",
-   "start": "2026-12-19T10:00:00+01:00",
-   "url": "https://midnightbazar.de/events/143"
-  },
-  "d65856084a3885f8": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "1. Konzert zwischen den Jahren in der Asamkirche",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-27T20:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "d65a066b4cda37db": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Meisterkonzert zu Silvester I",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-31T16:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "d6921744a2be160a": {
-   "all_day": false,
-   "description": "Where Art Finds People: Urban Art trifft klassische bildende Kunst. Über zwei Wochen Ausstellung, Artist Sessions, Live-Performances und Musik in der Paketposthalle.",
-   "end": "2027-01-03T16:00:00+01:00",
-   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
-   "name": "FLARE Festival",
-   "source": "Midnight Bazar",
-   "start": "2026-12-22T15:00:00+01:00",
-   "url": "https://midnightbazar.de/events/143"
   },
   "d80c06428868852d": {
    "all_day": false,
@@ -680,15 +400,15 @@
    "start": "2027-01-06T16:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
-  "dc54b8716671b244": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Großes Silvesterkonzert - Festliche Klassik zum Jahreswechsel",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-30T19:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  "da1c8b540dffbb58": {
+   "all_day": true,
+   "description": "Datum automatisch von der Webseite gelesen, bitte prüfen.",
+   "end": "2027-05-02",
+   "location": "Mariahilfplatz",
+   "name": "Auer Dult",
+   "source": "Auer Dult",
+   "start": "2027-04-24",
+   "url": "https://www.auerdult.de/"
   },
   "df5072701a4ad04f": {
    "all_day": false,
@@ -709,46 +429,6 @@
    "source": "Olympiapark",
    "start": "2027-02-07T18:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
-  },
-  "e7f42833e6d51669": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Neujahrskonzert II im Cuvillies-Theater",
-   "source": "muenchen.de Konzerte",
-   "start": "2027-01-01T20:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "e9a13e2ace8294df": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Neujahrskonzert - Festlicher Auftakt 2027",
-   "source": "muenchen.de Konzerte",
-   "start": "2027-01-02T19:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "e9ff77947f237eb1": {
-   "all_day": true,
-   "description": "",
-   "end": "2026-12-26",
-   "location": "-",
-   "name": "Winterzauber auf dem Viktualienmarkt",
-   "source": "muenchen.de Termine der Woche",
-   "start": "2026-12-25",
-   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/winterzauber-auf-dem-viktualienmarkt"
-  },
-  "eabea849e67507fd": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "-",
-   "name": "Meisterkonzert im Max-Joseph-Saal",
-   "source": "muenchen.de Konzerte",
-   "start": "2027-01-02T18:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
   "f193ef0f526a14a5": {
    "all_day": false,
@@ -771,5 +451,6 @@
    "url": "https://midnightbazar.de/marktinfos/nachtflohmarkt"
   }
  },
- "initialized": true
+ "initialized": true,
+ "version": 3
 }
