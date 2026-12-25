@@ -6,7 +6,7 @@ X-WR-CALNAME:München Events
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:12e5e32c0d96efd3@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20261218T150000Z
 DTEND:20270103T150000Z
 SUMMARY:FLARE Festival
@@ -17,7 +17,7 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/143
 END:VEVENT
 BEGIN:VEVENT
 UID:7bc9e3b510246aa7@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20261218T190000Z
 DTEND:20261220T170000Z
 SUMMARY:Night of the Proms
@@ -28,7 +28,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:d14b6e1c6518c6a8@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20261219T090000Z
 DTEND:20270103T150000Z
 SUMMARY:FLARE Festival
@@ -39,7 +39,7 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/143
 END:VEVENT
 BEGIN:VEVENT
 UID:cc3a7ad44cea2fb6@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20261220T090000Z
 DTEND:20270103T150000Z
 SUMMARY:FLARE Festival
@@ -50,7 +50,7 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/143
 END:VEVENT
 BEGIN:VEVENT
 UID:a19315d379148c3a@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20261221T183000Z
 DTEND:20261222T210000Z
 SUMMARY:Bonez MC & RAF Camora
@@ -61,7 +61,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:d6921744a2be160a@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20261222T140000Z
 DTEND:20270103T150000Z
 SUMMARY:FLARE Festival
@@ -72,7 +72,7 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/143
 END:VEVENT
 BEGIN:VEVENT
 UID:aca7993a9b14b937@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20261223T140000Z
 DTEND:20270103T150000Z
 SUMMARY:FLARE Festival
@@ -83,7 +83,7 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/143
 END:VEVENT
 BEGIN:VEVENT
 UID:36ba384784bdd0cb@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20261224T100000Z
 DTEND:20270103T150000Z
 SUMMARY:FLARE Festival
@@ -93,8 +93,70 @@ URL:https://midnightbazar.de/events/143
 DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/143
 END:VEVENT
 BEGIN:VEVENT
+UID:e9ff77947f237eb1@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+SUMMARY:Winterzauber auf dem Viktualienmarkt
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christ
+ kindlmarkt/winterzauber-auf-dem-viktualienmarkt
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
+ veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/winterzauber-auf
+ -dem-viktualienmarkt
+END:VEVENT
+BEGIN:VEVENT
+UID:79070a0b834010f3@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+SUMMARY:Weihnachts- und Wintermarkt am Flughafen
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christ
+ kindlmarkt/weihnachts-und-wintermarkt-am-flughafen
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
+ veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachts-und-w
+ intermarkt-am-flughafen
+END:VEVENT
+BEGIN:VEVENT
+UID:86eb762bdb787380@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+SUMMARY:Christkindlmarkt und Winterdorf unterm Maibaum
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christ
+ kindlmarkt/christkindlmarkt-am-luise-kiesselbach
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
+ veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/christkindlmarkt
+ -am-luise-kiesselbach
+END:VEVENT
+BEGIN:VEVENT
+UID:8b67708267e9eaf9@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+SUMMARY:Circus Krone Winterprogramm 2026-27
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/musical/zirkus/circus-krone-win
+ terprogramm-2026-27
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
+ veranstaltungen/musical/zirkus/circus-krone-winterprogramm-2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:9761afbed2cf822c@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+SUMMARY:Sonderkonzert zu Weihnachten - ausverkauft
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/termine-der-woche
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
+ veranstaltungen/event/termine-der-woche
+END:VEVENT
+BEGIN:VEVENT
 UID:3a0232b1ed7ed11c@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20261225T100000Z
 DTEND:20270103T150000Z
 SUMMARY:FLARE Festival
@@ -104,8 +166,195 @@ URL:https://midnightbazar.de/events/143
 DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/143
 END:VEVENT
 BEGIN:VEVENT
+UID:8667132ec862a34d@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261225T153000Z
+DTEND:20261225T173000Z
+SUMMARY:Meisterkonzert an Weihnachten I - ausverkauft
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/termine-der-woche
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
+ veranstaltungen/event/termine-der-woche
+END:VEVENT
+BEGIN:VEVENT
+UID:68c64d3318efd7be@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261225T180000Z
+DTEND:20261225T200000Z
+SUMMARY:Sonderkonzerte zu Weihnachten - Restkarten
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/termine-der-woche
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
+ veranstaltungen/event/termine-der-woche
+END:VEVENT
+BEGIN:VEVENT
+UID:596468734c54e5c6@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261225T190000Z
+DTEND:20261225T210000Z
+SUMMARY:Meisterkonzert an Weihnachten I
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/termine-der-woche
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
+ veranstaltungen/event/termine-der-woche
+END:VEVENT
+BEGIN:VEVENT
+UID:459ca32b5977eccb@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261225T190000Z
+DTEND:20261225T210000Z
+SUMMARY:Weihnachtskonzert im Cuvillies-Theater - ausverkauft
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/termine-der-woche
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
+ veranstaltungen/event/termine-der-woche
+END:VEVENT
+BEGIN:VEVENT
+UID:1d38467eeadb01fe@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261226T153000Z
+DTEND:20261226T173000Z
+SUMMARY:Meisterkonzert an Weihnachten II - ausverkauft
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/termine-der-woche
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
+ veranstaltungen/event/termine-der-woche
+END:VEVENT
+BEGIN:VEVENT
+UID:bc0f2b2c19c7f7fa@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+SUMMARY:Sonderkonzert zu Wehnachten - ausverkauft
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/termine-der-woche
+DESCRIPTION:Quelle: muenchen.de Termine der Woche\nhttps://www.muenchen.de/
+ veranstaltungen/event/termine-der-woche
+END:VEVENT
+BEGIN:VEVENT
+UID:91c54163e046d8b6@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
+SUMMARY:Meisterkonzert an Weihnachten II
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:3c2668ee04043c22@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261227T183000Z
+DTEND:20261227T203000Z
+SUMMARY:Winterträume - Festliches Konzert
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:d65856084a3885f8@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261227T190000Z
+DTEND:20261227T210000Z
+SUMMARY:1. Konzert zwischen den Jahren in der Asamkirche
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:1d427a79260eec19@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261228T190000Z
+DTEND:20261228T210000Z
+SUMMARY:2. Konzert zwischen den Jahren in der Asamkirche
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:659e52c6b6dcddcf@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261229T190000Z
+DTEND:20261229T210000Z
+SUMMARY:3. Konzert zwischen den Jahren in der Asamkirche
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:2ebce65c170818f6@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261230T180000Z
+DTEND:20261230T200000Z
+SUMMARY:Wiener Johann Strauß Konzert-Gala
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:dc54b8716671b244@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261230T183000Z
+DTEND:20261230T203000Z
+SUMMARY:Großes Silvesterkonzert - Festliche Klassik zum Jahreswechsel
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:5268ce192aaa09b1@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261230T183000Z
+DTEND:20261230T203000Z
+SUMMARY:BLASTING BAVARIA TOUR
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:542a161175d665d1@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261230T190000Z
+DTEND:20261230T210000Z
+SUMMARY:4. Konzert zwischen den Jahren in der Asamkirche
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:085c67349be6cdd9@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Silvesterkonzert
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:670db5467dffc8a4@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Sonderkonzerte an Silvester - ausverkauft
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
 UID:9f86d7f5c87cd31f@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20261231T100000Z
 DTEND:20261231T140000Z
 SUMMARY:41. MRRC Silvesterlauf
@@ -115,8 +364,141 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
  gen
 END:VEVENT
 BEGIN:VEVENT
+UID:2f702d461176abf0@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261231T143000Z
+DTEND:20261231T163000Z
+SUMMARY:Silvesterkonzert im Herkulessaal
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:d65a066b4cda37db@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261231T153000Z
+DTEND:20261231T173000Z
+SUMMARY:Meisterkonzert zu Silvester I
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:77ca3d8cfaf24d86@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261231T160000Z
+DTEND:20261231T180000Z
+SUMMARY:Festliches Silvesterkonzert
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:bad2f48b851f5f4b@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261231T180000Z
+DTEND:20261231T200000Z
+SUMMARY:Festliches Silvesterkonzert ''Mit Pauken und Trompeten ins Neue Jah
+ r''
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:ad01cf2d9281ef80@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261231T183000Z
+DTEND:20261231T203000Z
+SUMMARY:Silvesterkonzert 1 in Heilig Geist
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:585f79fcc2644744@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
+SUMMARY:Meisterkonzert zu Silvester II
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:9195b8572f2d964b@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20261231T210000Z
+DTEND:20261231T230000Z
+SUMMARY:Silvesterkonzert 2 in Heilig Geist
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:182a47c1f1e09aa3@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20270101T153000Z
+DTEND:20270101T173000Z
+SUMMARY:Neujahrskonzert I im Cuvillies-Theater
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:adbfe2478f6a8b8f@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20270101T160000Z
+DTEND:20270101T180000Z
+SUMMARY:Sonderkonzerte zum Neujahr - Restkarten
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:cbc49408531b0475@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20270101T183000Z
+DTEND:20270101T203000Z
+SUMMARY:Neujahrskonzert in Heilig Geist
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:e7f42833e6d51669@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20270101T190000Z
+DTEND:20270101T210000Z
+SUMMARY:Neujahrskonzert II im Cuvillies-Theater
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:927dac4d311205e5@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20270102T100000Z
+DTEND:20270102T120000Z
+SUMMARY:Neujahrskonzert der Münchner Symphoniker
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
 UID:df5072701a4ad04f@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270102T140000Z
 DTEND:20270102T230000Z
 SUMMARY:Riesen-Nachtflohmarkt im Printhouse
@@ -126,8 +508,30 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/marktinfos/rie
  sen-nachtflohmarkt
 END:VEVENT
 BEGIN:VEVENT
+UID:eabea849e67507fd@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20270102T173000Z
+DTEND:20270102T193000Z
+SUMMARY:Meisterkonzert im Max-Joseph-Saal
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:e9a13e2ace8294df@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART:20270102T183000Z
+DTEND:20270102T203000Z
+SUMMARY:Neujahrskonzert - Festlicher Auftakt 2027
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/event/konzerte
+DESCRIPTION:Quelle: muenchen.de Konzerte\nhttps://www.muenchen.de/veranstal
+ tungen/event/konzerte
+END:VEVENT
+BEGIN:VEVENT
 UID:d80c06428868852d@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270106T150000Z
 DTEND:20270110T160000Z
 SUMMARY:Holiday on Ice
@@ -138,7 +542,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:72114cc325ba058a@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270107T190000Z
 DTEND:20270107T210000Z
 SUMMARY:Das Phantom der Oper
@@ -149,7 +553,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:f994f38713d651f7@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270108T160000Z
 DTEND:20270108T220000Z
 SUMMARY:Midnightbazar · Nachtflohmarkt
@@ -161,7 +565,7 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/marktinfos/nac
 END:VEVENT
 BEGIN:VEVENT
 UID:3dc90cac31702d3b@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270109T080000Z
 DTEND:20270109T120000Z
 SUMMARY:Kinderflohmarkt mit Mitmachzaubershow
@@ -173,7 +577,7 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/marktinfos/kin
 END:VEVENT
 BEGIN:VEVENT
 UID:b49fd55b2ed275f2@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270109T160000Z
 DTEND:20270109T220000Z
 SUMMARY:Midnightbazar · Nachtflohmarkt
@@ -185,7 +589,7 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/137?day
 END:VEVENT
 BEGIN:VEVENT
 UID:4e5e820cfe815d3b@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270110T170000Z
 DTEND:20270110T210000Z
 SUMMARY:Der Herr der Ringe & Der Hobbit
@@ -196,7 +600,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:c509e0e159383060@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270113T163000Z
 DTEND:20270118T220000Z
 SUMMARY:30. IHF Männer-Handball-Weltmeisterschaft
@@ -207,7 +611,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:ba7a659974b68847@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270115T160000Z
 DTEND:20270115T220000Z
 SUMMARY:Midnightbazar · Nachtflohmarkt
@@ -219,7 +623,7 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/146?day
 END:VEVENT
 BEGIN:VEVENT
 UID:a5071e67ab7549d6@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270115T183000Z
 DTEND:20270115T213000Z
 SUMMARY:André Rieu
@@ -230,7 +634,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:3126b060e8a0e088@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270116T130000Z
 DTEND:20270116T210000Z
 SUMMARY:Feuerwerk der Turnkunst
@@ -241,7 +645,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:a10e1a77cd822961@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270116T160000Z
 DTEND:20270116T220000Z
 SUMMARY:Midnightbazar · Nachtflohmarkt
@@ -253,7 +657,7 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/146?day
 END:VEVENT
 BEGIN:VEVENT
 UID:1e9abda449a49c9a@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270117T190000Z
 DTEND:20270118T220000Z
 SUMMARY:Die Fantastischen Vier
@@ -264,7 +668,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:4359d780baa2dca1@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270121T180000Z
 DTEND:20270121T210000Z
 SUMMARY:Ricchi e Poveri
@@ -275,7 +679,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:9b626ddc07da33ad@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270123T160000Z
 DTEND:20270123T220000Z
 SUMMARY:Midnightbazar · Nachtflohmarkt
@@ -286,7 +690,7 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/147
 END:VEVENT
 BEGIN:VEVENT
 UID:5479057c5af04784@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270123T170000Z
 DTEND:20270123T210000Z
 SUMMARY:Night of Freestyle
@@ -297,7 +701,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:5058de18676c39ee@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270123T190000Z
 DTEND:20270123T213000Z
 SUMMARY:Sing for Joy mit Mano Michael
@@ -308,7 +712,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:f193ef0f526a14a5@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270127T190000Z
 DTEND:20270131T190000Z
 SUMMARY:Cirque du Soleil
@@ -319,7 +723,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:85f273a4ad8738aa@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270129T160000Z
 DTEND:20270129T220000Z
 SUMMARY:Midnightbazar · Nachtflohmarkt
@@ -331,7 +735,7 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/148?day
 END:VEVENT
 BEGIN:VEVENT
 UID:17a5e2616fe52191@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270130T160000Z
 DTEND:20270130T220000Z
 SUMMARY:Midnightbazar · Nachtflohmarkt
@@ -343,7 +747,7 @@ DESCRIPTION:Quelle: Midnight Bazar\nhttps://midnightbazar.de/events/148?day
 END:VEVENT
 BEGIN:VEVENT
 UID:27181db39f155bec@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270202T180000Z
 DTEND:20270202T220000Z
 SUMMARY:Five Finger Death Punch
@@ -354,7 +758,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:a6b5e0aec100f102@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270205T170000Z
 DTEND:20270205T210000Z
 SUMMARY:Die Eiskönigin 1&2
@@ -365,7 +769,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:2d26a3877baec869@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270206T130000Z
 DTEND:20270206T210000Z
 SUMMARY:BEAT IT!
@@ -376,7 +780,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:e08ad3b09515453b@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270207T170000Z
 DTEND:20270207T210000Z
 SUMMARY:The Music of Star Wars
@@ -387,7 +791,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:907f55e151d89b18@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270213T170000Z
 DTEND:20270213T220000Z
 SUMMARY:80s Super Show
@@ -398,7 +802,7 @@ DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
 END:VEVENT
 BEGIN:VEVENT
 UID:638f97a411177ce3@muenchen-radar
-DTSTAMP:20261225T054056Z
+DTSTAMP:20261225T110046Z
 DTSTART:20270213T180000Z
 DTEND:20270213T210000Z
 SUMMARY:We love MMA 93
@@ -406,5 +810,17 @@ LOCATION:Kleine Olympiahalle
 URL:https://www.olympiapark.de/de/veranstaltungen
 DESCRIPTION:Quelle: Olympiapark\nhttps://www.olympiapark.de/de/veranstaltun
  gen
+END:VEVENT
+BEGIN:VEVENT
+UID:66c18c853996a79e@muenchen-radar
+DTSTAMP:20261225T110046Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270503
+SUMMARY:Auer Dult - Maidult
+LOCATION:-
+URL:https://www.muenchen.de/veranstaltungen/freizeit/feste-festivals/auer-d
+ ult-2027
+DESCRIPTION:Quelle: muenchen.de Feste und Festivals\nhttps://www.muenchen.d
+ e/veranstaltungen/freizeit/feste-festivals/auer-dult-2027
 END:VEVENT
 END:VCALENDAR
