@@ -12,6 +12,7 @@ sources:
   - name: Olympiapark
     url: https://www.olympiapark.de/de/veranstaltungen
     trust_all: true
+    months: 12            # lädt jeden der nächsten 12 Monate einzeln
   - name: muenchen.de Termine der Woche
     url: https://www.muenchen.de/veranstaltungen/event/termine-der-woche
   - name: muenchen.de Feste und Festivals
@@ -19,7 +20,7 @@ sources:
   - name: muenchen.de Konzerte
     url: https://www.muenchen.de/veranstaltungen/event/konzerte
   - name: SAP Garden
-    url: https://www.sapgarden.com/
+    url: https://www.sapgarden.com/de/kalender/events
     trust_all: true
   - name: Allianz Arena
     url: https://allianz-arena.com/
@@ -27,8 +28,6 @@ sources:
   - name: Zenith
     url: https://www.zenith-muenchen.de/
     trust_all: true
-  - name: rausgegangen
-    url: https://rausgegangen.de/muenchen/
   - name: Tollwood
     url: https://www.tollwood.de/
     trust_all: true
@@ -46,6 +45,9 @@ sources:
     trust_all: true
   - name: Auer Dult
     url: https://www.auerdult.de/
+    trust_all: true
+  - name: IN München Märkte
+    url: https://www.in-muenchen.de/maerkte
     trust_all: true
   - name: Hofflohmärkte
     url: https://www.hofflohmaerkte.de/

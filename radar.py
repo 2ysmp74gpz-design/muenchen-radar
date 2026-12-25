@@ -1,8 +1,10 @@
-"""München Event-Radar, Version 0.1
+"""München Event-Radar, Version 0.2 (ohne KI)
 
 Ablauf:
   1. Seiten aus config.yaml abrufen
-  2. Darin versteckte Event-Daten (schema.org / JSON-LD) auslesen
+  2. Darin versteckte Event-Daten (schema.org / JSON-LD) auslesen;
+     liefert eine Seite keine, wird die sichtbare Terminliste gelesen
+     (Überschrift = Titel, Datumszeile darunter = Termin)
   3. Nach deinem Interessenprofil filtern
   4. Neue Events erkennen (state.json)
   5. Kalenderdatei schreiben (docs/muenchen-events.ics)
@@ -14,7 +16,9 @@ import json
 import os
 import re
 import sys
+import time
 from pathlib import Path
+from urllib.parse import urljoin, urlsplit, urlunsplit
 from zoneinfo import ZoneInfo
 
 import requests
@@ -32,10 +36,138 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; MuenchenEventRadar/0.1)"}
 
 # ---------- Abrufen und Auslesen ----------
 
+def url_variants(url):
+    """Die Adresse selbst, dann dieselbe mit/ohne 'www.' (hilft bei falschen Zertifikaten)."""
+    yield url
+    parts = urlsplit(url)
+    host = parts.netloc
+    alt = host[4:] if host.startswith("www.") else "www." + host
+    yield urlunsplit(parts._replace(netloc=alt))
+
+
 def fetch(url):
-    r = requests.get(url, headers=HEADERS, timeout=25)
-    r.raise_for_status()
-    return r.text
+    last = None
+    for candidate in url_variants(url):
+        try:
+            for _ in range(2):
+                try:
+                    r = requests.get(candidate, headers=HEADERS, timeout=45)
+                    r.raise_for_status()
+                    return r.text
+                except requests.exceptions.SSLError:
+                    raise
+                except requests.exceptions.HTTPError as e:
+                    if e.response is not None and e.response.status_code in (401, 403, 404, 410):
+                        raise
+                    last = e
+                    time.sleep(2)
+                except requests.RequestException as e:
+                    last = e
+                    time.sleep(2)
+            raise last
+        except requests.exceptions.SSLError as e:
+            last = e
+            continue
+    raise last
+
+
+DATE = r"(\d{1,2})\.(\d{1,2})\.(\d{4})"
+RE_RANGE = re.compile(r"(\d{1,2})\.(\d{1,2})\.(?:(\d{4}))?\s*(?:-|–|bis)\s*" + DATE)
+RE_DATE = re.compile(DATE)
+RE_TIME = re.compile(r"(\d{1,2}):(\d{2})(?:\s*(?:-|–|bis)\s*(\d{1,2}):(\d{2}))?")
+SKIP_LINES = {"tickets", "details", "mehr erfahren", "mehr", "zur story", "ticket-informationen"}
+T_MARK, U_MARK = "@@T@@", "@@U@@"
+
+
+def list_lines(html):
+    """Seitentext zeilenweise; Überschriften (h2-h4) werden mit Titel und Link markiert."""
+    soup = BeautifulSoup(html, "html.parser")
+    for tag in soup(["script", "style", "noscript", "svg", "nav", "footer"]):
+        tag.decompose()
+    for h in soup.find_all(["h2", "h3", "h4"]):
+        title = re.sub(r"\s+", " ", h.get_text(" ", strip=True))
+        a = h.find("a", href=True) or h.find_parent("a")
+        href = a["href"] if a else ""
+        h.replace_with(f"\n{T_MARK}{title}{U_MARK}{href}\n")
+    text = soup.get_text("\n")
+    return [re.sub(r"\s+", " ", ln).strip() for ln in text.split("\n") if ln.strip()]
+
+
+def extract_list_events(html, base_url, source_name):
+    """Liest Terminlisten: Überschrift als Titel, Datumszeile(n) darunter als Termin.
+    Mehrere aufeinanderfolgende Tage desselben Titels werden zu einem Event zusammengefasst."""
+    lines = list_lines(html)
+    title = url = None
+    entries = []  # (titel, url, datum_start, datum_ende, zeit_start, zeit_ende, ort)
+    i = 0
+    while i < len(lines):
+        ln = lines[i]
+        if ln.startswith(T_MARK):
+            t, _, u = ln[len(T_MARK):].partition(U_MARK)
+            title, url = t.strip(), (urljoin(base_url, u) if u else base_url)
+            i += 1
+            continue
+        d1 = d2 = None
+        m = RE_RANGE.search(ln)
+        try:
+            if m:
+                year2 = int(m.group(6))
+                year1 = int(m.group(3)) if m.group(3) else year2
+                d1 = dt.date(year1, int(m.group(2)), int(m.group(1)))
+                d2 = dt.date(year2, int(m.group(5)), int(m.group(4)))
+            else:
+                m = RE_DATE.search(ln)
+                if m:
+                    d1 = d2 = dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        except ValueError:
+            d1 = d2 = None
+        if title and d1 and 3 <= len(title) <= 150:
+            rest = ln[m.end():] if m else ""
+            nxt = lines[i + 1] if i + 1 < len(lines) else ""
+            tm = RE_TIME.search(rest) or RE_TIME.match(nxt)
+            place = ""
+            for cand in lines[i + 1:i + 3]:
+                low = cand.lower()
+                if (cand.startswith(T_MARK) or RE_DATE.search(cand) or low in SKIP_LINES
+                        or re.fullmatch(r"\d{1,2}:\d{2}.*", cand) or len(cand) > 80):
+                    continue
+                place = cand
+                break
+            entries.append((title, url, d1, d2, tm, place))
+        i += 1
+
+    # gleiche Titel mit lückenlos aufeinanderfolgenden Tagen zusammenfassen
+    events = []
+    by_title = {}
+    for e in entries:
+        by_title.setdefault((e[0], e[1]), []).append(e)
+    for (t, u), items in by_title.items():
+        items.sort(key=lambda e: e[2])
+        group = [items[0]]
+        groups = [group]
+        for e in items[1:]:
+            if (e[2] - group[-1][3]).days <= 1:
+                group.append(e)
+            else:
+                group = [e]
+                groups.append(group)
+        for g in groups:
+            first, last = g[0], g[-1]
+            single = len(g) == 1 and first[2] == first[3]
+            if single and first[4]:
+                hh, mm = int(first[4].group(1)), int(first[4].group(2))
+                start = f"{first[2].isoformat()}T{hh:02d}:{mm:02d}:00"
+                end = None
+                if first[4].group(3):
+                    end = f"{first[2].isoformat()}T{int(first[4].group(3)):02d}:{int(first[4].group(4)):02d}:00"
+            else:
+                start, end = first[2].isoformat(), (last[3].isoformat() if last[3] != first[2] else None)
+            node = {"name": t, "startDate": start, "endDate": end,
+                    "location": first[5], "url": u, "description": ""}
+            ev = node_to_event(node, source_name, base_url)
+            if ev:
+                events.append(ev)
+    return events
 
 
 def walk(node):
@@ -126,6 +258,13 @@ def start_date(ev):
     return dt.date.fromisoformat(s[:10])
 
 
+def end_date(ev):
+    """Letzter Tag der Veranstaltung (bei eintägigen Events der Starttag)."""
+    s = ev["end"] if ev.get("end") else ev["start"]
+    d = dt.date.fromisoformat(s[:10])
+    return max(d, start_date(ev))
+
+
 def is_relevant(ev, source_cfg, interests):
     name = ev["name"].lower()
     text = " ".join([name, ev["location"], ev["description"]]).lower()
@@ -195,7 +334,8 @@ def build_ics(events):
             lines.append("LOCATION:" + esc(ev["location"]))
         if ev.get("url"):
             lines.append("URL:" + ev["url"])
-        lines.append("DESCRIPTION:" + esc(f"Quelle: {ev['source']}\n{ev.get('url', '')}"))
+        hint = " (von KI gelesen, Angaben bitte prüfen)" if ev.get("ai") else ""
+        lines.append("DESCRIPTION:" + esc(f"Quelle: {ev['source']}{hint}\n{ev.get('url', '')}"))
         lines.append("END:VEVENT")
     lines.append("END:VCALENDAR")
     return "\r\n".join(fold(l) for l in lines) + "\r\n"
@@ -220,6 +360,49 @@ def notify(message, title):
         print("ntfy-Fehler:", e)
 
 
+def source_urls(src, today):
+    """Normalerweise eine Adresse; mit 'months' eine pro Monat (für Seiten mit Datumsfilter)."""
+    n = int(src.get("months", 0))
+    if not n:
+        return [src["url"]]
+    p = src.get("month_params", {"start": "startDate", "end": "endDate"})
+    urls = []
+    y, m = today.year, today.month
+    for i in range(n):
+        first = today if i == 0 else dt.date(y, m, 1)
+        ny, nm = (y + 1, 1) if m == 12 else (y, m + 1)
+        last_day = dt.date(ny, nm, 1) - dt.timedelta(days=1)
+        s_ts = int(dt.datetime.combine(first, dt.time(0, 0), BERLIN).timestamp())
+        e_ts = int(dt.datetime.combine(last_day, dt.time(23, 59, 59), BERLIN).timestamp())
+        urls.append(f"{src['url']}?{p['start']}={s_ts}&{p['end']}={e_ts}")
+        y, m = ny, nm
+    return urls
+
+
+def collect(src, cfg, today):
+    """Gibt (Liste von Events, Verfahren) zurück."""
+    urls = source_urls(src, today)
+    structured, listed, last_err, ok = [], [], None, 0
+    for u in urls:
+        try:
+            html = fetch(u)
+        except Exception as e:
+            last_err = e
+            continue
+        ok += 1
+        for node in extract_event_nodes(html):
+            ev = node_to_event(node, src["name"], src["url"])
+            if ev:
+                structured.append(ev)
+        listed.extend(extract_list_events(html, u, src["name"]))
+    if not ok:
+        raise last_err
+    mode = src.get("parser", "auto")
+    if mode == "structured" or (mode == "auto" and structured):
+        return structured, "strukturiert"
+    return listed, "Terminliste"
+
+
 # ---------- Hauptablauf ----------
 
 def main():
@@ -238,13 +421,10 @@ def main():
     for src in cfg["sources"]:
         found = kept = new = 0
         try:
-            html = fetch(src["url"])
-            for node in extract_event_nodes(html):
-                ev = node_to_event(node, src["name"], src["url"])
-                if not ev:
-                    continue
+            candidates, how = collect(src, cfg, today)
+            for ev in candidates:
                 found += 1
-                if not (today - dt.timedelta(days=1) <= start_date(ev) <= horizon):
+                if not (end_date(ev) >= today - dt.timedelta(days=1) and start_date(ev) <= horizon):
                     continue
                 if not is_relevant(ev, src, cfg["interests"]):
                     continue
@@ -254,15 +434,14 @@ def main():
                     events[eid] = ev
                     new_events.append(ev)
                     new += 1
-            print(f"{src['name']}: {found} Events gefunden, {kept} relevant, {new} neu")
+            print(f"{src['name']} ({how}): {found} gefunden, {kept} relevant, {new} neu")
         except Exception as e:  # eine kaputte Quelle darf nicht alles stoppen
-            print(f"{src['name']}: FEHLER ({type(e).__name__}: {e})")
+            print(f"{src['name']}: FEHLER ({type(e).__name__}: {str(e)[:160]})")
 
     # Vergangenes aufräumen
     for eid in list(events):
         ev = events[eid]
-        last = ev["end"][:10] if ev.get("end") else ev["start"][:10]
-        if dt.date.fromisoformat(last) < today - dt.timedelta(days=7):
+        if end_date(ev) < today - dt.timedelta(days=7):
             del events[eid]
 
     ICS_FILE.parent.mkdir(exist_ok=True)
