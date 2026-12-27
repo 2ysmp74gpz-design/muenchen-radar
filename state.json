@@ -2220,6 +2220,16 @@
    "start": "2027-04-17T19:00:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=2"
   },
+  "f1eba7ee4a6114d3": {
+   "all_day": false,
+   "description": "Kindersachen kaufen und verkaufen – mit Kaffee, Kuchen und Mitmachzaubershow.",
+   "end": "2027-01-23T13:00:00+01:00",
+   "location": "Paketposthalle / Pineapple Park, Arnulfstraße 195–199, München",
+   "name": "Kinderflohmarkt mit Artistenshow",
+   "source": "Midnight Bazar",
+   "start": "2027-01-23T09:00:00+01:00",
+   "url": "https://midnightbazar.de/events/149"
+  },
   "f3bf7cf96c0b8c10": {
    "all_day": true,
    "description": "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
