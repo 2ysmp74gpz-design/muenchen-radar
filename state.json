@@ -1509,6 +1509,16 @@
    "start": "2027-04-20T20:00:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=2"
   },
+  "a9eb76e3ec1019ba": {
+   "all_day": true,
+   "description": "",
+   "end": "2026-12-29",
+   "location": "Luise-Kiesselbach-Platz",
+   "name": "Christkindlmarkt und Winterdorf unterm Maibaum",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2026-12-28",
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/christkindlmarkt-am-luise-kiesselbach"
+  },
   "aa48161ddcd72a17": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -1808,6 +1818,16 @@
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-07-18",
    "url": ""
+  },
+  "c9c6e914565d8234": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Olympiapark Süd",
+   "name": "Märchenbazar",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2026-12-28T14:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/maerchenbazar"
   },
   "cb1eb4be9090a39d": {
    "all_day": true,
