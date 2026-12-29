@@ -12,6 +12,16 @@
    "start": "2026-12-29T20:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
   },
+  "1ae5b80a16adfd59": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Max-Joseph-Saal",
+   "name": "Meisterkonzert zu Silvester I -ausverkauft",
+   "source": "muenchen.de Konzerte",
+   "start": "2026-12-31T16:30:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
   "2ebce65c170818f6": {
    "all_day": false,
    "description": "",
@@ -20,6 +30,36 @@
    "name": "Wiener Johann Strauß Konzert-Gala",
    "source": "muenchen.de Konzerte",
    "start": "2026-12-30T19:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
+  "2f702d461176abf0": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Herkulessaal der Residenz",
+   "name": "Silvesterkonzert im Herkulessaal",
+   "source": "muenchen.de Konzerte",
+   "start": "2026-12-31T15:30:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
+  "670db5467dffc8a4": {
+   "all_day": true,
+   "description": "",
+   "end": null,
+   "location": "Hofkapelle der Residenz",
+   "name": "Sonderkonzerte an Silvester - ausverkauft",
+   "source": "muenchen.de Konzerte",
+   "start": "2026-12-31",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
+  "920020e37116d482": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Backstage",
+   "name": "THE 69 EYES",
+   "source": "muenchen.de Konzerte",
+   "start": "2026-12-31T20:30:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
   "b273293b220131d2": {
@@ -50,6 +90,16 @@
    "name": "SLIME",
    "source": "muenchen.de Konzerte",
    "start": "2026-12-30T18:20:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
+  "bad2f48b851f5f4b": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "St. Stephan",
+   "name": "Festliches Silvesterkonzert ''Mit Pauken und Trompeten ins Neue Jahr''",
+   "source": "muenchen.de Konzerte",
+   "start": "2026-12-31T19:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
   "be84fc65f74d0ee0": {
