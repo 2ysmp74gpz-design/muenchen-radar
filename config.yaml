@@ -62,6 +62,41 @@ sources:
     url: https://midnightbazar.de/events
     trust_all: true
 
+# ------------------------------------------------------------
+# BEOBACHTER: Seiten, die auf Neues geprüft werden (neue Konzerte, Termine, Vorverkauf).
+# Ohne "terms": gemeldet werden neue Textzeilen mit Datum oder Ticket-Hinweis.
+# Mit "terms": gemeldet wird jede neue oder geänderte Zeile, die einen der Begriffe enthält
+#              (gut für Termine, die noch "folgen", z.B. Krampuslauf).
+# Beim allerersten Mal wird nur gemerkt, nichts gemeldet.
+# ------------------------------------------------------------
+watch:
+  - name: Allianz Arena Konzerte
+    url: https://allianz-arena.com/en/events/concerts
+  - name: Olympiapark Veranstaltungen
+    url: https://www.olympiapark.de/de/veranstaltungen
+  - name: Zenith
+    url: https://www.zenith-muenchen.de/
+  - name: Live Nation
+    url: https://www.livenation.de/
+  - name: Tollwood
+    url: https://www.tollwood.de/
+  - name: Theatron Musiksommer
+    url: https://theatron.net/
+  - name: Backstage
+    url: https://backstage.eu/
+  - name: Circus Krone
+    url: https://www.circus-krone.com/
+  - name: TonHalle
+    url: https://www.tonhalle-muenchen.de/
+  - name: Muffatwerk
+    url: https://www.muffatwerk.de/
+  - name: StuStaCulum
+    url: https://www.stustaculum.de/
+  - name: Offene Termine 2027 (muenchen.de)
+    url: https://www.muenchen.de/veranstaltungen/top-events-highlights-2027-muenchen
+    terms: [krampuslauf, winterfestival, derblecken, japanfest, sportfestival, isarinselfest, starkbier, kulturstrand, bücherschau, olympiapark, königsplatz]
+    max_lines: 6
+
 # Interessenprofil: Großveranstaltungen aller Art und alle Märkte,
 # nicht jede beliebige Club-Party.
 interests:
@@ -99,6 +134,12 @@ interests:
     - europameisterschaft
     - wiesn
     - tollwood
+    # Künstler, die dich interessieren (weitere einfach ergänzen)
+    - leoniden
+    - trettmann
+    - marteria
+    - dicht & ergreifend
+    - stustaculum
   # Nur als ganzes Wort (sonst trifft "lauf" auch "Verlauf", "markt" auch "Supermarkt")
   include_words:
     - markt
@@ -106,6 +147,7 @@ interests:
     - lauf
     - derby
     - tour
+    - sido
   # Wird immer aussortiert
   exclude_keywords:
     - clubnacht
@@ -122,6 +164,7 @@ interests:
 # sondern als geheimer Wert (Secret) bei GitHub.
 notify:
   max_events_per_message: 8
+  max_watch_lines: 10
 
 # ------------------------------------------------------------
 # Handliste: Highlights 2027 aus der muenchen.de-Seite "Top-Events 2027"
@@ -268,3 +311,8 @@ manual_events:
   - {name: "Hofflohmarkt Sendling", start: "2027-10-16", location: "Sendling", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
   - {name: "Hofflohmarkt Alt-Perlach", start: "2027-10-17", location: "Alt-Perlach", note: "Ab 11:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
   - {name: "Hofflohmarkt Milbertshofen", start: "2027-10-23", location: "Milbertshofen", note: "Ab 10:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen."}
+  - {name: "Leoniden (I Still Feel Tour)", start: "2027-03-31", location: "TonHalle", note: "Termin laut Google-Suche, vor dem Ticketkauf beim Veranstalter prüfen."}
+  - {name: "Trettmann (Stadt aus Gold)", start: "2027-04-02", location: "Zenith", note: "Termin laut Google-Suche, vor dem Ticketkauf beim Veranstalter prüfen."}
+  - {name: "Marteria", start: "2027-06-21", location: "Tollwood Sommerfestival", note: "Termin laut Google-Suche, vor dem Ticketkauf beim Veranstalter prüfen."}
+  - {name: "dicht & ergreifend", start: "2027-07-02", location: "Tollwood Sommerfestival (Musik-Arena)", note: "Termin laut Google-Suche, vor dem Ticketkauf beim Veranstalter prüfen."}
+  - {name: "Sido (Frieden Tour 2027)", start: "2027-10-02", location: "Olympiahalle", note: "Termin laut Google-Suche, vor dem Ticketkauf beim Veranstalter prüfen."}
