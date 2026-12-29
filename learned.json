@@ -2,6 +2,26 @@
  "fb_seen": [],
  "no": {},
  "pending": {
+  "000da3c226941be9": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Backstage",
+   "name": "NICE INC. + OK OK",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2026-12-29T20:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
+  },
+  "2ebce65c170818f6": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Herkulessaal der Residenz",
+   "name": "Wiener Johann Strauß Konzert-Gala",
+   "source": "muenchen.de Konzerte",
+   "start": "2026-12-30T19:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
   "b273293b220131d2": {
    "all_day": false,
    "description": "",
@@ -22,6 +42,16 @@
    "start": "2026-12-30T14:30:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
+  "baa6880246bdd3ed": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Backstage",
+   "name": "SLIME",
+   "source": "muenchen.de Konzerte",
+   "start": "2026-12-30T18:20:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
   "be84fc65f74d0ee0": {
    "all_day": true,
    "description": "",
@@ -40,6 +70,26 @@
    "name": "STAR WARS in Concert",
    "source": "muenchen.de Konzerte",
    "start": "2027-01-02",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
+  "d18d0c0d8310b505": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Backstage",
+   "name": "DEXTER & URBAN BEATS COLLECTIVE",
+   "source": "muenchen.de Konzerte",
+   "start": "2026-12-30T20:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
+  "dc54b8716671b244": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Max-Joseph-Saal",
+   "name": "Großes Silvesterkonzert - Festliche Klassik zum Jahreswechsel",
+   "source": "muenchen.de Konzerte",
+   "start": "2026-12-30T19:30:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
   "f29d996de66023ce": {
