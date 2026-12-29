@@ -150,6 +150,16 @@
    "start": "2027-09-25T19:30:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=3"
   },
+  "0f40c5798032d201": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Der Pschorr",
+   "name": "Weihnachtsmarkt Alpenwahn",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2026-12-29T16:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsmarkt-alpenwahn"
+  },
   "101f750494e6f801": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
