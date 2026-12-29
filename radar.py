@@ -390,7 +390,22 @@ def is_relevant(ev, source_cfg, interests):
         return True
     if any(k in text for k in interests.get("include_keywords", [])):
         return True
-    return any(re.search(r"\b" + re.escape(w) + r"\b", text) for w in interests.get("include_words", []))
+    if any(re.search(r"\b" + re.escape(w) + r"\b", text) for w in interests.get("include_words", [])):
+        return True
+    return mentions_artist(text, interests)
+
+
+_ARTIST_CACHE = {}
+
+
+def mentions_artist(text, interests):
+    """True, wenn einer der Künstler aus interests.artists als ganzes Wort vorkommt."""
+    names = tuple(sorted(a.lower() for a in interests.get("artists", []) or []))
+    if not names:
+        return False
+    if names not in _ARTIST_CACHE:
+        _ARTIST_CACHE[names] = re.compile("|".join(r"(?<!\w)" + re.escape(n) + r"(?!\w)" for n in names))
+    return bool(_ARTIST_CACHE[names].search(text.lower()))
 
 
 def event_id(ev):
@@ -572,11 +587,68 @@ def collect(src, cfg, today):
     return listed, "Terminliste"
 
 
+# ---------- Beobachter: neue Ankündigungen und Ticketverkauf ----------
+
+MONATE = r"(?:jan(?:uar)?|feb(?:ruar)?|mär(?:z)?|mar|apr(?:il)?|mai|jun(?:i)?|jul(?:i)?|aug(?:ust)?|sep(?:t(?:ember)?)?|okt(?:ober)?|nov(?:ember)?|dez(?:ember)?)"
+DATE_RE = re.compile(r"\b\d{1,2}\.\s?\d{1,2}\.(?:\d{2,4})?|\b\d{1,2}\.?\s?" + MONATE + r"\b|\b20(?:26|27|28)\b", re.I)
+TICKET_RE = re.compile(r"vorverkauf|ticketverkauf|tickets? (?:ab|ab sofort|erhältlich|sichern)|presale|pre-sale|ab sofort|jetzt (?:buchen|tickets)|on sale|tickets? on sale|zusatzshow|zusatztermin|neu angekündigt|just announced", re.I)
+
+
+def page_lines(html):
+    """Sichtbare Textzeilen einer Seite, ohne Skripte und Menüs."""
+    soup = BeautifulSoup(html, "html.parser")
+    for t in soup(["script", "style", "noscript", "nav", "footer", "header", "svg"]):
+        t.decompose()
+    out, seen = [], set()
+    for raw in soup.get_text("\n").splitlines():
+        line = re.sub(r"\s+", " ", raw).strip()
+        if 6 <= len(line) <= 200 and line.lower() not in seen:
+            seen.add(line.lower())
+            out.append(line)
+    return out
+
+
+def watch_pages(cfg, state):
+    """Prüft die Seiten aus 'watch' auf neue Zeilen mit Datum oder Ticket-Hinweis.
+    Liefert Meldungen als Liste von (Seitenname, Zeile, ist_ticket)."""
+    seen_all = state.setdefault("watch", {})
+    alerts = []
+    for w in cfg.get("watch") or []:
+        name = w["name"]
+        terms = [t.lower() for t in (w.get("terms") or [])]
+        try:
+            lines = page_lines(fetch(w["url"]))
+        except Exception as e:
+            print(f"Beobachter {name}: FEHLER ({type(e).__name__}: {str(e)[:120]})")
+            continue
+        picked = []
+        for line in lines:
+            low = line.lower()
+            if terms:
+                if any(t in low for t in terms):
+                    picked.append(line)
+            elif DATE_RE.search(line) or TICKET_RE.search(line) or mentions_artist(line, cfg.get("interests", {})):
+                picked.append(line)
+        hashes = {hashlib.sha1(l.lower().encode("utf-8")).hexdigest()[:12] for l in picked}
+        first_time = name not in seen_all
+        known = set(seen_all.get(name, []))
+        new = [l for l in picked if hashlib.sha1(l.lower().encode("utf-8")).hexdigest()[:12] not in known]
+        seen_all[name] = sorted(known | hashes)[-3000:]
+        print(f"Beobachter {name}: {len(lines)} Zeilen, {len(picked)} auffällig, " +
+              ("zum ersten Mal gesehen (still gespeichert)" if first_time else f"{len(new)} neu"))
+        if first_time:
+            continue
+        for l in new[: int(w.get("max_lines", 4))]:
+            alerts.append((name, l, bool(TICKET_RE.search(l))))
+            print(f"   ! {l[:110]}")
+    return alerts
+
+
 # ---------- Hauptablauf ----------
 
 def main():
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
-    state = {"initialized": False, "events": {}, "version": STATE_VERSION}
+    state = {"initialized": False, "events": {}, "watch": {}, "version": STATE_VERSION}
     if STATE_FILE.exists():
         old = json.loads(STATE_FILE.read_text(encoding="utf-8"))
         if old.get("version") == STATE_VERSION:
@@ -627,6 +699,8 @@ def main():
         except Exception as e:  # eine kaputte Quelle darf nicht alles stoppen
             print(f"{src['name']}: FEHLER ({type(e).__name__}: {str(e)[:160]})")
 
+    alerts = watch_pages(cfg, state)
+
     # Vergangenes aufräumen
     for eid in list(events):
         ev = events[eid]
@@ -653,6 +727,14 @@ def main():
         if len(new_events) > limit:
             lines.append(f"... und {len(new_events) - limit} weitere")
         notify("\n".join(lines), "Neue Events in Muenchen")
+
+    if alerts and not first_run:
+        limit = int(cfg.get("notify", {}).get("max_watch_lines", 10))
+        lines = [f"{n}: {l}" for n, l, _ in alerts[:limit]]
+        if len(alerts) > limit:
+            lines.append(f"... und {len(alerts) - limit} weitere")
+        ticket = any(t for _, _, t in alerts)
+        notify("\n".join(lines), "Ticketverkauf / neue Ankuendigung" if ticket else "Neues bei Veranstaltern")
 
     print(f"Fertig: {len(events)} Events im Kalender, {len(new_events)} neu.")
 

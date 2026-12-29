@@ -134,11 +134,6 @@ interests:
     - europameisterschaft
     - wiesn
     - tollwood
-    # Künstler, die dich interessieren (weitere einfach ergänzen)
-    - leoniden
-    - trettmann
-    - marteria
-    - dicht & ergreifend
     - stustaculum
   # Nur als ganzes Wort (sonst trifft "lauf" auch "Verlauf", "markt" auch "Supermarkt")
   include_words:
@@ -147,7 +142,97 @@ interests:
     - lauf
     - derby
     - tour
-    - sido
+  # Künstler:innen (deutschsprachiger Rap, HipHop, Indie, Pop). Ganze Wörter, Groß-/Kleinschreibung egal.
+  # Einfach weitere Namen ergänzen oder streichen.
+  artists:
+    - Leoniden
+    - Trettmann
+    - Marteria
+    - "Dicht & Ergreifend"
+    - Sido
+    - Nina Chuba
+    - Paula Hartmann
+    - Kitschkrieg
+    - K.I.Z
+    - KIZ
+    - Kraftklub
+    - Felix Kummer
+    - Kummer
+    - Casper
+    - Cro
+    - Provinz
+    - AnnenMayKantereit
+    - Henning May
+    - Von Wegen Lisbeth
+    - Giant Rooks
+    - Bilderbuch
+    - Wanda
+    - Tocotronic
+    - Faber
+    - Zartmann
+    - Lugatti
+    - Levin Liebermann
+    - Ski Aggu
+    - Apache 207
+    - Capital Bra
+    - Samy Deluxe
+    - Fettes Brot
+    - Deichkind
+    - Peter Fox
+    - Seeed
+    - Moop Mama
+    - Fiva
+    - Alligatoah
+    - Marsimoto
+    - Prinz Pi
+    - Edgar Wasser
+    - "Audio88 & Yassin"
+    - Haftbefehl
+    - Kool Savas
+    - Bushido
+    - Ufo361
+    - Bonez MC
+    - RAF Camora
+    - Luciano
+    - Pashanim
+    - Shirin David
+    - Ayliva
+    - Badmomzjay
+    - Lune
+    - Juju
+    - Loredana
+    - Disarstar
+    - Dendemann
+    - Max Herre
+    - Joy Denalane
+    - Clueso
+    - Mark Forster
+    - Wincent Weiss
+    - Tim Bendzko
+    - Philipp Poisel
+    - Sportfreunde Stiller
+    - Revolverheld
+    - Element of Crime
+    - Die Ärzte
+    - Die Toten Hosen
+    - Betontod
+    - Madsen
+    - Kettcar
+    - Bosse
+    - Nico Santos
+    - Mine
+    - Berq
+    - Sierra Kidd
+    - Ahzumjot
+    - Chefket
+    - Nura
+    - SSIO
+    - Yung Hurn
+    - Lex Lugner
+    - Zugezogen Maskulin
+    - Antilopen Gang
+    - Mero
+    - Dardan
   # Wird immer aussortiert
   exclude_keywords:
     - clubnacht
