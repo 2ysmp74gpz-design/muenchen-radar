@@ -97,9 +97,23 @@ watch:
     terms: [krampuslauf, winterfestival, derblecken, japanfest, sportfestival, isarinselfest, starkbier, kulturstrand, bücherschau, olympiapark, königsplatz]
     max_lines: 6
 
+# ------------------------------------------------------------
+# VORSCHLÄGE: Der Radar fragt dich bei Events, die nicht durch den Filter kommen, aber
+# interessant sein könnten (Konzerthallen, "Live", "Tour" ...). Du entscheidest per Tipp
+# auf der Seite vorschlaege.html. Daraus lernt er: Ja/Nein pro Name, Wort und Ort.
+# ------------------------------------------------------------
+suggestions:
+  enabled: true
+  max_per_run: 5        # höchstens so viele neue Vorschläge pro Lauf
+  max_pending: 15       # so viele dürfen gleichzeitig offen sein
+  min_score: 1
+  venues: [zenith, tonhalle, muffathalle, muffatwerk, backstage, theaterfabrik, strom, technikum, freiheiz,
+           kesselhaus, isarphilharmonie, circus krone, utopia, werk7, 59to1, olympiapark, königsplatz, odeonsplatz]
+
 # Interessenprofil: Großveranstaltungen aller Art und alle Märkte,
 # nicht jede beliebige Club-Party.
 interests:
+  auto_accept_score: 4   # ab so viel gelernter Zustimmung wird ein Event ohne Nachfrage aufgenommen
   # Orte, bei denen fast alles relevant ist
   big_venues:
     - olympiahalle

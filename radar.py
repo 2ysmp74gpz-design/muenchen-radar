@@ -386,6 +386,8 @@ def is_relevant(ev, source_cfg, interests):
         return False
     if source_cfg.get("trust_all"):
         return True
+    if learned_yes(ev) or (LEARNED and learned_score(ev) >= interests.get("auto_accept_score", 4)):
+        return True
     if any(v in text for v in interests.get("big_venues", [])):
         return True
     if any(k in text for k in interests.get("include_keywords", [])):
@@ -474,7 +476,7 @@ def build_ics(events):
 
 # ---------- Benachrichtigen ----------
 
-def notify(message, title):
+def notify(message, title, click=None):
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not topic:
         print("Hinweis: NTFY_TOPIC nicht gesetzt, keine Benachrichtigung gesendet.")
@@ -483,7 +485,7 @@ def notify(message, title):
         r = requests.post(
             f"https://ntfy.sh/{topic}",
             data=message.encode("utf-8"),
-            headers={"Title": title, "Tags": "calendar"},
+            headers={"Title": title, "Tags": "calendar", **({"Click": click} if click else {})},
             timeout=20,
         )
         print("ntfy:", r.status_code)
@@ -587,6 +589,227 @@ def collect(src, cfg, today):
     return listed, "Terminliste"
 
 
+# ---------- Lernen: Vorschläge und deine Rückmeldung ----------
+
+LEARNED_FILE = ROOT / "learned.json"
+PAGE_FILE = ROOT / "docs" / "vorschlaege.html"
+LEARNED = None   # wird in main() geladen; is_relevant() nutzt es
+STOP_WORDS = {"live", "tour", "konzert", "concert", "open", "air", "münchen", "munich", "show", "tickets",
+              "2026", "2027", "2028", "night", "abend", "mit", "und", "der", "die", "das", "the", "feat",
+              "festival", "special", "edition", "presents", "präsentiert", "ausverkauft", "restkarten"}
+CONCERT_HINT = re.compile(r"\b(live|tour|open air|openair|release|album)\b|konzert|concert", re.I)
+
+
+def load_learned():
+    base = {"yes": {}, "no": {}, "words": {}, "venues": {}, "pending": {}, "fb_seen": []}
+    if LEARNED_FILE.exists():
+        try:
+            base.update(json.loads(LEARNED_FILE.read_text(encoding="utf-8")))
+        except ValueError:
+            print("Warnung: learned.json unlesbar, starte leer.")
+    return base
+
+
+def save_learned(learned):
+    learned["fb_seen"] = learned["fb_seen"][-500:]
+    LEARNED_FILE.write_text(json.dumps(learned, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+
+
+def norm_words(text):
+    return re.findall(r"[a-z0-9äöüß]+", text.lower())
+
+
+def learn_key(name):
+    """Kurzer Schlüssel für 'dieselbe Künstlerin / dasselbe Event' (z.B. 'leoniden', 'nina chuba')."""
+    w = norm_words(name)
+    if not w:
+        return ""
+    return w[0] if len(w[0]) >= 6 else " ".join(w[:2])
+
+
+def name_has_key(name, key):
+    return bool(key) and re.search(r"(?<![a-z0-9äöüß])" + re.escape(key) + r"(?![a-z0-9äöüß])", " ".join(norm_words(name))) is not None
+
+
+def venue_key(ev):
+    v = " ".join(norm_words(ev.get("location", "")))[:24]
+    return "v:" + v if v else ""
+
+
+def learn_words(ev):
+    return [w for w in set(norm_words(ev["name"])) if len(w) >= 4 and w not in STOP_WORDS and not w.isdigit()]
+
+
+def learned_score(ev):
+    """Summe der bisher gelernten Wort- und Ortswerte für dieses Event."""
+    if not LEARNED:
+        return 0
+    s = sum(LEARNED["words"].get(w, 0) for w in learn_words(ev))
+    return s + LEARNED["venues"].get(venue_key(ev), 0)
+
+
+def learned_yes(ev):
+    return bool(LEARNED) and any(name_has_key(ev["name"], k) for k in LEARNED["yes"])
+
+
+def learned_no(ev):
+    return bool(LEARNED) and any(name_has_key(ev["name"], k) for k in LEARNED["no"])
+
+
+def fb_topic():
+    t = os.environ.get("NTFY_TOPIC", "").strip()
+    return "fb-" + hashlib.sha1(t.encode("utf-8")).hexdigest()[:20] if t else ""
+
+
+def apply_vote(learned, events, eid, vote):
+    ev = learned["pending"].pop(eid, None)
+    if not ev:
+        return False
+    delta = 1 if vote == "ja" else -1
+    for w in learn_words(ev):
+        learned["words"][w] = learned["words"].get(w, 0) + delta
+    vk = venue_key(ev)
+    if vk:
+        learned["venues"][vk] = learned["venues"].get(vk, 0) + delta
+    key = learn_key(ev["name"])
+    if key:
+        (learned["yes"] if vote == "ja" else learned["no"])[key] = ev["name"]
+        (learned["no"] if vote == "ja" else learned["yes"]).pop(key, None)
+    if vote == "ja":
+        ev["suggested"] = True
+        events[eid] = ev
+    print(f"   Rückmeldung: {vote} zu '{ev['name']}'")
+    return True
+
+
+def poll_feedback(learned, events):
+    topic = fb_topic()
+    if not topic:
+        return 0
+    try:
+        r = requests.get(f"https://ntfy.sh/{topic}/json?poll=1&since=all", timeout=20)
+        lines = r.text.splitlines()
+    except requests.RequestException as e:
+        print("Rückmeldungen: ntfy nicht erreichbar:", e)
+        return 0
+    n = 0
+    for line in lines:
+        try:
+            m = json.loads(line)
+        except ValueError:
+            continue
+        if m.get("event") != "message" or m.get("id") in learned["fb_seen"]:
+            continue
+        learned["fb_seen"].append(m.get("id"))
+        vote, _, eid = (m.get("message") or "").strip().partition("|")
+        if vote in ("ja", "nein") and apply_vote(learned, events, eid.strip(), vote):
+            n += 1
+    return n
+
+
+def make_suggestions(cfg, rejected, events, today):
+    """Wählt aus nicht aufgenommenen Events die vielversprechendsten zur Nachfrage aus."""
+    sc = cfg.get("suggestions", {})
+    if not sc.get("enabled", True):
+        return []
+    venues = [v.lower() for v in sc.get("venues", [])]
+    max_new = int(sc.get("max_per_run", 5))
+    max_pending = int(sc.get("max_pending", 15))
+    pending = LEARNED["pending"]
+    room = max(0, min(max_new, max_pending - len(pending)))
+    scored = []
+    for ev in rejected:
+        eid = event_id(ev)
+        if eid in pending or eid in events or learned_no(ev) or is_duplicate(events, ev):
+            continue
+        if any(name_key(p["name"]) == name_key(ev["name"]) for p in pending.values()):
+            continue
+        text = (ev["name"] + " " + ev["location"]).lower()
+        base = (1 if any(v in text for v in venues) else 0) + (1 if CONCERT_HINT.search(ev["name"]) else 0)
+        score = base + learned_score(ev)
+        if score >= int(sc.get("min_score", 1)):
+            scored.append((score, ev["start"], eid, ev))
+    scored.sort(key=lambda x: (-x[0], x[1]))
+    out, seen_keys = [], set()
+    for score, _, eid, ev in scored:
+        k = name_key(ev["name"])
+        if k in seen_keys:
+            continue
+        seen_keys.add(k)
+        if len(out) >= room:
+            break
+        pending[eid] = ev
+        out.append(ev)
+    return out
+
+
+def write_suggestion_page(learned):
+    """Schreibt docs/vorschlaege.html: offene Vorschläge mit Ja/Nein-Knöpfen."""
+    items = []
+    for eid, ev in sorted(learned["pending"].items(), key=lambda kv: kv[1]["start"]):
+        items.append({"id": eid, "name": ev["name"], "start": ev["start"][:10], "end": end_date(ev).isoformat(),
+                      "location": ev["location"], "source": ev["source"], "url": ev.get("url", "")})
+    data = json.dumps({"topic": fb_topic(), "items": items, "yes": len(learned["yes"]), "no": len(learned["no"])}, ensure_ascii=False).replace("</", "<\\/")
+    PAGE_FILE.parent.mkdir(exist_ok=True)
+    PAGE_FILE.write_text(PAGE_TEMPLATE.replace("__DATA__", data), encoding="utf-8")
+
+
+PAGE_TEMPLATE = """<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event-Vorschläge</title>
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e3e1dc;--yes:#1f7a4d;--no:#b3392f}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1e1e21;--ink:#f2f2f3;--mute:#9a9aa1;--line:#323236;--yes:#4cc38a;--no:#ff7b70}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:20px 16px 48px}h1{font-size:1.4rem;margin:8px 0 4px}
+p.sub{color:var(--mute);margin:0 0 20px;font-size:.92rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.card h2{font-size:1.05rem;margin:0 0 4px}.meta{color:var(--mute);font-size:.9rem}.meta a{color:inherit}
+.row{display:flex;gap:10px;margin-top:12px}button{flex:1;min-height:46px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-weight:600}
+button.y{color:var(--yes);border-color:var(--yes)}button.n{color:var(--no);border-color:var(--no)}
+.done{opacity:.55}.done .row{display:none}.msg{margin-top:8px;font-size:.9rem}
+.empty{color:var(--mute);text-align:center;padding:40px 0}
+</style></head><body><main>
+<h1>Vorschläge für dich</h1>
+<p class="sub">Aufnehmen: kommt in den Kalender und der Radar merkt sich den Geschmack. Nein: wird nicht mehr vorgeschlagen.</p>
+<div id="list"></div><p class="sub" id="foot"></p>
+<script>
+const D = __DATA__;
+let seen = {};
+try { seen = JSON.parse(localStorage.getItem("voted") || "{}"); } catch (e) {}
+const list = document.getElementById("list");
+function fmt(s){ const [y,m,d]=s.split("-"); return d+"."+m+"."+y; }
+async function vote(it, v, card){
+  const msg = card.querySelector(".msg");
+  if(!D.topic){ msg.textContent = "Kein Rückmeldekanal eingerichtet (NTFY_TOPIC fehlt)."; return; }
+  try{
+    await fetch("https://ntfy.sh/"+D.topic, {method:"POST", body: v+"|"+it.id, mode:"no-cors"});
+    seen[it.id] = v; try{ localStorage.setItem("voted", JSON.stringify(seen)); }catch(e){}
+    card.classList.add("done"); msg.textContent = (v==="ja" ? "Aufgenommen" : "Aussortiert") + ". Wirkt beim nächsten Lauf.";
+  }catch(e){ msg.textContent = "Senden hat nicht geklappt, bitte nochmal versuchen."; }
+}
+if(!D.items.length){ list.innerHTML = '<p class="empty">Gerade keine offenen Vorschläge.</p>'; }
+D.items.forEach(it=>{
+  const c = document.createElement("div"); c.className = "card";
+  const h = document.createElement("h2"); h.textContent = it.name; c.appendChild(h);
+  const m = document.createElement("div"); m.className = "meta";
+  m.textContent = fmt(it.start) + (it.end!==it.start ? " bis "+fmt(it.end) : "") + (it.location ? " · "+it.location : "") + " · " + it.source;
+  c.appendChild(m);
+  if(/^https?:\\/\\//.test(it.url)){ const a=document.createElement("a"); a.href=it.url; a.textContent="Mehr Infos"; a.className="meta"; a.target="_blank"; a.rel="noopener"; const w=document.createElement("div"); w.className="meta"; w.appendChild(a); c.appendChild(w); }
+  const row = document.createElement("div"); row.className = "row";
+  const y = document.createElement("button"); y.className="y"; y.textContent="Aufnehmen"; y.onclick=()=>vote(it,"ja",c);
+  const n = document.createElement("button"); n.className="n"; n.textContent="Nein"; n.onclick=()=>vote(it,"nein",c);
+  row.appendChild(y); row.appendChild(n); c.appendChild(row);
+  const msg = document.createElement("div"); msg.className="msg"; c.appendChild(msg);
+  if(seen[it.id]){ c.classList.add("done"); msg.textContent = (seen[it.id]==="ja" ? "Aufgenommen" : "Aussortiert") + ". Wirkt beim nächsten Lauf."; }
+  list.appendChild(c);
+});
+document.getElementById("foot").textContent = "Gelernt: "+D.yes+" mal Ja, "+D.no+" mal Nein.";
+</script></main></body></html>
+"""
+
+
 # ---------- Beobachter: neue Ankündigungen und Ticketverkauf ----------
 
 MONATE = r"(?:jan(?:uar)?|feb(?:ruar)?|mär(?:z)?|mar|apr(?:il)?|mai|jun(?:i)?|jul(?:i)?|aug(?:ust)?|sep(?:t(?:ember)?)?|okt(?:ober)?|nov(?:ember)?|dez(?:ember)?)"
@@ -647,6 +870,7 @@ def watch_pages(cfg, state):
 # ---------- Hauptablauf ----------
 
 def main():
+    global LEARNED
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
     state = {"initialized": False, "events": {}, "watch": {}, "version": STATE_VERSION}
     if STATE_FILE.exists():
@@ -661,6 +885,9 @@ def main():
     today = dt.datetime.now(BERLIN).date()
     horizon = today + dt.timedelta(days=int(cfg.get("horizon_days", 400)))
     new_events = []
+    LEARNED = load_learned()
+    rejected = []
+    excl = cfg["interests"].get("exclude_keywords", [])
 
     print(f"=== Lauf am {today} (erster Lauf: {first_run}) ===")
     manual_new = 0
@@ -673,6 +900,8 @@ def main():
             new_events.append(ev)
             manual_new += 1
     print(f"Handliste: {len(cfg.get('manual_events') or [])} Einträge, {manual_new} neu")
+    got = poll_feedback(LEARNED, events)
+    print(f"Rückmeldungen: {got} neu verarbeitet, {len(LEARNED['pending'])} Vorschläge offen")
     for src in cfg["sources"]:
         found = kept = new = 0
         try:
@@ -685,6 +914,8 @@ def main():
                 relevant = is_relevant(ev, src, cfg["interests"])
                 detail.append(f"   {'+' if relevant else '-'} {ev['start'][:10]} {ev['name'][:45]} [{ev['location'][:25]}]")
                 if not relevant:
+                    if not any(k in ev["name"].lower() for k in excl):
+                        rejected.append(ev)
                     continue
                 kept += 1
                 eid = event_id(ev)
@@ -700,6 +931,15 @@ def main():
             print(f"{src['name']}: FEHLER ({type(e).__name__}: {str(e)[:160]})")
 
     alerts = watch_pages(cfg, state)
+
+    # Vorschläge zum Entscheiden (nicht beim allerersten Lauf)
+    for eid in list(LEARNED["pending"]):
+        if end_date(LEARNED["pending"][eid]) < today:
+            del LEARNED["pending"][eid]
+    suggested = [] if first_run else make_suggestions(cfg, rejected, events, today)
+    print(f"Vorschläge: {len(rejected)} Kandidaten, {len(suggested)} neu vorgeschlagen, {len(LEARNED['pending'])} offen")
+    write_suggestion_page(LEARNED)
+    save_learned(LEARNED)
 
     # Vergangenes aufräumen
     for eid in list(events):
@@ -727,6 +967,13 @@ def main():
         if len(new_events) > limit:
             lines.append(f"... und {len(new_events) - limit} weitere")
         notify("\n".join(lines), "Neue Events in Muenchen")
+
+    if suggested:
+        base = os.environ.get("GITHUB_REPOSITORY", "2ysmp74gpz-design/muenchen-radar").split("/")
+        page_url = f"https://{base[0]}.github.io/{base[1]}/vorschlaege.html"
+        lines = [f"{dt.date.fromisoformat(e['start'][:10]).strftime('%d.%m.%Y')}: {e['name']}" +
+                 (f" ({e['location']})" if e["location"] else "") for e in suggested[:6]]
+        notify("\n".join(lines) + "\n\nTippen: aufnehmen oder aussortieren.", f"{len(suggested)} Vorschlaege fuer dich", click=page_url)
 
     if alerts and not first_run:
         limit = int(cfg.get("notify", {}).get("max_watch_lines", 10))
