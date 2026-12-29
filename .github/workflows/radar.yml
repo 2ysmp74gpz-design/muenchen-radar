@@ -2,8 +2,8 @@ name: Event-Radar
 
 on:
   schedule:
-    - cron: "0 5 * * *"
-  workflow_dispatch:
+    - cron: "0 */6 * * *"   # alle 6 Stunden
+  workflow_dispatch:       # erlaubt manuelles Starten per Knopfdruck
 
 permissions:
   contents: write
@@ -25,6 +25,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state.json docs
+          git add state.json learned.json docs
           git diff --cached --quiet || git commit -m "Radar-Update"
           git push
