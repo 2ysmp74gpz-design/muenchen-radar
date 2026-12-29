@@ -108,7 +108,11 @@ suggestions:
   max_pending: 15       # so viele dürfen gleichzeitig offen sein
   min_score: 1
   venues: [zenith, tonhalle, muffathalle, muffatwerk, backstage, theaterfabrik, strom, technikum, freiheiz,
-           kesselhaus, isarphilharmonie, circus krone, utopia, werk7, 59to1, olympiapark, königsplatz, odeonsplatz]
+           kesselhaus, utopia, werk7, 59to1, olympiapark, königsplatz, odeonsplatz]
+  # Das wird nie vorgeschlagen (Klassik, Film-Konzerte, Kinderprogramm ...)
+  exclude: [philharmon, orchester, sinfon, klavier, beethoven, mozart, bach, oper , ballett, kammermusik, chor,
+            kinder, märchen, weihnacht, advent, "in concert", musical, kirche, gottesdienst, lesung, kabarett,
+            comedy, führung, vortrag, ausstellung, haselnüsse, harry potter, star wars, herr der ringe, disney]
 
 # Interessenprofil: Großveranstaltungen aller Art und alle Märkte,
 # nicht jede beliebige Club-Party.

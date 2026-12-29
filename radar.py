@@ -715,6 +715,7 @@ def make_suggestions(cfg, rejected, events, today):
     venues = [v.lower() for v in sc.get("venues", [])]
     max_new = int(sc.get("max_per_run", 5))
     max_pending = int(sc.get("max_pending", 15))
+    skip = [x.lower() for x in sc.get("exclude", [])]
     pending = LEARNED["pending"]
     room = max(0, min(max_new, max_pending - len(pending)))
     scored = []
@@ -725,6 +726,8 @@ def make_suggestions(cfg, rejected, events, today):
         if any(name_key(p["name"]) == name_key(ev["name"]) for p in pending.values()):
             continue
         text = (ev["name"] + " " + ev["location"]).lower()
+        if any(x in text for x in skip):
+            continue
         base = (1 if any(v in text for v in venues) else 0) + (1 if CONCERT_HINT.search(ev["name"]) else 0)
         score = base + learned_score(ev)
         if score >= int(sc.get("min_score", 1)):
