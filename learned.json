@@ -1,0 +1,59 @@
+{
+ "fb_seen": [],
+ "no": {},
+ "pending": {
+  "b273293b220131d2": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Isarphilharmonie",
+   "name": "Ludwig van Beethoven: Die fünf Klavierkonzerte",
+   "source": "muenchen.de Konzerte",
+   "start": "2027-01-05T18:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
+  "b6ba116208b63950": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Isarphilharmonie",
+   "name": "Drei Haselnüsse für Aschenbrödel – Der Originalfilm mit Live-Orchester",
+   "source": "muenchen.de Konzerte",
+   "start": "2026-12-30T14:30:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
+  "be84fc65f74d0ee0": {
+   "all_day": true,
+   "description": "",
+   "end": "2027-01-04",
+   "location": "Isarphilharmonie",
+   "name": "Drachenzähmen leicht gemacht - in Concert",
+   "source": "muenchen.de Konzerte",
+   "start": "2027-01-03",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
+  "ccfafaf7a4b47e6b": {
+   "all_day": true,
+   "description": "",
+   "end": "2027-01-04",
+   "location": "Isarphilharmonie",
+   "name": "STAR WARS in Concert",
+   "source": "muenchen.de Konzerte",
+   "start": "2027-01-02",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
+  "f29d996de66023ce": {
+   "all_day": true,
+   "description": "",
+   "end": null,
+   "location": "Backstage",
+   "name": "LOISACH MARCI",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2026-12-29",
+   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
+  }
+ },
+ "venues": {},
+ "words": {},
+ "yes": {}
+}
