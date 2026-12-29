@@ -789,6 +789,17 @@
    "start": "2027-01-23T20:00:00+01:00",
    "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
+  "516653793d3529b7": {
+   "all_day": true,
+   "description": "Termin laut Google-Suche, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": null,
+   "location": "Olympiahalle",
+   "manual": true,
+   "name": "Sido (Frieden Tour 2027)",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-10-02",
+   "url": ""
+  },
   "51c4372d1537caa9": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -958,6 +969,17 @@
    "source": "Olympiahalle (muenchen.de)",
    "start": "2028-01-14T20:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=4"
+  },
+  "5e1fcc771000c218": {
+   "all_day": true,
+   "description": "Termin laut Google-Suche, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": null,
+   "location": "Tollwood Sommerfestival (Musik-Arena)",
+   "manual": true,
+   "name": "dicht & ergreifend",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-07-02",
+   "url": ""
   },
   "5f58bb27c91050b5": {
    "all_day": true,
@@ -1413,6 +1435,17 @@
    "name": "Hofflohmarkt Milbertshofen",
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-10-23",
+   "url": ""
+  },
+  "96afb8bba03394a0": {
+   "all_day": true,
+   "description": "Termin laut Google-Suche, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": null,
+   "location": "Tollwood Sommerfestival",
+   "manual": true,
+   "name": "Marteria",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-06-21",
    "url": ""
   },
   "9b626ddc07da33ad": {
@@ -1903,6 +1936,17 @@
    "start": "2027-06-30",
    "url": ""
   },
+  "d3db9d6827cfca45": {
+   "all_day": true,
+   "description": "Termin laut Google-Suche, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": null,
+   "location": "Zenith",
+   "manual": true,
+   "name": "Trettmann (Stadt aus Gold)",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-04-02",
+   "url": ""
+  },
   "d530519671b85c14": {
    "all_day": true,
    "description": "Ab 17:00 Uhr. Termin laut in-muenchen.de, bitte auf hofflohmaerkte.de prüfen.",
@@ -1955,6 +1999,17 @@
    "source": "Olympiahalle (muenchen.de)",
    "start": "2027-06-20T20:00:00+02:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=2"
+  },
+  "dd785066f2fd5b12": {
+   "all_day": true,
+   "description": "Termin laut Google-Suche, vor dem Ticketkauf beim Veranstalter prüfen.",
+   "end": null,
+   "location": "TonHalle",
+   "manual": true,
+   "name": "Leoniden (I Still Feel Tour)",
+   "source": "Handliste (muenchen.de Top-Events 2027)",
+   "start": "2027-03-31",
+   "url": ""
   },
   "dd7ac516de81f618": {
    "all_day": false,
