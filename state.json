@@ -1298,6 +1298,16 @@
    "start": "2027-11-19T20:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=4"
   },
+  "88532bb5fccfe7e6": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Zenith",
+   "name": "tAKiDA",
+   "source": "muenchen.de Konzerte",
+   "start": "2027-01-09T20:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
   "8978794580905a79": {
    "all_day": false,
    "description": "",

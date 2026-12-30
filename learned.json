@@ -2,15 +2,15 @@
  "fb_seen": [],
  "no": {},
  "pending": {
-  "000da3c226941be9": {
+  "182a47c1f1e09aa3": {
    "all_day": false,
    "description": "",
    "end": null,
-   "location": "Backstage",
-   "name": "NICE INC. + OK OK",
-   "source": "muenchen.de Termine der Woche",
-   "start": "2026-12-29T20:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
+   "location": "Cuvilliéstheater",
+   "name": "Neujahrskonzert I im Cuvillies-Theater",
+   "source": "muenchen.de Konzerte",
+   "start": "2027-01-01T16:30:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
   "1ae5b80a16adfd59": {
    "all_day": false,
@@ -142,15 +142,15 @@
    "start": "2026-12-30T19:30:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
-  "f29d996de66023ce": {
-   "all_day": true,
+  "ee91d5d0ba056d6e": {
+   "all_day": false,
    "description": "",
    "end": null,
    "location": "Backstage",
-   "name": "LOISACH MARCI",
-   "source": "muenchen.de Termine der Woche",
-   "start": "2026-12-29",
-   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
+   "name": "ORDEN OGAN",
+   "source": "muenchen.de Konzerte",
+   "start": "2027-01-07T19:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   }
  },
  "venues": {},
