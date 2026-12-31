@@ -492,6 +492,16 @@
    "start": "2026-12-27T13:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsmarkt-alpenwahn"
   },
+  "30c40a565396cb3d": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Luise-Kiesselbach-Platz",
+   "name": "Christkindlmarkt und Winterdorf unterm Maibaum",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2027-01-01T14:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/christkindlmarkt-am-luise-kiesselbach"
+  },
   "3126b060e8a0e088": {
    "all_day": true,
    "description": "Termin laut muenchen.de Top-Events 2027, vor dem Ticketkauf beim Veranstalter prüfen.",
@@ -915,6 +925,16 @@
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-02-07",
    "url": ""
+  },
+  "56ae90ed3c1886c9": {
+   "all_day": true,
+   "description": "",
+   "end": "2027-01-01",
+   "location": "Der Pschorr",
+   "name": "Weihnachtsmarkt Alpenwahn",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2026-12-31",
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsmarkt-alpenwahn"
   },
   "5761fdafd8c451c0": {
    "all_day": true,
@@ -2125,6 +2145,16 @@
    "start": "2027-06-11",
    "url": ""
   },
+  "e3a41ec75949037c": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Olympiapark Süd",
+   "name": "Märchenbazar",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2026-12-31T22:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/maerchenbazar"
+  },
   "e59555961557d544": {
    "all_day": false,
    "description": "",
@@ -2282,6 +2312,16 @@
    "source": "Olympiahalle (muenchen.de)",
    "start": "2027-12-11T17:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm?search=1&type=paragraph&field_event_location_target_id=2890&field_subevent_tags_target_id=&page=4"
+  },
+  "ef709e8eca976955": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Tollwood-Winterfestival",
+   "name": "Die große TOLLWOOD SILVESTER-PARTY",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2026-12-31T19:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
   },
   "f0ab7309c2c97c59": {
    "all_day": true,

@@ -22,14 +22,14 @@
    "start": "2026-12-31T16:30:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
-  "2ebce65c170818f6": {
+  "2b53e5caa2292c06": {
    "all_day": false,
    "description": "",
    "end": null,
-   "location": "Herkulessaal der Residenz",
-   "name": "Wiener Johann Strauß Konzert-Gala",
+   "location": "Backstage",
+   "name": "LaFee",
    "source": "muenchen.de Konzerte",
-   "start": "2026-12-30T19:00:00+01:00",
+   "start": "2027-01-08T20:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
   "2f702d461176abf0": {
@@ -42,6 +42,16 @@
    "start": "2026-12-31T15:30:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
+  "4448fd884c63d8c0": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Backstage",
+   "name": "THE BUSTERS",
+   "source": "muenchen.de Konzerte",
+   "start": "2027-01-08T20:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
   "670db5467dffc8a4": {
    "all_day": true,
    "description": "",
@@ -50,6 +60,16 @@
    "name": "Sonderkonzerte an Silvester - ausverkauft",
    "source": "muenchen.de Konzerte",
    "start": "2026-12-31",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
+  "71b3933fd9ba2847": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Backstage",
+   "name": "The Rock'n'Roll Wrestling Bash",
+   "source": "muenchen.de Konzerte",
+   "start": "2027-01-09T19:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
   "920020e37116d482": {
@@ -62,6 +82,16 @@
    "start": "2026-12-31T20:30:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
+  "96c63d498644b408": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Max-Joseph-Saal",
+   "name": "Meister und Mäzen / SolistInnen des BRSO / 2. Kammerkonzert",
+   "source": "muenchen.de Konzerte",
+   "start": "2027-01-09T20:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
   "b273293b220131d2": {
    "all_day": false,
    "description": "",
@@ -70,26 +100,6 @@
    "name": "Ludwig van Beethoven: Die fünf Klavierkonzerte",
    "source": "muenchen.de Konzerte",
    "start": "2027-01-05T18:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "b6ba116208b63950": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "Isarphilharmonie",
-   "name": "Drei Haselnüsse für Aschenbrödel – Der Originalfilm mit Live-Orchester",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-30T14:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "baa6880246bdd3ed": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "Backstage",
-   "name": "SLIME",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-30T18:20:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
   "bad2f48b851f5f4b": {
@@ -122,26 +132,6 @@
    "start": "2027-01-02",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
-  "d18d0c0d8310b505": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "Backstage",
-   "name": "DEXTER & URBAN BEATS COLLECTIVE",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-30T20:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "dc54b8716671b244": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "Max-Joseph-Saal",
-   "name": "Großes Silvesterkonzert - Festliche Klassik zum Jahreswechsel",
-   "source": "muenchen.de Konzerte",
-   "start": "2026-12-30T19:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
   "ee91d5d0ba056d6e": {
    "all_day": false,
    "description": "",
@@ -150,6 +140,16 @@
    "name": "ORDEN OGAN",
    "source": "muenchen.de Konzerte",
    "start": "2027-01-07T19:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
+  "fb072c5dec3eca1a": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Backstage",
+   "name": "PUNCHFEST 2027",
+   "source": "muenchen.de Konzerte",
+   "start": "2027-01-09T19:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   }
  },
