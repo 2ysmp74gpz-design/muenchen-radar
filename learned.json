@@ -2,16 +2,6 @@
  "fb_seen": [],
  "no": {},
  "pending": {
-  "182a47c1f1e09aa3": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "Cuvilliéstheater",
-   "name": "Neujahrskonzert I im Cuvillies-Theater",
-   "source": "muenchen.de Konzerte",
-   "start": "2027-01-01T16:30:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
   "2b53e5caa2292c06": {
    "all_day": false,
    "description": "",
@@ -52,6 +42,16 @@
    "start": "2027-01-09T19:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
+  "927dac4d311205e5": {
+   "all_day": true,
+   "description": "",
+   "end": "2027-01-03",
+   "location": "Prinzregententheater",
+   "name": "Neujahrskonzert der Münchner Symphoniker",
+   "source": "muenchen.de Termine der Woche",
+   "start": "2027-01-02",
+   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
+  },
   "96c63d498644b408": {
    "all_day": false,
    "description": "",
@@ -71,16 +71,6 @@
    "source": "muenchen.de Konzerte",
    "start": "2027-01-09T20:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
-  },
-  "adbfe2478f6a8b8f": {
-   "all_day": false,
-   "description": "",
-   "end": null,
-   "location": "Hofkapelle der Residenz",
-   "name": "Sonderkonzerte zum Neujahr - Restkarten",
-   "source": "muenchen.de Termine der Woche",
-   "start": "2027-01-01T17:00:00+01:00",
-   "url": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche"
   },
   "b273293b220131d2": {
    "all_day": false,
@@ -120,6 +110,16 @@
    "name": "PERNET / »Freddy und die wilden Wölfe« / Familienkonzert I / ab 5 Jahren",
    "source": "muenchen.de Konzerte",
    "start": "2027-01-10T11:00:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
+  "dd086444ecc6b049": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Münchner Stadtbibliothek Sendling",
+   "name": "Familienkonzert »Wir gehen ins Konzert«",
+   "source": "muenchen.de Konzerte",
+   "start": "2027-01-11T15:30:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
   },
   "eabea849e67507fd": {

@@ -492,6 +492,16 @@
    "start": "2026-12-27T13:00:00+01:00",
    "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsmarkt-alpenwahn"
   },
+  "30addaeb871829b2": {
+   "all_day": false,
+   "description": "",
+   "end": null,
+   "location": "Zenith",
+   "name": "Unheilig",
+   "source": "muenchen.de Konzerte",
+   "start": "2027-01-16T19:15:00+01:00",
+   "url": "https://www.muenchen.de/veranstaltungen/event/konzerte"
+  },
   "30c40a565396cb3d": {
    "all_day": false,
    "description": "",
@@ -968,6 +978,16 @@
    "source": "Handliste (muenchen.de Top-Events 2027)",
    "start": "2027-10-16",
    "url": ""
+  },
+  "5be80473b64748d9": {
+   "all_day": false,
+   "description": "",
+   "end": "2027-02-14T22:00:00+01:00",
+   "location": "Kleine Olympiahalle",
+   "name": "Valery Meladze",
+   "source": "Olympiapark",
+   "start": "2027-02-14T18:00:00+01:00",
+   "url": "https://www.olympiapark.de/de/veranstaltungen"
   },
   "5cb72f9a0dcda52f": {
    "all_day": true,
@@ -2610,6 +2630,7 @@
   "Olympiapark Veranstaltungen": [
    "022b5272e575",
    "028f974b3c87",
+   "056dbfd2c9cd",
    "05bc24606635",
    "16c486ee41b0",
    "585b54b16328",
